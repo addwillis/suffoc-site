@@ -60,6 +60,10 @@
     "sub": "Everything about SUFFOC in one place.",
     "text": "<p></p>"
   },
+  "about": {
+    "sub": "Who we are, where we run, and our club history.",
+    "text": "<p></p>"
+  },
   "newcomers": {
     "sub": "A quick guide to getting started.",
     "text": "<p></p>"

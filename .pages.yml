@@ -1994,6 +1994,26 @@ content:
           options:
             path: images/pages
           description: Optional picture shown in the top right next to the text. On a phone it goes above the text.
+      - name: about
+        label: ABOUT US PAGE
+        type: object
+        fields:
+        - name: sub
+          label: Subtitle
+          type: string
+          description: The line under the page title, also shown in the box that leads to this page.
+        - name: text
+          label: Main text
+          type: rich-text
+          options:
+            format: html
+          description: Text shown at the top of the page, under the title. Leave empty for none.
+        - name: image
+          label: Picture
+          type: image
+          options:
+            path: images/pages
+          description: Optional picture shown in the top right next to the text. On a phone it goes above the text.
       - name: newcomers
         label: NEWCOMERS PAGE
         type: object
