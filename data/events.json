@@ -409,7 +409,10 @@
       "title": "Bury Urban",
       "date": "2024-10-06",
       "level": "Regional",
-      "series": "East Anglian Urban League",
+      "series": [
+        "East Anglian Urban League",
+        "Southern England Orienteering Urban League"
+      ],
       "league": false,
       "area": "Bury St Edmunds",
       "about": "<p></p>",
@@ -418,10 +421,15 @@
         "organiser": "Andrew Elliott",
         "controller": "Colin West"
       },
+      "comments": {
+        "planner": "<p></p>",
+        "organiser": "<p></p>",
+        "controller": "<p></p>"
+      },
       "resultLinks": {
         "results": "http://suffoc.co.uk/results/2024/Bury",
-        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#129",
-        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=100891"
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=100891",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#129"
       },
       "id": "bury-urban-2024"
     },
