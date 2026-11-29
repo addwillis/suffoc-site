@@ -174,7 +174,7 @@
     {
       "title": "Brandon",
       "date": "1998-10-11",
-      "series": "East Anglian League",
+      "series": "EAGAL",
       "league": false,
       "area": "Brandon Country Park",
       "about": "<p></p>",
@@ -1705,7 +1705,7 @@
       "title": "Ickworth Park",
       "date": "2004-10-03",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": "EAGAL",
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -2077,7 +2077,7 @@
       "title": "King's Forest",
       "date": "2006-11-26",
       "series": [
-        "East Anglian League",
+        "EAGAL",
         "Essex and Suffolk Schools Orienteering League"
       ],
       "league": false,
@@ -3561,7 +3561,7 @@
     {
       "title": "Rendlesham Forest",
       "date": "2002-01-13",
-      "series": "East Anglian League",
+      "series": "EAGAL",
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -4088,7 +4088,7 @@
     {
       "title": "Shrublands",
       "date": "1999-10-31",
-      "series": "East Anglian League",
+      "series": "EAGAL",
       "league": false,
       "area": "Shrubland Park",
       "about": "<p></p>",
@@ -4336,7 +4336,7 @@
       "title": "Sutton Common",
       "date": "2001-11-04",
       "series": [
-        "East Anglian League",
+        "EAGAL",
         "Yvette Baker Trophy"
       ],
       "league": false,
@@ -4446,7 +4446,7 @@
       "title": "Tunstall Forest",
       "date": "2003-11-02",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": "EAGAL",
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4510,7 +4510,7 @@
       "title": "Tunstall Forest - North",
       "date": "2005-01-23",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": "EAGAL",
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
