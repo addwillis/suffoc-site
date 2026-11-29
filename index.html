@@ -168,6 +168,11 @@ dl.facts dd a:hover{color:var(--sky)}
 .yearblock{margin:0 0 1.6rem}
 .yearhead{display:flex;align-items:baseline;gap:.8rem;font:700 1.7rem var(--display);color:var(--navy);padding:.3rem 0;margin:0 0 .4rem;text-transform:uppercase;letter-spacing:.02em;border-bottom:2px solid var(--line)}
 .yearhead .count{font:500 1rem var(--body);color:var(--muted);text-transform:none;letter-spacing:0}
+.rolefilter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1.2rem}
+.rolefilter button{font:600 .85rem var(--body);padding:.45rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--navy);cursor:pointer}
+.rolefilter button span{font-weight:500;color:var(--muted);margin-left:.2rem}
+.rolefilter button.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.rolefilter button.on span{color:#BFD3EA}
 .pastsearch{margin:0 0 1.2rem}
 .pastsearch input{width:100%;font:inherit;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
 .pastsearch input:focus{outline:2px solid var(--sky);border-color:var(--sky)}
@@ -391,7 +396,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 208';
+const BUILD = 'build 209';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1145,6 +1150,17 @@ function pastByYear(list){
   PASTS[id] = list;
   return `<div class="pastsearch"><input type="search" data-past="${id}" placeholder="Search events, places, series or people" aria-label="Search events" autocomplete="off"></div><div id="${id}">${pastYears(list, '')}</div>`;
 }
+document.addEventListener('click', ev => {
+  const b = ev.target.closest && ev.target.closest('.rolefilter button'); if (!b) return;
+  const wrap = b.parentNode, role = b.dataset.role, root = wrap.parentNode;
+  wrap.querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+  root.querySelectorAll('.yearblock').forEach(yb => {
+    let n = 0;
+    yb.querySelectorAll('.rrow').forEach(r => { const ok = !role || (r.dataset.roles || '').includes('|' + role + '|'); r.style.display = ok ? '' : 'none'; if (ok) n++; });
+    yb.style.display = n ? '' : 'none';
+    const c = yb.querySelector('.count'); if (c) c.textContent = n + ' event' + (n === 1 ? '' : 's');
+  });
+});
 document.addEventListener('input', ev => { const t = ev.target; if (!t || !t.matches || !t.matches('input[data-past]')) return; const box = document.getElementById(t.dataset.past); if (box && PASTS[t.dataset.past]) box.innerHTML = pastYears(PASTS[t.dataset.past], t.value); });
 /* One page per mapped area: every event held there, upcoming first, then past events by year. */
 function areaPage(id){
@@ -1218,7 +1234,7 @@ function personPage(id){
   if (!m) return VIEWS.club();
   const roles = ev => { const d = ev.detail || {}, r = []; [['Organiser', d.organiser], ['Planner', d.planner], ['Controller', d.controller], ['Risk Assessor', d.riskAssessor]].forEach(x => { if (x[1] && memberId(x[1]) === id) r.push(x[0]); }); (d.officials || []).forEach(x => { if (x[1] && memberId(x[1]) === id && !r.includes(x[0])) r.push(x[0]); }); return r; };
   const mine = EVENTS.map(ev => ({ ev: ev, r: roles(ev) })).filter(x => x.r.length).sort((a, b) => parseDate(b.ev.date) - parseDate(a.ev.date));
-  const row = x => { const e = x.ev, d = parseDate(e.date); return `<div class="rrow${isPast(e) ? '' : ' up'}">
+  const row = x => { const e = x.ev, d = parseDate(e.date); return `<div class="rrow${isPast(e) ? '' : ' up'}" data-roles="|${esc(x.r.join('|'))}|">
       <div class="datebox" aria-hidden="true"><span class="wd">${d.toLocaleString('en-GB', { weekday:'short' })}</span><span class="day">${d.getDate()}</span><span class="mon">${d.toLocaleString('en-GB', { month:'short' })}</span></div>
       <span class="sr">${fmtShort.format(d)}</span>
       <div>${pills(e, true)}<h3>${e.detail ? `<a class="title-link" href="#event-${esc(e.id)}">${esc(e.title)}</a>` : esc(e.title)}</h3></div>
@@ -1235,6 +1251,7 @@ function personPage(id){
         <div class="card"><dl class="facts" style="margin:0">${m.roles.map(r => `<dt>${esc(r.role)}</dt><dd>${r.email ? `<a href="mailto:${esc(r.email)}">${esc(r.email)}</a>` : ''}</dd>`).join('')}${m.phone ? `<dt>Phone</dt><dd><a href="tel:${esc(String(m.phone).replace(/\s+/g, ''))}">${esc(m.phone)}</a></dd>` : ''}</dl></div></section>` : ''}
       ${(() => { const wins = []; CHAMPS.forEach(c => asList(c.winners).forEach(w => { if (w && w.member && memberId(w.member) === id) wins.push({ y:c.year, cls:String(w.class || '').trim(), ev:c.event }); })); return wins.length ? `<section class="section"><div class="section-head"><h2>Club Championship Wins</h2></div><div class="card"><dl class="facts" style="margin:0">${wins.map(x => `<dt>${esc(x.y)}</dt><dd>${esc([x.cls, x.ev].filter(Boolean).join(' \u00b7 '))}</dd>`).join('')}</dl></div></section>` : ''; })()}
       <section class="section"><div class="section-head"><h2>Event Official History</h2></div>
+        ${(() => { const rc = {}; mine.forEach(x => x.r.forEach(r => { rc[r] = (rc[r] || 0) + 1; })); const ks = Object.keys(rc).sort((a, b) => rc[b] - rc[a]); return ks.length > 1 ? `<div class="rolefilter" role="group" aria-label="Filter by role"><button type="button" class="on" data-role="">All <span>${mine.length}</span></button>${ks.map(k => `<button type="button" data-role="${esc(k)}">${esc(k)} <span>${rc[k]}</span></button>`).join('')}</div>` : ''; })()}
         ${mine.length ? [...new Set(mine.map(x => x.ev.date.slice(0, 4)))].map(y => { const xs = mine.filter(x => x.ev.date.slice(0, 4) === y); return `<section class="yearblock"><h3 class="yearhead">${y} <span class="count">${xs.length} event${xs.length === 1 ? '' : 's'}</span></h3><div class="rlist">${xs.map(row).join('')}</div></section>`; }).join('') : '<div class="empty">No events are listed for this person yet.</div>'}</section>
     </div>`;
 }
