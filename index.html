@@ -391,7 +391,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 207';
+const BUILD = 'build 208';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -417,10 +417,10 @@ function loadNews(list){
 /* Events are stored in sections (entry, officials, location, documents...) for easy editing in Pages CMS.
    This flattens them into the shape the rest of the site uses. The older flat layout is still understood. */
 const tagSlug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-const tagPill = (kind, v) => `<a class="pill" href="#tag-${kind}-${tagSlug(v)}" title="See all ${esc(v)} events">${esc(v)}</a>`;
+const tagPill = (kind, v, label) => `<a class="pill" href="#tag-${kind}-${tagSlug(v)}" title="See all ${esc(v)} events">${esc(label || v)}</a>`;
 const seriesByName = s => { const k = String(s || '').trim().toLowerCase(); return k ? SERIES.find(x => String(x.name || '').trim().toLowerCase() === k || String(x.abbreviation || '').trim().toLowerCase() === k) : null; };
 const serList = e => (Array.isArray(e.series) ? e.series : [e.series]).map(s => { s = String(s || '').trim(); const x = seriesByName(s); return x ? String(x.name).trim() : s; }).filter(Boolean);
-const pills = (e, showLocal) => (e.level && (showLocal || e.level !== 'Local') ? tagPill('level', e.level) + ' ' : '') + (e.eventType ? tagPill('type', e.eventType) + ' ' : '') + serList(e).map(s => tagPill('series', s)).join(' ');
+const pills = (e, showLocal) => (e.level && (showLocal || e.level !== 'Local') ? tagPill('level', e.level) + ' ' : '') + (e.eventType ? tagPill('type', e.eventType) + ' ' : '') + serList(e).map(s => { const x = seriesByName(s); return tagPill('series', s, x && x.abbreviation ? String(x.abbreviation).trim() : ''); }).join(' ');
 function upgradeEvent(e){
   const o = Object.assign({}, e);
   if (!o.level && o.type) o.level = o.type;  /* older entries used a single Event type */
@@ -1194,8 +1194,8 @@ function tagPage(kind, slug){
   return `<section class="pagehead"><div class="wrap">
       <a class="back" href="#events">&larr; Back to Events</a>
       <p class="meta" style="margin:.8rem 0 0">${kind === 'series' ? 'Event series' : kind === 'type' ? 'Event type' : 'Event level'}</p>
-      <h1 class="event-title">${esc(name)}</h1>
-      ${(kind === 'series' && (sx = seriesByName(name))) ? ((sx.abbreviation ? '<p class="meta" style="margin:.4rem 0 0">Also known as <span class="pill">' + esc(sx.abbreviation) + '</span></p>' : '') + (sx.description ? '<div class="prose" style="margin-top:.8rem">' + richHTML(sx.description) + '</div>' : '')) : ''}
+      <div style="display:flex;align-items:center;flex-wrap:wrap;gap:.4rem .9rem"><h1 class="event-title" style="margin:0">${esc(name)}</h1>${(kind === 'series' && (sx = seriesByName(name)) && sx.abbreviation) ? '<span class="pill">' + esc(sx.abbreviation) + '</span>' : ''}</div>
+      ${(kind === 'series' && (sx = seriesByName(name)) && sx.description) ? '<div class="prose" style="margin-top:.8rem">' + richHTML(sx.description) + '</div>' : ''}
     </div></section>
     <div class="wrap">
       ${up.length ? `<section class="section"><div class="section-head"><h2>Coming up</h2></div><div class="events">${up.map(eventCard).join('')}</div></section>` : ''}
