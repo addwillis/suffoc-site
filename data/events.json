@@ -1078,9 +1078,15 @@
     {
       "title": "Gunton and Corton Denes",
       "date": "1999-09-19",
+      "level": "Local",
       "league": false,
       "area": "Gunton Denes and Dip Farm",
       "about": "<p></p>",
+      "comments": {
+        "planner": "<p></p>",
+        "organiser": "<p></p>",
+        "controller": "<p></p>"
+      },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/1998-1999/19091999.html"
       },
