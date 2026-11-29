@@ -1,0 +1,23 @@
+{
+  "title": "Bury Urban",
+  "date": "2021-10-10",
+  "level": "Regional",
+  "series": [
+    "UK Orienteering League",
+    "Southern England Orienteering Urban League",
+    "East Anglian Urban League"
+  ],
+  "league": false,
+  "area": "Bury St Edmunds",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Peter Haynes",
+    "controller": "Mike Capper"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2021/Bury/index.html",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=77968",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#106"
+  }
+}

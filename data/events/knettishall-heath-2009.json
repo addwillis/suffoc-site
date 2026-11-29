@@ -1,0 +1,27 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2009-02-22",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Anne Elvidge",
+    "organiser": "Simon Hooton",
+    "controller": "John Webb"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/Knettishall09final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#11",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2005-2009/knettishall09splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=3227"
+      }
+    ]
+  }
+}

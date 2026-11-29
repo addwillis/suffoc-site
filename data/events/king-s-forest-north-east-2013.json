@@ -1,0 +1,35 @@
+{
+  "title": "King's Forest - North East",
+  "date": "2013-11-03",
+  "level": "Regional",
+  "series": [
+    "East Anglian League",
+    "Essex and Suffolk Schools Orienteering League"
+  ],
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Martin Hore",
+    "organiser": "Andrew Elliott",
+    "controller": "Bruce Marshall"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2013/kings2013final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#58",
+    "other": [
+      {
+        "label": "String Results",
+        "url": "http://www.suffoc.co.uk/results/2013/kings2013string.htm"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2013/kings2013splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6862"
+      }
+    ]
+  }
+}

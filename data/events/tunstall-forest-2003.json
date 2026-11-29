@@ -1,0 +1,23 @@
+{
+  "title": "Tunstall Forest",
+  "date": "2003-11-02",
+  "level": "Regional",
+  "series": "East Anglian League",
+  "league": false,
+  "area": "Tunstall Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Peck",
+    "organiser": "Mike Sherwen",
+    "controller": "Richard Bonnett"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2000-2004/tunstall2003final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2000-2004/tunstall2003splits.htm"
+      }
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "King's Forest - North East",
+  "date": "2015-11-22",
+  "level": "Regional",
+  "series": [
+    "East Anglian League",
+    "Essex and Suffolk Schools Orienteering League"
+  ],
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Andrew Elliott",
+    "organiser": "Sarah Mansel",
+    "controller": "Bruce Marshall"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2015/KingsNorthEast/",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#71",
+    "other": [
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=8535"
+      }
+    ]
+  }
+}

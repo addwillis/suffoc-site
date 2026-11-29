@@ -1,0 +1,24 @@
+{
+  "title": "Needham Lakes",
+  "date": "2022-07-17",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Needham Market",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Hooton",
+    "organiser": "Simon Hooton"
+  },
+  "resultLinks": {
+    "results": "http://suffoc.co.uk/results/SummerSeries/SS22EV3",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=83548",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#111",
+    "other": [
+      {
+        "label": "Total Course Summary",
+        "url": "https://suffoc.co.uk/results/SummerSeries/SS22EV3/Needham_total_course_summary.pdf"
+      }
+    ]
+  }
+}

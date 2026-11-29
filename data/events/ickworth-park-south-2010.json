@@ -1,0 +1,33 @@
+{
+  "title": "Ickworth Park - South",
+  "date": "2010-04-25",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Ickworth Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Rod Mansel",
+    "organiser": "Alan Anstead",
+    "controller": "Simon Peck",
+    "others": [
+      {
+        "role": "Organiser",
+        "name": "Lenka Anstead"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2010/ickworth2010final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#21",
+    "other": [
+      {
+        "label": "String & Off-String Courses",
+        "url": "http://www.suffoc.co.uk/results/2010/ickworth2010string.htm"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2010/ickworth2010splits.htm"
+      }
+    ]
+  }
+}

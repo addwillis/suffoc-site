@@ -1,0 +1,27 @@
+{
+  "title": "Ickworth Park - South",
+  "date": "2014-09-28",
+  "level": "Regional",
+  "league": false,
+  "area": "Ickworth Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Phil Halford",
+    "controller": "Michael Chopping"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2014/ickworth2014final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#66",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2014/ickworth2014splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraphjs.php?eventId=7652"
+      }
+    ]
+  }
+}

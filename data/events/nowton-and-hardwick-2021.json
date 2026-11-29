@@ -1,0 +1,24 @@
+{
+  "title": "Nowton and Hardwick",
+  "date": "2021-09-05",
+  "level": "Regional",
+  "league": false,
+  "area": "Nowton Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Paul Butt",
+    "organiser": "Sally Wilkinson",
+    "controller": "Steve Nobbs",
+    "others": [
+      {
+        "role": "Controller",
+        "name": "Clive Wilkinson"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "https://www.suffoc.co.uk/results/2021/Nowton/index.html",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=77056",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#105"
+  }
+}

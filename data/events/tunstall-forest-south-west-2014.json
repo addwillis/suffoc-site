@@ -1,0 +1,32 @@
+{
+  "title": "Tunstall Forest - South West",
+  "date": "2014-02-23",
+  "level": "Regional",
+  "series": "Yvette Baker Trophy",
+  "league": false,
+  "area": "Tunstall Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Clive Wilkinson",
+    "organiser": "Sally Wilkinson",
+    "controller": "Richard Bonnett"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2014/tunstall2014final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#60",
+    "other": [
+      {
+        "label": "YBT Qualifier",
+        "url": "http://www.suffoc.co.uk/results/2014/YBCLUBResult.pdf"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2014/tunstall2014splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=7072"
+      }
+    ]
+  }
+}

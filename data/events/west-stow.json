@@ -1,0 +1,19 @@
+{
+  "title": "West Stow",
+  "date": "2023-10-07",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Stephen Borrill",
+    "organiser": "Louise Walker",
+    "controller": "Phil Halford"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2023/West_Stow/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=93209",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#119"
+  }
+}

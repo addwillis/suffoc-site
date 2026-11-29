@@ -1,0 +1,19 @@
+{
+  "title": "Nowton and Hardwick",
+  "date": "2023-01-08",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Nowton Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sally Wilkinson",
+    "organiser": "Sarah Mansel",
+    "controller": "Peter Woods"
+  },
+  "resultLinks": {
+    "results": "http://suffoc.co.uk/results/2023/Nowton",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=86876",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#114"
+  }
+}

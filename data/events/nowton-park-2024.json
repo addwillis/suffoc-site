@@ -1,0 +1,18 @@
+{
+  "title": "Nowton Park",
+  "date": "2024-03-24",
+  "level": "Local",
+  "league": false,
+  "area": "Nowton Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Clive Wilkinson",
+    "organiser": "Clive Wilkinson",
+    "controller": "Sally Wilkinson"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2024/Nowton",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=95938",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#122"
+  }
+}

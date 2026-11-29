@@ -1,0 +1,23 @@
+{
+  "title": "Sudbury Urban",
+  "date": "2023-05-20",
+  "level": "Regional",
+  "series": [
+    "UK Orienteering League",
+    "Southern England Orienteering Urban League",
+    "East Anglian Urban League"
+  ],
+  "league": false,
+  "area": "Sudbury",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Clive Wilkinson",
+    "organiser": "John Clarke",
+    "controller": "Michael Chopping"
+  },
+  "resultLinks": {
+    "results": "http://suffoc.co.uk/results/2023/Sudbury",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=89672",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#116"
+  }
+}

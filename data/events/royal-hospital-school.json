@@ -1,0 +1,22 @@
+{
+  "title": "Royal Hospital School",
+  "date": "2024-02-24",
+  "level": "Local",
+  "league": false,
+  "area": "Royal Hospital School",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Gareth Radcliffe",
+    "organiser": "Gareth Radcliffe",
+    "controller": "Clive Wilkinson",
+    "others": [
+      {
+        "role": "Planner",
+        "name": "Sammy Gibbs"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "https://www.suffoc.co.uk/results/2024/RHS/"
+  }
+}

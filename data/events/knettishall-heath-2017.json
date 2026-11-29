@@ -1,0 +1,29 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2017-02-26",
+  "level": "Regional",
+  "series": "Yvette Baker Trophy",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Sally Wilkinson",
+    "controller": "Steve Nobbs"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2017/Knettishall/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=47110",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#77",
+    "other": [
+      {
+        "label": "YBT Qualifier Results",
+        "url": "http://www.suffoc.co.uk/results/2017/YBTQualifier/team_yvette_baker_trophy_qualifier.html"
+      },
+      {
+        "label": "Captain's report: YBT",
+        "url": "http://www.suffoc.co.uk/results/2017/YBTQualifier/YBT_heat_report_2017.pdf"
+      }
+    ]
+  }
+}

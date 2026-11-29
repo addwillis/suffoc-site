@@ -1,0 +1,18 @@
+{
+  "title": "Haverhill",
+  "date": "2019-06-09",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Haverhill",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "John Clarke",
+    "organiser": "John Clarke",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV1/",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#90"
+  }
+}

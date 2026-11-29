@@ -2,6 +2,24 @@
   "events": [
     {
       "title": "Abbey Gardens",
+      "date": "2019-07-13",
+      "level": "Local",
+      "league": false,
+      "area": "Abbey Gardens",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Abbey_Gardens_13th_July_2019_Results.pdf",
+        "other": [
+          {
+            "label": "Photos (Facebook album)",
+            "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=2339606242922079"
+          }
+        ]
+      },
+      "id": "abbey-gardens-2019"
+    },
+    {
+      "title": "Abbey Gardens",
       "date": "2025-07-06",
       "level": "Local",
       "series": [
@@ -29,6 +47,158 @@
         ]
       },
       "id": "abbey-gardens"
+    },
+    {
+      "title": "Alton Water",
+      "date": "2012-06-13",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Alton Water",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event2.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#45"
+      },
+      "id": "alton-water"
+    },
+    {
+      "title": "Barnham Cross, Thetford",
+      "date": "2016-07-19",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Barnham Cross Common",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "David Hodkinson",
+        "organiser": "David Hodkinson",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event4.pdf"
+      },
+      "id": "barnham-cross-thetford"
+    },
+    {
+      "title": "Beccles Common",
+      "date": "2017-05-01",
+      "level": "Local",
+      "league": false,
+      "area": "Beccles Common",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2017/Beccles_Common_1st_May_2017.pdf"
+      },
+      "id": "beccles-common"
+    },
+    {
+      "title": "Belstead Brook",
+      "date": "2008-09-14",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Belstead Brook",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/autumn08score.htm"
+      },
+      "id": "belstead-brook"
+    },
+    {
+      "title": "Belstead Valley",
+      "date": "2012-07-11",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Belstead Brook",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event4.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#47"
+      },
+      "id": "belstead-valley"
+    },
+    {
+      "title": "Bourne Park",
+      "date": "2010-06-09",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Bourne Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Anne Elvidge",
+        "organiser": "Anne Elvidge",
+        "others": [
+          {
+            "role": "Planner",
+            "name": "Simon Peck"
+          },
+          {
+            "role": "Organiser",
+            "name": "Simon Peck"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event2.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#24"
+      },
+      "id": "bourne-park"
+    },
+    {
+      "title": "Bramford",
+      "date": "2012-05-30",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Bramford",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event1.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#44"
+      },
+      "id": "bramford"
+    },
+    {
+      "title": "Brandon",
+      "date": "1998-10-11",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Brandon Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "David Butler",
+        "organiser": "Yvonne McLean",
+        "controller": "Steve Nobbs"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/1998-1999/11101998.html"
+      },
+      "id": "brandon-1998"
+    },
+    {
+      "title": "Brandon",
+      "date": "2008-10-05",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Brandon Country Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2008.html"
+      },
+      "id": "brandon-2008"
     },
     {
       "title": "Brandon Country Park",
@@ -89,6 +259,456 @@
       "id": "brdige-wood"
     },
     {
+      "title": "Bridge Wood",
+      "date": "2021-06-06",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS21EV1",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#102"
+      },
+      "id": "bridge-wood-2021"
+    },
+    {
+      "title": "Bridge Wood",
+      "date": "2022-06-05",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Sally Wilkinson",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS22EV1",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#109"
+      },
+      "id": "bridge-wood-2022"
+    },
+    {
+      "title": "Broom Hill",
+      "date": "2011-06-08",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Broom Hill and The Dales",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event2.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#33"
+      },
+      "id": "broom-hill-2011"
+    },
+    {
+      "title": "Broom Hill",
+      "date": "2023-07-09",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Broom Hill and The Dales",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Martin Hore",
+        "controller": "Sally Wilkinson",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Sally Wilkinson"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2023/SPSS/BroomHill&TheDales09072023Results.pdf",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#117"
+      },
+      "id": "broom-hill-2023"
+    },
+    {
+      "title": "Bury St Edmunds Urban",
+      "date": "2019-10-06",
+      "level": "Regional",
+      "series": [
+        "UK Urban League",
+        "Southern England Orienteering Urban League",
+        "East Anglian Urban League",
+        "Autumn in Anglia"
+      ],
+      "league": false,
+      "area": "Bury St Edmunds",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Peter Duthie",
+        "organiser": "Simon Hooton",
+        "controller": "Michael Chopping"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/BSE/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=66241",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#94",
+        "other": [
+          {
+            "label": "BOF results",
+            "url": "https://www.britishorienteering.org.uk/index.php?pg=results&eday=75362"
+          },
+          {
+            "label": "UKUL",
+            "url": "http://www.oxfordfusion.com/ukul/index.cfm?&Org=2"
+          },
+          {
+            "label": "SEOUL",
+            "url": "http://www.oxfordfusion.com/ukul/index.cfm?&Org=5"
+          },
+          {
+            "label": "Photos from Steve Rush",
+            "url": "https://www.flickr.com/photos/144212955@N04/albums/72157711221846318"
+          }
+        ]
+      },
+      "id": "bury-st-edmunds-urban"
+    },
+    {
+      "title": "Bury Urban",
+      "date": "2021-10-10",
+      "level": "Regional",
+      "series": [
+        "UK Orienteering League",
+        "Southern England Orienteering Urban League",
+        "East Anglian Urban League"
+      ],
+      "league": false,
+      "area": "Bury St Edmunds",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Peter Haynes",
+        "controller": "Mike Capper"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2021/Bury/index.html",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=77968",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#106"
+      },
+      "id": "bury-urban-2021"
+    },
+    {
+      "title": "Bury Urban",
+      "date": "2024-10-06",
+      "level": "Regional",
+      "series": "East Anglian Urban League",
+      "league": false,
+      "area": "Bury St Edmunds",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Andrew Elliott",
+        "controller": "Colin West"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2024/Bury",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#129",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=100891"
+      },
+      "id": "bury-urban-2024"
+    },
+    {
+      "title": "Chantry and Gippeswyk Parks",
+      "date": "2012-05-20",
+      "level": "Local",
+      "league": false,
+      "area": "Chantry Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Simon Hooton",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2012/chantry2012.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#43"
+      },
+      "id": "chantry-and-gippeswyk-parks"
+    },
+    {
+      "title": "Chantry Park 1",
+      "date": "2023-05-14",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Chantry Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/ResultsChantryPark14May.pdf"
+      },
+      "id": "chantry-park-1"
+    },
+    {
+      "title": "Chantry Park 2",
+      "date": "2023-06-25",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Chantry Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Chantry_25_June.pdf"
+      },
+      "id": "chantry-park-2"
+    },
+    {
+      "title": "Chantry Park",
+      "date": "2008-05-21",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Chantry Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event1.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#5"
+      },
+      "id": "chantry-park-2008"
+    },
+    {
+      "title": "Chantry Park",
+      "date": "2009-05-20",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Chantry Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event1.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#12"
+      },
+      "id": "chantry-park-2009"
+    },
+    {
+      "title": "Chantry Park",
+      "date": "2012-08-18",
+      "level": "Local",
+      "eventType": "Score Course",
+      "series": "Suffolk Summer of Sport",
+      "league": false,
+      "area": "Chantry Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Clive Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2012/ssofs.htm"
+      },
+      "id": "chantry-park-2012"
+    },
+    {
+      "title": "Christchurch Park 1",
+      "date": "2022-05-14",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2022/Ipswich-O/14_May_Christchurch_Park_Results.pdf"
+      },
+      "id": "christchurch-park-1-2022"
+    },
+    {
+      "title": "Christchurch Park 1",
+      "date": "2023-04-29",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Ipswich-O_Christchurch_Park_29_April.pdf"
+      },
+      "id": "christchurch-park-1-2023"
+    },
+    {
+      "title": "Christchurch Park 2",
+      "date": "2022-06-11",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2022/Ipswich-O/11_June_Christchurch_Park_Results.pdf"
+      },
+      "id": "christchurch-park-2-2022"
+    },
+    {
+      "title": "Christchurch Park 2",
+      "date": "2023-06-10",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Christchurch_Park_10_June.pdf"
+      },
+      "id": "christchurch-park-2-2023"
+    },
+    {
+      "title": "Christchurch Park",
+      "date": "2008-06-18",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event3.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#7"
+      },
+      "id": "christchurch-park-2008"
+    },
+    {
+      "title": "Christchurch Park",
+      "date": "2009-06-10",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event2.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#14"
+      },
+      "id": "christchurch-park-2009"
+    },
+    {
+      "title": "Christchurch Park",
+      "date": "2014-06-18",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event2.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#63"
+      },
+      "id": "christchurch-park-2014"
+    },
+    {
+      "title": "Christchurch Park",
+      "date": "2016-07-12",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Martin Hore",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event3.pdf"
+      },
+      "id": "christchurch-park-2016"
+    },
+    {
+      "title": "Christchurch Park",
+      "date": "2019-06-30",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Martin Hore",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV3/",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#92"
+      },
+      "id": "christchurch-park-2019-06-30"
+    },
+    {
+      "title": "Christchurch Park",
+      "date": "2019-10-20",
+      "level": "Local",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Sarah Mansel"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/Christchurch",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#95"
+      },
+      "id": "christchurch-park-2019"
+    },
+    {
+      "title": "Christchurch Park",
+      "date": "2020-08-16",
+      "level": "Local",
+      "league": false,
+      "area": "Christchurch Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Chloe Cracknell",
+        "organiser": "Clive Wilkinson",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Sally Wilkinson"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2020/IpswichO/Christchurch_Park_16th_August_results.pdf"
+      },
+      "id": "christchurch-park-2020"
+    },
+    {
       "title": "Christchurch Park",
       "date": "2026-10-03",
       "level": "Local",
@@ -147,6 +767,127 @@
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#139"
       },
       "id": "clare-2026"
+    },
+    {
+      "title": "Clare Country Park",
+      "date": "2022-07-03",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Clare",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Matt Clarke",
+        "organiser": "John Clarke",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Sally Wilkinson"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS22EV2",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#110",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=83343"
+      },
+      "id": "clare-country-park-2022"
+    },
+    {
+      "title": "Clare Country Park",
+      "date": "2024-08-11",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Clare",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "John Clarke",
+        "organiser": "John Clarke",
+        "controller": "Clive Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2024/SPSS/EV3_Clare",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=99322",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#128"
+      },
+      "id": "clare-country-park-2024"
+    },
+    {
+      "title": "Clare Urban",
+      "date": "2021-06-20",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Clare",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "John Clarke",
+        "organiser": "John Clarke"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS21EV2",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#103"
+      },
+      "id": "clare-urban"
+    },
+    {
+      "title": "Culford Sprints",
+      "date": "2018-04-22",
+      "level": "Local",
+      "league": false,
+      "area": "Culford School",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Sally Wilkinson",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2018/Culford/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=54702",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#84"
+      },
+      "id": "culford-sprints"
+    },
+    {
+      "title": "Daisy's Wood",
+      "date": "2017-01-15",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Clive Wilkinson",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2017/DaisysWood",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=46582",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#76",
+        "other": [
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=9452"
+          }
+        ]
+      },
+      "id": "daisy-s-wood"
+    },
+    {
+      "title": "East Hill, Walberswick",
+      "date": "2012-09-29",
+      "level": "Local",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Walberswick",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2012.html"
+      },
+      "id": "east-hill-walberswick"
     },
     {
       "title": "SUFFOC Mid-Week Street-O 4 Elmswell",
@@ -213,6 +954,271 @@
       "id": "elmswell-street-o-4"
     },
     {
+      "title": "Eye",
+      "date": "2011-06-22",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Eye",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event3.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#34"
+      },
+      "id": "eye"
+    },
+    {
+      "title": "Finborough",
+      "date": "2011-07-20",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Finborough",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event5.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#36"
+      },
+      "id": "finborough"
+    },
+    {
+      "title": "Foxhall Woods",
+      "date": "2008-06-04",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Foxhall Woods",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event2.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#6"
+      },
+      "id": "foxhall-woods-2008"
+    },
+    {
+      "title": "Foxhall Woods",
+      "date": "2010-07-21",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Foxhall Woods",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Neil Carter",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event5.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#27"
+      },
+      "id": "foxhall-woods-2010"
+    },
+    {
+      "title": "Foxhall Woods",
+      "date": "2013-06-19",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Foxhall Woods",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Neil Carter",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event3.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#55"
+      },
+      "id": "foxhall-woods-2013"
+    },
+    {
+      "title": "Foxhall Woods and Rushmere Heath",
+      "date": "2012-07-25",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Foxhall Woods",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event5.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#48"
+      },
+      "id": "foxhall-woods-and-rushmere-heath"
+    },
+    {
+      "title": "Gunton and Corton Denes",
+      "date": "1999-09-19",
+      "league": false,
+      "area": "Gunton Denes and Dip Farm",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/1998-1999/19091999.html"
+      },
+      "id": "gunton-and-corton-denes"
+    },
+    {
+      "title": "Gunton Denes and Dip Farm",
+      "date": "2015-07-05",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Gunton Denes and Dip Farm",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Colin Butler",
+        "organiser": "Colin Butler"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event3.pdf"
+      },
+      "id": "gunton-denes-and-dip-farm-2015"
+    },
+    {
+      "title": "Gunton Denes and Dip Farm",
+      "date": "2019-06-23",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Gunton Denes and Dip Farm",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Colin Butler",
+        "organiser": "Colin Butler",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV2/",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#91"
+      },
+      "id": "gunton-denes-and-dip-farm-2019"
+    },
+    {
+      "title": "Gunton Denes",
+      "date": "2017-06-11",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Gunton Denes and Dip Farm",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Colin Butler",
+        "organiser": "Colin Butler"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/Gunton_Denes_2017_Results.pdf",
+        "other": [
+          {
+            "label": "Photos",
+            "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=1907709609445080"
+          }
+        ]
+      },
+      "id": "gunton-denes"
+    },
+    {
+      "title": "Hardwick Heath",
+      "date": "2009-06-24",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Hardwick Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event3.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#15"
+      },
+      "id": "hardwick-heath-2009"
+    },
+    {
+      "title": "Hardwick Heath",
+      "date": "2012-06-27",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Hardwick Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event3.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#46"
+      },
+      "id": "hardwick-heath-2012"
+    },
+    {
+      "title": "Hardwick Heath",
+      "date": "2016-06-05",
+      "level": "Local",
+      "eventType": "Score Course",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Hardwick Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Louise Walker",
+        "organiser": "Louise Walker",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "other": [
+          {
+            "label": "Option A",
+            "url": "http://www.suffoc.co.uk/results/SummerSeries/ss16event1A.pdf"
+          },
+          {
+            "label": "Option B",
+            "url": "http://www.suffoc.co.uk/results/SummerSeries/ss16event1B.pdf"
+          },
+          {
+            "label": "Option C",
+            "url": "http://www.suffoc.co.uk/results/SummerSeries/ss16event1C.pdf"
+          }
+        ]
+      },
+      "id": "hardwick-heath-2016"
+    },
+    {
+      "title": "Hardwick Heath",
+      "date": "2019-08-10",
+      "level": "Local",
+      "league": false,
+      "area": "Hardwick Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Louise Walker",
+        "organiser": "Louise Walker"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Hardwick_10th_August_2019_Results.pdf",
+        "other": [
+          {
+            "label": "Photos (Facebook album)",
+            "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=2358037714412265"
+          }
+        ]
+      },
+      "id": "hardwick-heath-2019"
+    },
+    {
       "title": "SUFFOC Mid-Week Street-O 2 Hardwick",
       "date": "2026-12-08",
       "level": "Local",
@@ -270,6 +1276,699 @@
       "id": "hardwick-street-o-2"
     },
     {
+      "title": "Haughley Park",
+      "date": "2010-10-03",
+      "series": "Yvette Baker Trophy",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Rob Coulter",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2010/haughley2010final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#29",
+        "other": [
+          {
+            "label": "YBT Overall Result",
+            "url": "http://www.suffoc.co.uk/results/2010/YBTClubRes.pdf"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2010/haughley2010splits.htm"
+          }
+        ]
+      },
+      "id": "haughley-park-2010"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2011-09-04",
+      "level": "Local",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Rod Mansel",
+        "controller": "Clive Coles"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2011/haughley2011final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#37",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2011/haughley2011splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=4938"
+          }
+        ]
+      },
+      "id": "haughley-park-2011"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2013-09-29",
+      "level": "Local",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Phil Halford",
+        "organiser": "Will Harrison",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2013/haughley2013final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#57",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2013/haughley2013splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6786"
+          }
+        ]
+      },
+      "id": "haughley-park-2013"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2014-07-16",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Roderick Mansel",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event4.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#65"
+      },
+      "id": "haughley-park-2014"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2015-06-18",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Phil Halford",
+        "organiser": "Phil Halford",
+        "controller": "Clive Coles"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event2.pdf"
+      },
+      "id": "haughley-park-2015-06-18"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2015-09-05",
+      "level": "Local",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Roderick Mansel"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2015.html"
+      },
+      "id": "haughley-park-2015"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2017-09-23",
+      "level": "Local",
+      "eventType": "Score Course",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Rod Mansel",
+        "organiser": "Rod Mansel",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/Haughley_23_09_17.html",
+        "other": [
+          {
+            "label": "Chase Answers",
+            "url": "http://www.suffoc.co.uk/results/SummerSeries/AGM_Chase_answers_23_09_17.pdf"
+          },
+          {
+            "label": "Photos",
+            "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=1952384108310963"
+          }
+        ]
+      },
+      "id": "haughley-park-2017"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2020-09-06",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Sarah Mansel"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS20/",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/index.php#101",
+        "other": [
+          {
+            "label": "Routegadget - Score course",
+            "url": "https://www.suffoc.routegadget.co.uk/rg2/index.php#100"
+          }
+        ]
+      },
+      "id": "haughley-park-2020"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2022-10-02",
+      "level": "Regional",
+      "series": "East Anglian Schools Championships",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Simon Hooton",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2022/HaughleyPark",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=85406",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#112",
+        "other": [
+          {
+            "label": "Results of East Anglian Schools Championships",
+            "url": "http://www.suffoc.co.uk/content/east-anglian-schools-championships-2022"
+          }
+        ]
+      },
+      "id": "haughley-park-2022"
+    },
+    {
+      "title": "Haughley Park",
+      "date": "2023-09-03",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Haughley Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Simon Hooton",
+        "controller": "Clive Wilkinson",
+        "others": [
+          {
+            "role": "Assistant Organiser",
+            "name": "Andrew Elliott"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2023/Haughley/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=92277",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#118"
+      },
+      "id": "haughley-park-2023"
+    },
+    {
+      "title": "Haverhill",
+      "date": "2019-06-09",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Haverhill",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "John Clarke",
+        "organiser": "John Clarke",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV1/",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#90"
+      },
+      "id": "haverhill"
+    },
+    {
+      "title": "Holywells and Landseer Parks",
+      "date": "2009-07-22",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Holywells and Landseer Parks",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event5.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#17"
+      },
+      "id": "holywells-and-landseer-parks-2009"
+    },
+    {
+      "title": "Holywells and Landseer Parks",
+      "date": "2010-07-07",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Holywells and Landseer Parks",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event4.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#26"
+      },
+      "id": "holywells-and-landseer-parks-2010"
+    },
+    {
+      "title": "Holywells and Landseer Parks",
+      "date": "2013-07-03",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Holywells and Landseer Parks",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event4.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#56"
+      },
+      "id": "holywells-and-landseer-parks-2013"
+    },
+    {
+      "title": "Holywells and Landseer",
+      "date": "2024-06-02",
+      "level": "Local",
+      "series": [
+        "Simon Peck Summer Series",
+        "Park-O"
+      ],
+      "league": false,
+      "area": "Holywells and Landseer Parks",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Emily Vallow",
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2024/SPSS/EV1_Landseer_Holywells",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#127",
+        "other": [
+          {
+            "label": "Routegadget (Starter & Middle)",
+            "url": "https://www.suffoc.routegadget.co.uk/rg2/#126"
+          }
+        ]
+      },
+      "id": "holywells-and-landseer"
+    },
+    {
+      "title": "Holywells Park 1",
+      "date": "2022-05-22",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Holywells and Landseer Parks",
+      "about": "<p></p>",
+      "officials": {
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2022/Ipswich-O/22_May_Holywells_Park_Results.pdf"
+      },
+      "id": "holywells-park-1"
+    },
+    {
+      "title": "Holywells Park 2",
+      "date": "2022-06-26",
+      "level": "Local",
+      "series": "Park-O",
+      "league": false,
+      "area": "Holywells and Landseer Parks",
+      "about": "<p></p>",
+      "officials": {
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2022/Ipswich-O/Ipswich_O_Results_Holywells_Park_26_June_2022.PDF"
+      },
+      "id": "holywells-park-2"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "1999-02-21",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/1998-1999/22021999.html"
+      },
+      "id": "ickworth-park-1999"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "2001-01-14",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "John Webb",
+        "controller": "Roger Orpin"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/Ickworth2001Final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/Ickworth2001Splits.htm"
+          }
+        ]
+      },
+      "id": "ickworth-park-2001"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "2003-03-30",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Lowe",
+        "organiser": "Julian Dean",
+        "controller": "Colin West"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/ickworth2003final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/ick2003splits.htm"
+          }
+        ]
+      },
+      "id": "ickworth-park-2003"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "2004-10-03",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Andrew Elliott",
+        "controller": "Steve Robertson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/ickworth2004final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/ickworth2004splits.htm"
+          }
+        ]
+      },
+      "id": "ickworth-park-2004"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "2005-11-06",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Jon Housego",
+        "organiser": "John Webb",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/ickworth2005final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/ickworth2005splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=1115"
+          }
+        ]
+      },
+      "id": "ickworth-park-2005"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "2016-09-25",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Will Harrison",
+        "controller": "Phil Halford"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2016/IckworthPark",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#74",
+        "other": [
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=9192"
+          }
+        ]
+      },
+      "id": "ickworth-park-2016"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "2018-09-23",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Will Harrison",
+        "organiser": "Simon Hooton",
+        "controller": "Bruce Marshall"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2018/Ickworth/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=58407",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#88"
+      },
+      "id": "ickworth-park-2018"
+    },
+    {
+      "title": "Ickworth Park",
+      "date": "2020-03-01",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Clive Wilkinson",
+        "controller": "Colin West"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2020/Ickworth/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=68469",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#98"
+      },
+      "id": "ickworth-park-2020"
+    },
+    {
+      "title": "Ickworth Park - North",
+      "date": "2012-10-14",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Phil Halford",
+        "organiser": "Sarah Mansel",
+        "controller": "Clive Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2012/ickworth2012final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#49",
+        "other": [
+          {
+            "label": "String Course",
+            "url": "http://www.suffoc.co.uk/results/2012/ickworth2012string.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2012/ickworth2012splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://splitsbrowser.org.uk/splitsgraph.php?eventId=6031"
+          }
+        ]
+      },
+      "id": "ickworth-park-north-2012"
+    },
+    {
+      "title": "Ickworth Park - North",
+      "date": "2024-04-21",
+      "level": "Regional",
+      "series": "Yvette Baker Trophy",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Phil Halford",
+        "organiser": "Will Harrison",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=96568",
+        "other": [
+          {
+            "label": "Results, Split Times and YB results",
+            "url": "http://www.suffoc.co.uk/results/2024/Ickworth"
+          },
+          {
+            "label": "Routegagdet",
+            "url": "https://www.suffoc.routegadget.co.uk/rg2/#123"
+          }
+        ]
+      },
+      "id": "ickworth-park-north-2024"
+    },
+    {
+      "title": "Ickworth Park - South",
+      "date": "2009-11-08",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Peter Warland",
+        "controller": "Steve Nobbs"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/ickworth2009final.htm#brown",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#19",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/ickworth2009splits.htm"
+          }
+        ]
+      },
+      "id": "ickworth-park-south-2009"
+    },
+    {
+      "title": "Ickworth Park - South",
+      "date": "2010-04-25",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Rod Mansel",
+        "organiser": "Alan Anstead",
+        "controller": "Simon Peck",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Lenka Anstead"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2010/ickworth2010final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#21",
+        "other": [
+          {
+            "label": "String & Off-String Courses",
+            "url": "http://www.suffoc.co.uk/results/2010/ickworth2010string.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2010/ickworth2010splits.htm"
+          }
+        ]
+      },
+      "id": "ickworth-park-south-2010"
+    },
+    {
+      "title": "Ickworth Park - South",
+      "date": "2014-09-28",
+      "level": "Regional",
+      "league": false,
+      "area": "Ickworth Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Phil Halford",
+        "controller": "Michael Chopping"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2014/ickworth2014final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#66",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2014/ickworth2014splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraphjs.php?eventId=7652"
+          }
+        ]
+      },
+      "id": "ickworth-park-south-2014"
+    },
+    {
       "title": "Ickworth Park - South",
       "date": "2025-03-02",
       "level": "Regional",
@@ -295,6 +1994,346 @@
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#132"
       },
       "id": "ickworth-park"
+    },
+    {
+      "title": "Ipswich High School, Woolverstone Park",
+      "date": "2015-07-14",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Ipswich High School",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Martin Hore"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event4.pdf"
+      },
+      "id": "ipswich-high-school-woolverstone-park"
+    },
+    {
+      "title": "Ipswich High School, Woolverstone",
+      "date": "2017-07-09",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Ipswich High School",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Sally Wilkinson",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss17event3",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#78",
+        "other": [
+          {
+            "label": "Photos",
+            "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=1921915241357850"
+          }
+        ]
+      },
+      "id": "ipswich-high-school-woolverstone"
+    },
+    {
+      "title": "Kesgrave East",
+      "date": "2014-07-02",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Kesgrave",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Neil Carter",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event3.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#64"
+      },
+      "id": "kesgrave-east"
+    },
+    {
+      "title": "Kesgrave - Grange Farm Estate",
+      "date": "2013-10-12",
+      "level": "Local",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Kesgrave",
+      "about": "<p></p>",
+      "resultLinks": {
+        "other": [
+          {
+            "label": "AGM Score",
+            "url": "http://www.suffoc.co.uk/results/AGM/AGM2013.html"
+          }
+        ]
+      },
+      "id": "kesgrave-grange-farm-estate"
+    },
+    {
+      "title": "King's Forest",
+      "date": "2006-11-26",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Clive Coles",
+        "controller": "Steve Nobbs"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/kings2006final.html",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/kings2006splits.html"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=1902"
+          }
+        ]
+      },
+      "id": "king-s-forest-2006"
+    },
+    {
+      "title": "King's Forest",
+      "date": "2008-02-17",
+      "level": "Regional",
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Lowe",
+        "organiser": "Andrew Elliott",
+        "controller": "Andrew Cordle"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/kings2008classfinal.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#4",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/kings2008classsplits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=2671"
+          }
+        ]
+      },
+      "id": "king-s-forest-2008"
+    },
+    {
+      "title": "King's Forest",
+      "date": "2010-02-13",
+      "level": "Regional",
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Steve Bones",
+        "organiser": "Simon Hooton",
+        "controller": "John Collyer"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2010/kings2010final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#20",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2010/kings2010splits.htm"
+          }
+        ]
+      },
+      "id": "king-s-forest-2010"
+    },
+    {
+      "title": "King's Forest",
+      "date": "2024-02-18",
+      "level": "Regional",
+      "series": "Compass Sport Heat",
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Peter Woods",
+        "organiser": "Sally Wilkinson",
+        "controller": "Michael Chopping"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/CSC_2024/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=95246",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#121"
+      },
+      "id": "king-s-forest-2024"
+    },
+    {
+      "title": "King's Forest - North East",
+      "date": "2013-11-03",
+      "level": "Regional",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Andrew Elliott",
+        "controller": "Bruce Marshall"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2013/kings2013final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#58",
+        "other": [
+          {
+            "label": "String Results",
+            "url": "http://www.suffoc.co.uk/results/2013/kings2013string.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2013/kings2013splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6862"
+          }
+        ]
+      },
+      "id": "king-s-forest-north-east-2013"
+    },
+    {
+      "title": "King's Forest - North East",
+      "date": "2015-11-22",
+      "level": "Regional",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Sarah Mansel",
+        "controller": "Bruce Marshall"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2015/KingsNorthEast/",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#71",
+        "other": [
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=8535"
+          }
+        ]
+      },
+      "id": "king-s-forest-north-east-2015"
+    },
+    {
+      "title": "King's Forest - North East",
+      "date": "2017-10-08",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Andrew Elliott",
+        "controller": "Phil Halford"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2017/KingsNE/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=51977",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#80"
+      },
+      "id": "king-s-forest-north-east-2017"
+    },
+    {
+      "title": "King's Forest - North",
+      "date": "2016-11-13",
+      "level": "Regional",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Phil Halford",
+        "organiser": "Louise Walker",
+        "controller": "Michael Chopping"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2016/KingsForest",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#75",
+        "other": [
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=9312"
+          }
+        ]
+      },
+      "id": "king-s-forest-north"
+    },
+    {
+      "title": "King's Forest - South",
+      "date": "2011-11-13",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Sally Wilkinson",
+        "controller": "Clive Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2011/kings2011final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#39",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2011/kings2011splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://splitsbrowser.org.uk/splitsgraph.php?eventId=5170"
+          }
+        ]
+      },
+      "id": "king-s-forest-south"
+    },
+    {
+      "title": "King's Forest - Wordwell",
+      "date": "2022-11-20",
+      "level": "Regional",
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Phil Halford",
+        "organiser": "Will Harrison",
+        "controller": "Bruce Marshall"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2022/Wordwell",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=86278",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#113"
+      },
+      "id": "king-s-forest-wordwell"
     },
     {
       "title": "King's Forest - East",
@@ -346,6 +2385,432 @@
       "id": "kings-forest-west-stow"
     },
     {
+      "title": "Knettishall Heath",
+      "date": "2000-11-19",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Coles",
+        "organiser": "Goff Hill",
+        "controller": "Pat Martin"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2001final.htm"
+      },
+      "id": "knettishall-heath-2000"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2003-01-12",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Andrew Elliott",
+        "controller": "Bruce Marshall"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2003final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/knet2003splits.htm"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2003"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2004-02-01",
+      "level": "Regional",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Bill McLean",
+        "controller": "Norman King",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Yvonne McLean"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2004final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/knettishall2004splits.htm"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2004"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2006-01-08",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Perry Mole",
+        "organiser": "Andrew Elliott",
+        "controller": "Graham Louth"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/knettishall2006final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/knettishall2006splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=1228"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2006"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2008-01-06",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Clive Wilkinson",
+        "controller": "John Webb"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/knettishall2008final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#3",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/knettishall2008splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=2622"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2008"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2009-02-22",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Anne Elvidge",
+        "organiser": "Simon Hooton",
+        "controller": "John Webb"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/Knettishall09final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#11",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/knettishall09splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=3227"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2009"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2011-01-09",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Clive Wilkinson",
+        "controller": "Steve Nobbs"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2011/knettishall2011final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#31",
+        "other": [
+          {
+            "label": "String Course",
+            "url": "http://www.suffoc.co.uk/results/2011/knettishall2011string.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2011/knettishall2011splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=4336"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2011"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2012-01-29",
+      "level": "Local",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2012/knettishall2012.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#41",
+        "other": [
+          {
+            "label": "Routegadget (Score Course)",
+            "url": "http://www.suffoc.routegadget.co.uk/rg2/#40"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2012"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2013-12-01",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Clive Wilkinson",
+        "controller": "Alan Bedder"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2013/knettishall2013final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#59",
+        "other": [
+          {
+            "label": "String Results",
+            "url": "http://www.suffoc.co.uk/results/2013/knettishall2013string.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2013/knettishall2013splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6934"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2013"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2015-01-25",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Andrew Elliott",
+        "controller": "Clive Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2015/knettishall2015results.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#68",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2015/knettishall2015splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=7898"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2015"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2017-02-26",
+      "level": "Regional",
+      "series": "Yvette Baker Trophy",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Sally Wilkinson",
+        "controller": "Steve Nobbs"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2017/Knettishall/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=47110",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#77",
+        "other": [
+          {
+            "label": "YBT Qualifier Results",
+            "url": "http://www.suffoc.co.uk/results/2017/YBTQualifier/team_yvette_baker_trophy_qualifier.html"
+          },
+          {
+            "label": "Captain's report: YBT",
+            "url": "http://www.suffoc.co.uk/results/2017/YBTQualifier/YBT_heat_report_2017.pdf"
+          }
+        ]
+      },
+      "id": "knettishall-heath-2017"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2019-02-10",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Louise Walker",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/Knettishall/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=60518",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#89"
+      },
+      "id": "knettishall-heath-2019"
+    },
+    {
+      "title": "Knettishall Heath",
+      "date": "2020-01-12",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Knettishall Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "John Clarke",
+        "organiser": "Will Harrison",
+        "controller": "Kim Eden"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2020/Knettishall/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=67683",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#97"
+      },
+      "id": "knettishall-heath-2020"
+    },
+    {
+      "title": "Martlesham Heath",
+      "date": "2009-07-08",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Martlesham Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event4.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#16"
+      },
+      "id": "martlesham-heath-2009"
+    },
+    {
+      "title": "Martlesham Heath",
+      "date": "2010-09-25",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Martlesham Heath",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2010.html",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#28"
+      },
+      "id": "martlesham-heath-2010"
+    },
+    {
+      "title": "Martlesham Heath",
+      "date": "2013-06-05",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Martlesham Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event2.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#53"
+      },
+      "id": "martlesham-heath-2013"
+    },
+    {
+      "title": "Moreton Hall",
+      "date": "2016-06-22",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Moreton Hall",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Clive Wilkinson",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event2.pdf"
+      },
+      "id": "moreton-hall-2016"
+    },
+    {
+      "title": "Moreton Hall",
+      "date": "2018-07-08",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Moreton Hall",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Phil Halford",
+        "organiser": "Phil Halford",
+        "controller": "Paul Lowe",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Paul Lowe"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS18EV2/",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#86"
+      },
+      "id": "moreton-hall-2018"
+    },
+    {
       "title": "Needham Lakes",
       "date": "2026-07-05",
       "level": "Local",
@@ -375,6 +2840,95 @@
       "id": "needham-2026"
     },
     {
+      "title": "Needham Lakes",
+      "date": "2018-07-15",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Needham Market",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Chris Gay",
+        "organiser": "Chris Gay",
+        "controller": "Paul Lowe",
+        "others": [
+          {
+            "role": "Planner",
+            "name": "Pete Gay"
+          },
+          {
+            "role": "Organiser",
+            "name": "Pete Gay"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS18EV3/",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#87"
+      },
+      "id": "needham-lakes-2018"
+    },
+    {
+      "title": "Needham Lakes",
+      "date": "2022-07-17",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Needham Market",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Simon Hooton"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/SummerSeries/SS22EV3",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=83548",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#111",
+        "other": [
+          {
+            "label": "Total Course Summary",
+            "url": "https://suffoc.co.uk/results/SummerSeries/SS22EV3/Needham_total_course_summary.pdf"
+          }
+        ]
+      },
+      "id": "needham-lakes-2022"
+    },
+    {
+      "title": "Needham Market",
+      "date": "2011-07-06",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Needham Market",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event4.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#35"
+      },
+      "id": "needham-market-2011"
+    },
+    {
+      "title": "Needham Market",
+      "date": "2015-05-31",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Needham Market",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Sarah Mansel"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event1.pdf"
+      },
+      "id": "needham-market-2015"
+    },
+    {
       "title": "Needham Market",
       "date": "2025-07-16",
       "level": "Local",
@@ -399,6 +2953,51 @@
         ]
       },
       "id": "needham-market"
+    },
+    {
+      "title": "Nowton and Hardwick",
+      "date": "2021-09-05",
+      "level": "Regional",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Butt",
+        "organiser": "Sally Wilkinson",
+        "controller": "Steve Nobbs",
+        "others": [
+          {
+            "role": "Controller",
+            "name": "Clive Wilkinson"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2021/Nowton/index.html",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=77056",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#105"
+      },
+      "id": "nowton-and-hardwick-2021"
+    },
+    {
+      "title": "Nowton and Hardwick",
+      "date": "2023-01-08",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Sarah Mansel",
+        "controller": "Peter Woods"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2023/Nowton",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=86876",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#114"
+      },
+      "id": "nowton-and-hardwick-2023"
     },
     {
       "title": "Nowton and Hardwick",
@@ -427,6 +3026,475 @@
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#134"
       },
       "id": "nowton-and-hardwick"
+    },
+    {
+      "title": "Nowton Park 1",
+      "date": "2019-06-01",
+      "level": "Local",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Nowton_Park-O_1st_June_2019_%20Results.pdf"
+      },
+      "id": "nowton-park-1"
+    },
+    {
+      "title": "Nowton Park 2",
+      "date": "2019-09-07",
+      "level": "Local",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Will Harrison",
+        "organiser": "Will Harrison"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Nowton_Park_07_September_2019_Results.pdf"
+      },
+      "id": "nowton-park-2"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2000-09-24",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/24092000.html"
+      },
+      "id": "nowton-park-2000"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2006-09-10",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Anne Elvidge",
+        "organiser": "Neil Carter",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/nowton06final.htm"
+      },
+      "id": "nowton-park-2006"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2009-06-07",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Alan Anstead",
+        "controller": "Paul Lowe",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Lenka Anstead"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/nowton09final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#13"
+      },
+      "id": "nowton-park-2009"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2010-05-26",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Rod Mansel",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event1.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#23"
+      },
+      "id": "nowton-park-2010"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2013-05-22",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Sarah Mansel"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event1.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#52"
+      },
+      "id": "nowton-park-2013"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2014-06-08",
+      "level": "Local",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "John Clarke",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2014/nowton2014final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#61",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2014/nowton2014splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=7424"
+          }
+        ]
+      },
+      "id": "nowton-park-2014"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2015-07-22",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "John Clarke",
+        "organiser": "John Clarke"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event5.pdf"
+      },
+      "id": "nowton-park-2015"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2016-07-03",
+      "level": "Local",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Will Harrison",
+        "organiser": "John Clarke",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2016/NowtonPark",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#73",
+        "other": [
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=9086"
+          }
+        ]
+      },
+      "id": "nowton-park-2016-07-03"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2016-09-17",
+      "level": "Local",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Tim Harrison",
+        "organiser": "Will Harrison"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/Peg%20Race%20results%2017%2009%2016.pdf"
+      },
+      "id": "nowton-park-2016"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2017-06-25",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "John Clarke",
+        "organiser": "John Clarke",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/Nowton_Summer_Series_2017_Results.pdf",
+        "other": [
+          {
+            "label": "Photos",
+            "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=1914618325420875"
+          }
+        ]
+      },
+      "id": "nowton-park-2017"
+    },
+    {
+      "title": "Nowton Park",
+      "date": "2024-03-24",
+      "level": "Local",
+      "league": false,
+      "area": "Nowton Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Clive Wilkinson",
+        "controller": "Sally Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2024/Nowton",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=95938",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#122"
+      },
+      "id": "nowton-park-2024"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2000-03-26",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Steve Scoffin",
+        "organiser": "Louise Walker",
+        "controller": "John Webb"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/26032000.html"
+      },
+      "id": "orwell-country-park-bridge-wood-2000"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2001-09-30",
+      "eventType": "AGM",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/BridgeWood2001.html"
+      },
+      "id": "orwell-country-park-bridge-wood-2001"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2005-04-23",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/eveningstar.htm"
+      },
+      "id": "orwell-country-park-bridge-wood-2005"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2007-09-09",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Neil Carter",
+        "organiser": "Clive Wilkinson",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/bridgewood2007final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#1"
+      },
+      "id": "orwell-country-park-bridge-wood-2007-09-09"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2007-09-30",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2007.html"
+      },
+      "id": "orwell-country-park-bridge-wood-2007"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2008-07-02",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event4.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#8"
+      },
+      "id": "orwell-country-park-bridge-wood-2008"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2009-09-27",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Andrew Elliott"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2009.html",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#18"
+      },
+      "id": "orwell-country-park-bridge-wood-2009"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2010-05-23",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Neil Carter",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2010/bridge2010final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#22"
+      },
+      "id": "orwell-country-park-bridge-wood-2010"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2013-06-08",
+      "level": "Local",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Bryn Wilkinson",
+        "organiser": "Louise Walker",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2013/bridge2013.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#54"
+      },
+      "id": "orwell-country-park-bridge-wood-2013"
+    },
+    {
+      "title": "Orwell Country Park - Bridge Wood",
+      "date": "2018-06-10",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Clive Wilkinson",
+        "controller": "Paul Lowe",
+        "others": [
+          {
+            "role": "Planner",
+            "name": "Paul Butt"
+          },
+          {
+            "role": "Organiser",
+            "name": "Paul Butt"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS18EV1/",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#85"
+      },
+      "id": "orwell-country-park-bridge-wood-2018"
+    },
+    {
+      "title": "Orwell Country Park - Piper's Vale and Brazier's Wood",
+      "date": "2011-05-25",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event1.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#32"
+      },
+      "id": "orwell-country-park-piper-s-vale-and-brazier-s-wood-2011"
+    },
+    {
+      "title": "Orwell Country Park - Piper's Vale and Brazier's Wood",
+      "date": "2014-06-04",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event1.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#62"
+      },
+      "id": "orwell-country-park-piper-s-vale-and-brazier-s-wood-2014"
+    },
+    {
+      "title": "Orwell Country Park",
+      "date": "2015-06-07",
+      "level": "Local",
+      "league": false,
+      "area": "Orwell Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Neil Carter",
+        "organiser": "Clive Wilkinson",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2015/OrwellCountryPark2015.pdf",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#69"
+      },
+      "id": "orwell-country-park"
     },
     {
       "title": "RAF Honington",
@@ -467,6 +3535,578 @@
         "routegadget": "https://www.boc.routegadget.co.uk/rg2/#65"
       },
       "id": "raf-honington"
+    },
+    {
+      "title": "Ravenswood and Brazier Wood",
+      "date": "2024-07-07",
+      "level": "Local",
+      "series": [
+        "Simon Peck Summer Series",
+        "Park-O"
+      ],
+      "league": false,
+      "area": "Ravenswood and Brazier Wood",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Adam Willis",
+        "organiser": "Clive Wilkinson",
+        "controller": "Clive Wilkinson"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2024/SPSS/EV2_Ravenswood",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#124"
+      },
+      "id": "ravenswood-and-brazier-wood"
+    },
+    {
+      "title": "Rendlesham Forest",
+      "date": "2002-01-13",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Bert Park",
+        "organiser": "John Webb",
+        "controller": "Clarissa Napier"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/Rendlesham2002Final.html",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/Rendlesham2002FinalSplits.html"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-2002"
+    },
+    {
+      "title": "Rendlesham Forest",
+      "date": "2004-03-21",
+      "level": "Regional",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Coles",
+        "organiser": "John Webb",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/rendlesham2004final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/rendlesham2004splits.htm"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-2004"
+    },
+    {
+      "title": "Rendlesham Forest",
+      "date": "2005-10-30",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Lowe",
+        "organiser": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2005.html"
+      },
+      "id": "rendlesham-forest-2005"
+    },
+    {
+      "title": "Rendlesham Forest - Daisy's Wood",
+      "date": "2005-03-06",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Goff Hill",
+        "organiser": "Rob Coulter",
+        "controller": "Clive Coles"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/daisy2005final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/daisy2005splits.htm"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-daisy-s-wood-2005"
+    },
+    {
+      "title": "Rendlesham Forest - Daisy's Wood",
+      "date": "2006-10-29",
+      "eventType": "Score Course",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2006.html"
+      },
+      "id": "rendlesham-forest-daisy-s-wood-2006"
+    },
+    {
+      "title": "Rendlesham Forest - Daisy's Wood",
+      "date": "2007-03-25",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Rob Coulter",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/daisy2007final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/daisy2007splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=2104"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-daisy-s-wood-2007"
+    },
+    {
+      "title": "Rendlesham Forest - Daisy's Wood",
+      "date": "2013-01-20",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Lowe",
+        "organiser": "Sally Wilkinson",
+        "controller": "John Collyer"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2013/daisy2013final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#51",
+        "other": [
+          {
+            "label": "String Course",
+            "url": "http://www.suffoc.co.uk/results/2013/daisy2013string.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2013/daisy2013splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6230"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-daisy-s-wood-2013"
+    },
+    {
+      "title": "Rendlesham Forest - Daisy's Wood",
+      "date": "2019-12-01",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Rod Mansel",
+        "controller": "Clive Tant"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/Daisy/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=67196",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#96"
+      },
+      "id": "rendlesham-forest-daisy-s-wood-2019"
+    },
+    {
+      "title": "Rendlesham Forest - Hundred Acre Walks",
+      "date": "2011-10-02",
+      "level": "Regional",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Louise Walker",
+        "controller": "Colin West"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2011/hundred2011final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#38",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2011/hundred2011splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=5067"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-hundred-acre-walks"
+    },
+    {
+      "title": "Rendlesham Forest - North",
+      "date": "2002-11-03",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Wilson McLean",
+        "organiser": "Paul Lowe",
+        "controller": "Martin Sellens"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/rendnorth2002final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/rendnorth2002splits.htm"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-north"
+    },
+    {
+      "title": "Rendlesham Forest - Tangham",
+      "date": "2007-11-25",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Anne Elvidge",
+        "organiser": "Chris Davies",
+        "controller": "Colin West"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/tangham2007final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#2",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/tangham2007splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=2575"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-tangham-2007"
+    },
+    {
+      "title": "Rendlesham Forest - Tangham",
+      "date": "2008-11-23",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Rob Coulter",
+        "controller": "Paul Beckett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/tangham08final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#9",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/tangham08splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=3116"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-tangham-2008"
+    },
+    {
+      "title": "Rendlesham Forest - Tangham",
+      "date": "2015-10-04",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Sally Wilkinson",
+        "controller": "Paul Beckett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2015/rendleshamsouth/",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#70",
+        "other": [
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=8395"
+          }
+        ]
+      },
+      "id": "rendlesham-forest-tangham-2015"
+    },
+    {
+      "title": "Rendlesham Forest - Tangham",
+      "date": "2023-02-05",
+      "level": "Regional",
+      "series": "East Anglian Championships",
+      "league": false,
+      "area": "Rendlesham Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Clive Wilkinson",
+        "controller": "Colin West"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2023/Tangham",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=87326",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#115"
+      },
+      "id": "rendlesham-forest-tangham-2023"
+    },
+    {
+      "title": "RHS Holbrook",
+      "date": "2021-07-18",
+      "level": "Local",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Royal Hospital School",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Simon Hooton"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/SS21EV3",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#104"
+      },
+      "id": "rhs-holbrook"
+    },
+    {
+      "title": "Royal Hospital School",
+      "date": "2024-02-24",
+      "level": "Local",
+      "league": false,
+      "area": "Royal Hospital School",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Gareth Radcliffe",
+        "organiser": "Gareth Radcliffe",
+        "controller": "Clive Wilkinson",
+        "others": [
+          {
+            "role": "Planner",
+            "name": "Sammy Gibbs"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2024/RHS/"
+      },
+      "id": "royal-hospital-school"
+    },
+    {
+      "title": "Rushmere Country Park",
+      "date": "2022-03-06",
+      "level": "Major",
+      "series": [
+        "UK Orienteering League",
+        "British Middle Distance Championships"
+      ],
+      "league": false,
+      "area": "Rushmere Country Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Michael Chopping",
+        "organiser": "Freya Askham",
+        "controller": "Jeff Baker"
+      },
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2022/BMDC2022/",
+        "routegadget": "https://www.boc.routegadget.co.uk/rg2/#44"
+      },
+      "id": "rushmere-country-park"
+    },
+    {
+      "title": "Sandringham Royal Park",
+      "date": "2024-03-09",
+      "level": "National",
+      "series": [
+        "UK Orienteering League",
+        "East Anglian Championships",
+        "Midland and East Anglian Championships"
+      ],
+      "league": false,
+      "area": "Sandringham",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Freya Askham",
+        "organiser": "Alan Bedder",
+        "controller": "Jeff Baker"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2024/Midland/index.html",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=95603",
+        "routegadget": "https://www.noroc.routegadget.co.uk/rg2/#129&course=10"
+      },
+      "id": "sandringham-royal-park"
+    },
+    {
+      "title": "Shouldham Warren and The Sincks",
+      "date": "2018-03-11",
+      "level": "Regional",
+      "series": "Compass Sport Heat",
+      "league": false,
+      "area": "Shouldham",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Alan Bedder",
+        "controller": "Paul Beckett",
+        "others": [
+          {
+            "role": "Controller",
+            "name": "Michael Chopping"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2018/Shouldham-CSC/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=54021",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#83",
+        "other": [
+          {
+            "label": "CSC Team Results",
+            "url": "http://www.suffoc.co.uk/results/2018/Shouldham-CSC/CSCOnly/"
+          }
+        ]
+      },
+      "id": "shouldham-warren-and-the-sincks"
+    },
+    {
+      "title": "Shrubland Park",
+      "date": "2002-04-07",
+      "league": false,
+      "area": "Shrubland Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Lowe",
+        "organiser": "Andrew Elliott",
+        "controller": "Wilson McLean"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/shrubland2002final.html",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/shrubland2002splits.html"
+          }
+        ]
+      },
+      "id": "shrubland-park-2002"
+    },
+    {
+      "title": "Shrubland Park",
+      "date": "2003-09-14",
+      "league": false,
+      "area": "Shrubland Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Louise Walker"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/shrubland2003final.html"
+      },
+      "id": "shrubland-park-2003"
+    },
+    {
+      "title": "Shrubland Park",
+      "date": "2005-09-25",
+      "league": false,
+      "area": "Shrubland Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Perry Mole",
+        "organiser": "Louise Walker",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/shrubland2005.htm"
+      },
+      "id": "shrubland-park-2005"
+    },
+    {
+      "title": "Shrubland",
+      "date": "1998-09-20",
+      "league": false,
+      "area": "Shrubland Park",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/1998-1999/20091998.html"
+      },
+      "id": "shrubland"
+    },
+    {
+      "title": "Shrublands",
+      "date": "1999-10-31",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Shrubland Park",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Anne Elvidge",
+        "organiser": "Richard Johnson",
+        "controller": "Steve Nobbs",
+        "others": [
+          {
+            "role": "Planner",
+            "name": "Simon Peck"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/1998-1999/31101999.html"
+      },
+      "id": "shrublands"
     },
     {
       "title": "SUFFOC Mid-Week Street-O 3 Claydon",
@@ -537,6 +4177,47 @@
         "controller": "<p>My task as Controller was made easy by the efficient organisation by all the helpers. And many thanks to Gareth for his excellent courses. Hope you all enjoyed your courses on a sunny afternoon in Sudbury. We received lots of positive comments about the courses, it caught a few runners out.</p><p>Richard Bonnett</p>"
       },
       "id": "sudbury-2026"
+    },
+    {
+      "title": "Sudbury Meadows",
+      "date": "2010-06-23",
+      "series": "Simon Peck Summer Series",
+      "league": false,
+      "area": "Sudbury",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Lenka Anstead",
+        "organiser": "Simon Peck"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event3.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#25"
+      },
+      "id": "sudbury-meadows"
+    },
+    {
+      "title": "Sudbury Urban",
+      "date": "2023-05-20",
+      "level": "Regional",
+      "series": [
+        "UK Orienteering League",
+        "Southern England Orienteering Urban League",
+        "East Anglian Urban League"
+      ],
+      "league": false,
+      "area": "Sudbury",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "John Clarke",
+        "controller": "Michael Chopping"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2023/Sudbury",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=89672",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#116"
+      },
+      "id": "sudbury-urban-2023"
     },
     {
       "title": "SUFFOC Mid-Week Street-O 1 Combs Ford",
@@ -625,6 +4306,231 @@
       "id": "suffoc-mid-week-street-o-5-hadleigh"
     },
     {
+      "title": "Sutton Common",
+      "date": "1999-01-17",
+      "league": false,
+      "area": "Sutton Common",
+      "about": "<p></p>",
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/1998-1999/17011999.html"
+      },
+      "id": "sutton-common-1999"
+    },
+    {
+      "title": "Sutton Common",
+      "date": "2000-01-09",
+      "league": false,
+      "area": "Sutton Common",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "John Webb",
+        "organiser": "Mike Sherwen",
+        "controller": "Bill McLean"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/09012000.html"
+      },
+      "id": "sutton-common-2000"
+    },
+    {
+      "title": "Sutton Common",
+      "date": "2001-11-04",
+      "series": [
+        "East Anglian League",
+        "Yvette Baker Trophy"
+      ],
+      "league": false,
+      "area": "Sutton Common",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Coles",
+        "organiser": "Yvonne McLean",
+        "controller": "Steve Robertson"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/sutton2001final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/sutton2001splits.htm"
+          }
+        ]
+      },
+      "id": "sutton-common-2001"
+    },
+    {
+      "title": "Sutton Common",
+      "date": "2004-11-28",
+      "level": "Regional",
+      "league": false,
+      "area": "Sutton Common",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Anne Elvidge",
+        "organiser": "Goff Hill",
+        "controller": "Bert Park",
+        "others": [
+          {
+            "role": "Organiser",
+            "name": "Rob Coulter"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/sutton2004final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/sutton2004splits.htm"
+          }
+        ]
+      },
+      "id": "sutton-common-2004"
+    },
+    {
+      "title": "Sutton Common",
+      "date": "2007-01-14",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Sutton Common",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Mike Sherwen",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/sutton2007final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/sutton2007splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=1958"
+          }
+        ]
+      },
+      "id": "sutton-common-2007"
+    },
+    {
+      "title": "Sutton Common",
+      "date": "2009-01-18",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Sutton Common",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Louise Walker",
+        "controller": "Paul Lowe"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/sutton09final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#10",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/sutton09splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=3180"
+          }
+        ]
+      },
+      "id": "sutton-common-2009"
+    },
+    {
+      "title": "Tunstall Forest",
+      "date": "2003-11-02",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Mike Sherwen",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2000-2004/tunstall2003final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2000-2004/tunstall2003splits.htm"
+          }
+        ]
+      },
+      "id": "tunstall-forest-2003"
+    },
+    {
+      "title": "Tunstall Forest",
+      "date": "2021-12-05",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Louise Walker",
+        "controller": "Colin West"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2021/Tunstall/index.html",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=78972",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#107"
+      },
+      "id": "tunstall-forest-2021"
+    },
+    {
+      "title": "Tunstall Forest - Barnes Carr and The Birches",
+      "date": "2024-12-01",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Louise Walker",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "results": "http://suffoc.co.uk/results/2024/Tunstall",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#130",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=101867"
+      },
+      "id": "tunstall-forest-barnes-carr-and-the-birches-2024"
+    },
+    {
+      "title": "Tunstall Forest - North",
+      "date": "2005-01-23",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Andrew Elliott",
+        "controller": "Paul Beckett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/tunstallnorth2005final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/tunstallnorth2005splits.htm"
+          }
+        ]
+      },
+      "id": "tunstall-forest-north-2005"
+    },
+    {
       "title": "Tunstall Forest - North",
       "date": "2026-01-18",
       "level": "Regional",
@@ -651,6 +4557,131 @@
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#135"
       },
       "id": "tunstall-forest-north"
+    },
+    {
+      "title": "Tunstall Forest - South East",
+      "date": "2006-03-26",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Paul Lowe",
+        "organiser": "Rob Coulter",
+        "controller": "Bert Park"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2005-2009/tunstallse2006final.htm",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2005-2009/tunstallse2006splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=1380"
+          }
+        ]
+      },
+      "id": "tunstall-forest-south-east"
+    },
+    {
+      "title": "Tunstall Forest - South West",
+      "date": "2014-02-23",
+      "level": "Regional",
+      "series": "Yvette Baker Trophy",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Sally Wilkinson",
+        "controller": "Richard Bonnett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2014/tunstall2014final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#60",
+        "other": [
+          {
+            "label": "YBT Qualifier",
+            "url": "http://www.suffoc.co.uk/results/2014/YBCLUBResult.pdf"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2014/tunstall2014splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=7072"
+          }
+        ]
+      },
+      "id": "tunstall-forest-south-west-2014"
+    },
+    {
+      "title": "Tunstall Forest - South West",
+      "date": "2016-02-14",
+      "level": "Regional",
+      "series": "East Anglian Championships",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sarah Mansel",
+        "organiser": "Rod Mansel",
+        "controller": "John Collyer"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2016/TunstallSW",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#72",
+        "other": [
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=8700"
+          }
+        ]
+      },
+      "id": "tunstall-forest-south-west-2016"
+    },
+    {
+      "title": "Tunstall Forest - South West",
+      "date": "2018-02-25",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Clive Wilkinson",
+        "organiser": "Louise Walker",
+        "controller": "Paul Beckett"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2018/TunstallSW/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=53812",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#82"
+      },
+      "id": "tunstall-forest-south-west-2018"
+    },
+    {
+      "title": "Tunstall Forest - Viking",
+      "date": "2023-11-26",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "Tunstall Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Martin Hore",
+        "organiser": "Simon Hooton",
+        "controller": "Paul Beckett"
+      },
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2023/Tunstall",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=94115",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#120"
+      },
+      "id": "tunstall-forest-viking"
     },
     {
       "title": "Tunstall Forest Barnes Carr and The Birches",
@@ -750,6 +4781,241 @@
       "id": "tunstall"
     },
     {
+      "title": "Wattisham Airfield",
+      "date": "2016-09-01",
+      "level": "Local",
+      "league": false,
+      "area": "Wattisham Airfield",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Jonathan Creak",
+        "organiser": "Jonathan Creak"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/Wattisham%20results%2001%2009%2016.pdf"
+      },
+      "id": "wattisham-airfield"
+    },
+    {
+      "title": "West Harling Heath",
+      "date": "2010-11-07",
+      "series": [
+        "East Anglian League",
+        "Essex and Suffolk Schools Orienteering League"
+      ],
+      "league": false,
+      "area": "West Harling Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Anne Elvidge",
+        "organiser": "Andrew Elliott",
+        "controller": "Colin West",
+        "others": [
+          {
+            "role": "Planner",
+            "name": "Simon Peck"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2010/westharling2010final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#30",
+        "other": [
+          {
+            "label": "String & Off-String Courses",
+            "url": "http://www.suffoc.co.uk/results/2010/westharling2010string.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2010/westharling2010splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=4270"
+          }
+        ]
+      },
+      "id": "west-harling-heath-2010"
+    },
+    {
+      "title": "West Harling Heath",
+      "date": "2012-02-26",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "West Harling Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Hooton",
+        "organiser": "Phil Halford",
+        "controller": "Steve Nobbs"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2012/westharling2012final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#42",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2012/westharling2012splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=5395"
+          }
+        ]
+      },
+      "id": "west-harling-heath-2012-02-26"
+    },
+    {
+      "title": "West Harling Heath",
+      "date": "2012-11-18",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "West Harling Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Simon Peck",
+        "organiser": "Andrew Elliott",
+        "controller": "Paul Beckett",
+        "others": [
+          {
+            "role": "Planner",
+            "name": "Anne Elvidge"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2012/westharling2012afinal.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#50",
+        "other": [
+          {
+            "label": "String Course",
+            "url": "http://www.suffoc.co.uk/results/2012/westharling2012astring.htm"
+          },
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2012/westharling2012asplits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6126"
+          }
+        ]
+      },
+      "id": "west-harling-heath-2012"
+    },
+    {
+      "title": "West Harling Heath",
+      "date": "2014-11-30",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "West Harling Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Rod Mansel",
+        "organiser": "Louise Walker",
+        "controller": "Kim Eden"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2014/westharling2014final.htm",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#67",
+        "other": [
+          {
+            "label": "Split Times",
+            "url": "http://www.suffoc.co.uk/results/2014/westharling2014splits.htm"
+          },
+          {
+            "label": "Splitsbrowser",
+            "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=7817"
+          }
+        ]
+      },
+      "id": "west-harling-heath-2014"
+    },
+    {
+      "title": "West Harling Heath",
+      "date": "2017-12-03",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "West Harling Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Sally Wilkinson",
+        "organiser": "Rod Mansel",
+        "controller": "Kim Eden",
+        "others": [
+          {
+            "role": "Controller",
+            "name": "Tim Eden"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2017/WestHarling/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=52837",
+        "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#81"
+      },
+      "id": "west-harling-heath-2017"
+    },
+    {
+      "title": "West Harling Heath",
+      "date": "2019-10-05",
+      "level": "Regional",
+      "series": [
+        "East Anglian League",
+        "Autumn in Anglia"
+      ],
+      "league": false,
+      "area": "West Harling Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Andrew Elliott",
+        "organiser": "Phil Halford",
+        "controller": "Mike Edwards"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2019/WestHarling/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=66195",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#93",
+        "other": [
+          {
+            "label": "BOF results",
+            "url": "https://www.britishorienteering.org.uk/index.php?pg=results&eday=73858"
+          }
+        ]
+      },
+      "id": "west-harling-heath-2019"
+    },
+    {
+      "title": "West Harling Heath",
+      "date": "2022-02-06",
+      "level": "Regional",
+      "series": "East Anglian League",
+      "league": false,
+      "area": "West Harling Heath",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Will Harrison",
+        "organiser": "Andrew Elliott",
+        "controller": "Tim Eden",
+        "others": [
+          {
+            "role": "Controller",
+            "name": "Kim Eden"
+          }
+        ]
+      },
+      "resultLinks": {
+        "results": "https://www.suffoc.co.uk/results/2022/WestHarling/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=79718",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#108"
+      },
+      "id": "west-harling-heath-2022"
+    },
+    {
       "title": "West Harling Heath",
       "date": "2025-10-04",
       "level": "Regional",
@@ -776,6 +5042,26 @@
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#133"
       },
       "id": "west-harling-heath"
+    },
+    {
+      "title": "West Stow",
+      "date": "2023-10-07",
+      "level": "Regional",
+      "series": "Essex and Suffolk Schools Orienteering League",
+      "league": false,
+      "area": "King's Forest",
+      "about": "<p></p>",
+      "officials": {
+        "planner": "Stephen Borrill",
+        "organiser": "Louise Walker",
+        "controller": "Phil Halford"
+      },
+      "resultLinks": {
+        "results": "http://www.suffoc.co.uk/results/2023/West_Stow/",
+        "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=93209",
+        "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#119"
+      },
+      "id": "west-stow"
     }
   ]
 }

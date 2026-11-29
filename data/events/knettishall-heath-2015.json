@@ -1,0 +1,28 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2015-01-25",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Hooton",
+    "organiser": "Andrew Elliott",
+    "controller": "Clive Wilkinson"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2015/knettishall2015results.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#68",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2015/knettishall2015splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=7898"
+      }
+    ]
+  }
+}

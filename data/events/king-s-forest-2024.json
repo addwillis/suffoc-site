@@ -1,0 +1,19 @@
+{
+  "title": "King's Forest",
+  "date": "2024-02-18",
+  "level": "Regional",
+  "series": "Compass Sport Heat",
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Peter Woods",
+    "organiser": "Sally Wilkinson",
+    "controller": "Michael Chopping"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/CSC_2024/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=95246",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#121"
+  }
+}

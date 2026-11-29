@@ -1,0 +1,27 @@
+{
+  "title": "Haughley Park",
+  "date": "2010-10-03",
+  "series": "Yvette Baker Trophy",
+  "league": false,
+  "area": "Haughley Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Peck",
+    "organiser": "Rob Coulter",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2010/haughley2010final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#29",
+    "other": [
+      {
+        "label": "YBT Overall Result",
+        "url": "http://www.suffoc.co.uk/results/2010/YBTClubRes.pdf"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2010/haughley2010splits.htm"
+      }
+    ]
+  }
+}

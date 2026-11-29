@@ -1,0 +1,22 @@
+{
+  "title": "Rendlesham Forest - North",
+  "date": "2002-11-03",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Rendlesham Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Wilson McLean",
+    "organiser": "Paul Lowe",
+    "controller": "Martin Sellens"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2000-2004/rendnorth2002final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2000-2004/rendnorth2002splits.htm"
+      }
+    ]
+  }
+}

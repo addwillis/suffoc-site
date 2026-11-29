@@ -1,0 +1,24 @@
+{
+  "title": "Moreton Hall",
+  "date": "2018-07-08",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Moreton Hall",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Phil Halford",
+    "organiser": "Phil Halford",
+    "controller": "Paul Lowe",
+    "others": [
+      {
+        "role": "Organiser",
+        "name": "Paul Lowe"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/SS18EV2/",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#86"
+  }
+}

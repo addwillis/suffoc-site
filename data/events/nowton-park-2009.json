@@ -1,0 +1,22 @@
+{
+  "title": "Nowton Park",
+  "date": "2009-06-07",
+  "league": false,
+  "area": "Nowton Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Clive Wilkinson",
+    "organiser": "Alan Anstead",
+    "controller": "Paul Lowe",
+    "others": [
+      {
+        "role": "Organiser",
+        "name": "Lenka Anstead"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/nowton09final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#13"
+  }
+}

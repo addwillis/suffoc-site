@@ -1,0 +1,23 @@
+{
+  "title": "Haughley Park",
+  "date": "2020-09-06",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Haughley Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Sarah Mansel"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/SS20/",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/index.php#101",
+    "other": [
+      {
+        "label": "Routegadget - Score course",
+        "url": "https://www.suffoc.routegadget.co.uk/rg2/index.php#100"
+      }
+    ]
+  }
+}

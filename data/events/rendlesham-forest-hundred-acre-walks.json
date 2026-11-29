@@ -1,0 +1,31 @@
+{
+  "title": "Rendlesham Forest - Hundred Acre Walks",
+  "date": "2011-10-02",
+  "level": "Regional",
+  "series": [
+    "East Anglian League",
+    "Essex and Suffolk Schools Orienteering League"
+  ],
+  "league": false,
+  "area": "Rendlesham Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Andrew Elliott",
+    "organiser": "Louise Walker",
+    "controller": "Colin West"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2011/hundred2011final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#38",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2011/hundred2011splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=5067"
+      }
+    ]
+  }
+}

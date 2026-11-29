@@ -1,0 +1,24 @@
+{
+  "title": "Broom Hill",
+  "date": "2023-07-09",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Broom Hill and The Dales",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Martin Hore",
+    "organiser": "Martin Hore",
+    "controller": "Sally Wilkinson",
+    "others": [
+      {
+        "role": "Organiser",
+        "name": "Sally Wilkinson"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://suffoc.co.uk/results/2023/SPSS/BroomHill&TheDales09072023Results.pdf",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#117"
+  }
+}

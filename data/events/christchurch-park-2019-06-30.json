@@ -1,0 +1,18 @@
+{
+  "title": "Christchurch Park",
+  "date": "2019-06-30",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Christchurch Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Martin Hore",
+    "organiser": "Martin Hore",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV3/",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#92"
+  }
+}

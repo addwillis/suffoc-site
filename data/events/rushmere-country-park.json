@@ -1,0 +1,21 @@
+{
+  "title": "Rushmere Country Park",
+  "date": "2022-03-06",
+  "level": "Major",
+  "series": [
+    "UK Orienteering League",
+    "British Middle Distance Championships"
+  ],
+  "league": false,
+  "area": "Rushmere Country Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Michael Chopping",
+    "organiser": "Freya Askham",
+    "controller": "Jeff Baker"
+  },
+  "resultLinks": {
+    "results": "https://www.suffoc.co.uk/results/2022/BMDC2022/",
+    "routegadget": "https://www.boc.routegadget.co.uk/rg2/#44"
+  }
+}

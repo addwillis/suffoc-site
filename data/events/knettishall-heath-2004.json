@@ -1,0 +1,28 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2004-02-01",
+  "level": "Regional",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Andrew Elliott",
+    "organiser": "Bill McLean",
+    "controller": "Norman King",
+    "others": [
+      {
+        "role": "Organiser",
+        "name": "Yvonne McLean"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2004final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2000-2004/knettishall2004splits.htm"
+      }
+    ]
+  }
+}

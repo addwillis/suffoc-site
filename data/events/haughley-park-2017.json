@@ -1,0 +1,28 @@
+{
+  "title": "Haughley Park",
+  "date": "2017-09-23",
+  "level": "Local",
+  "eventType": "Score Course",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Haughley Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Rod Mansel",
+    "organiser": "Rod Mansel",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/Haughley_23_09_17.html",
+    "other": [
+      {
+        "label": "Chase Answers",
+        "url": "http://www.suffoc.co.uk/results/SummerSeries/AGM_Chase_answers_23_09_17.pdf"
+      },
+      {
+        "label": "Photos",
+        "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=1952384108310963"
+      }
+    ]
+  }
+}

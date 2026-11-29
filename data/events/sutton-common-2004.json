@@ -1,0 +1,28 @@
+{
+  "title": "Sutton Common",
+  "date": "2004-11-28",
+  "level": "Regional",
+  "league": false,
+  "area": "Sutton Common",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Anne Elvidge",
+    "organiser": "Goff Hill",
+    "controller": "Bert Park",
+    "others": [
+      {
+        "role": "Organiser",
+        "name": "Rob Coulter"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2000-2004/sutton2004final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2000-2004/sutton2004splits.htm"
+      }
+    ]
+  }
+}

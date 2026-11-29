@@ -1,0 +1,25 @@
+{
+  "title": "Haughley Park",
+  "date": "2023-09-03",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Haughley Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Hooton",
+    "organiser": "Simon Hooton",
+    "controller": "Clive Wilkinson",
+    "others": [
+      {
+        "role": "Assistant Organiser",
+        "name": "Andrew Elliott"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://suffoc.co.uk/results/2023/Haughley/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=92277",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#118"
+  }
+}

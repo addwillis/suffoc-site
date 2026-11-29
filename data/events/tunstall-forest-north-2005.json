@@ -1,0 +1,23 @@
+{
+  "title": "Tunstall Forest - North",
+  "date": "2005-01-23",
+  "level": "Regional",
+  "series": "East Anglian League",
+  "league": false,
+  "area": "Tunstall Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Peck",
+    "organiser": "Andrew Elliott",
+    "controller": "Paul Beckett"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/tunstallnorth2005final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2005-2009/tunstallnorth2005splits.htm"
+      }
+    ]
+  }
+}

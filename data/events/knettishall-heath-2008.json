@@ -1,0 +1,27 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2008-01-06",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Martin Hore",
+    "organiser": "Clive Wilkinson",
+    "controller": "John Webb"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/knettishall2008final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#3",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2005-2009/knettishall2008splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=2622"
+      }
+    ]
+  }
+}

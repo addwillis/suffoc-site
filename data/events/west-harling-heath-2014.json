@@ -1,0 +1,28 @@
+{
+  "title": "West Harling Heath",
+  "date": "2014-11-30",
+  "level": "Regional",
+  "series": "East Anglian League",
+  "league": false,
+  "area": "West Harling Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Rod Mansel",
+    "organiser": "Louise Walker",
+    "controller": "Kim Eden"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2014/westharling2014final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#67",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2014/westharling2014splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=7817"
+      }
+    ]
+  }
+}

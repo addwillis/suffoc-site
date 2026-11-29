@@ -1,0 +1,26 @@
+{
+  "title": "Holywells and Landseer",
+  "date": "2024-06-02",
+  "level": "Local",
+  "series": [
+    "Simon Peck Summer Series",
+    "Park-O"
+  ],
+  "league": false,
+  "area": "Holywells and Landseer Parks",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Emily Vallow",
+    "organiser": "Sally Wilkinson"
+  },
+  "resultLinks": {
+    "results": "http://suffoc.co.uk/results/2024/SPSS/EV1_Landseer_Holywells",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#127",
+    "other": [
+      {
+        "label": "Routegadget (Starter & Middle)",
+        "url": "https://www.suffoc.routegadget.co.uk/rg2/#126"
+      }
+    ]
+  }
+}

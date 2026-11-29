@@ -1,0 +1,27 @@
+{
+  "title": "King's Forest - North",
+  "date": "2016-11-13",
+  "level": "Regional",
+  "series": [
+    "East Anglian League",
+    "Essex and Suffolk Schools Orienteering League"
+  ],
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Phil Halford",
+    "organiser": "Louise Walker",
+    "controller": "Michael Chopping"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2016/KingsForest",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#75",
+    "other": [
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=9312"
+      }
+    ]
+  }
+}

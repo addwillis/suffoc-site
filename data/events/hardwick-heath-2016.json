@@ -1,0 +1,31 @@
+{
+  "title": "Hardwick Heath",
+  "date": "2016-06-05",
+  "level": "Local",
+  "eventType": "Score Course",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Hardwick Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Louise Walker",
+    "organiser": "Louise Walker",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "other": [
+      {
+        "label": "Option A",
+        "url": "http://www.suffoc.co.uk/results/SummerSeries/ss16event1A.pdf"
+      },
+      {
+        "label": "Option B",
+        "url": "http://www.suffoc.co.uk/results/SummerSeries/ss16event1B.pdf"
+      },
+      {
+        "label": "Option C",
+        "url": "http://www.suffoc.co.uk/results/SummerSeries/ss16event1C.pdf"
+      }
+    ]
+  }
+}

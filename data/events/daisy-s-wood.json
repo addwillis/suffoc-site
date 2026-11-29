@@ -1,0 +1,25 @@
+{
+  "title": "Daisy's Wood",
+  "date": "2017-01-15",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Rendlesham Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Martin Hore",
+    "organiser": "Clive Wilkinson",
+    "controller": "Richard Bonnett"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2017/DaisysWood",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=46582",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#76",
+    "other": [
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=9452"
+      }
+    ]
+  }
+}

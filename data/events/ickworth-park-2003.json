@@ -1,0 +1,21 @@
+{
+  "title": "Ickworth Park",
+  "date": "2003-03-30",
+  "league": false,
+  "area": "Ickworth Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Paul Lowe",
+    "organiser": "Julian Dean",
+    "controller": "Colin West"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2000-2004/ickworth2003final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2000-2004/ick2003splits.htm"
+      }
+    ]
+  }
+}

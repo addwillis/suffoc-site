@@ -1,0 +1,21 @@
+{
+  "title": "Hardwick Heath",
+  "date": "2019-08-10",
+  "level": "Local",
+  "league": false,
+  "area": "Hardwick Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Louise Walker",
+    "organiser": "Louise Walker"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2019/ParkO/Hardwick_10th_August_2019_Results.pdf",
+    "other": [
+      {
+        "label": "Photos (Facebook album)",
+        "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=2358037714412265"
+      }
+    ]
+  }
+}

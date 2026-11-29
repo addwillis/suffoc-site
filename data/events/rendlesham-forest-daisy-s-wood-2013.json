@@ -1,0 +1,32 @@
+{
+  "title": "Rendlesham Forest - Daisy's Wood",
+  "date": "2013-01-20",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Rendlesham Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Paul Lowe",
+    "organiser": "Sally Wilkinson",
+    "controller": "John Collyer"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2013/daisy2013final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#51",
+    "other": [
+      {
+        "label": "String Course",
+        "url": "http://www.suffoc.co.uk/results/2013/daisy2013string.htm"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2013/daisy2013splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6230"
+      }
+    ]
+  }
+}

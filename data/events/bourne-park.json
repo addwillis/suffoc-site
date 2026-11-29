@@ -1,0 +1,26 @@
+{
+  "title": "Bourne Park",
+  "date": "2010-06-09",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Bourne Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Anne Elvidge",
+    "organiser": "Anne Elvidge",
+    "others": [
+      {
+        "role": "Planner",
+        "name": "Simon Peck"
+      },
+      {
+        "role": "Organiser",
+        "name": "Simon Peck"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event2.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#24"
+  }
+}

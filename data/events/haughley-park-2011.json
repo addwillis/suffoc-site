@@ -1,0 +1,27 @@
+{
+  "title": "Haughley Park",
+  "date": "2011-09-04",
+  "level": "Local",
+  "league": false,
+  "area": "Haughley Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Rod Mansel",
+    "controller": "Clive Coles"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2011/haughley2011final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#37",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2011/haughley2011splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=4938"
+      }
+    ]
+  }
+}

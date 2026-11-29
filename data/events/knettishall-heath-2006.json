@@ -1,0 +1,26 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2006-01-08",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Perry Mole",
+    "organiser": "Andrew Elliott",
+    "controller": "Graham Louth"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/knettishall2006final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2005-2009/knettishall2006splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=1228"
+      }
+    ]
+  }
+}

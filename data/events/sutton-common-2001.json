@@ -1,0 +1,25 @@
+{
+  "title": "Sutton Common",
+  "date": "2001-11-04",
+  "series": [
+    "East Anglian League",
+    "Yvette Baker Trophy"
+  ],
+  "league": false,
+  "area": "Sutton Common",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Clive Coles",
+    "organiser": "Yvonne McLean",
+    "controller": "Steve Robertson"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2000-2004/sutton2001final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2000-2004/sutton2001splits.htm"
+      }
+    ]
+  }
+}

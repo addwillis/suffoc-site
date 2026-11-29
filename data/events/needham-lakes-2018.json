@@ -1,0 +1,28 @@
+{
+  "title": "Needham Lakes",
+  "date": "2018-07-15",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Needham Market",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Chris Gay",
+    "organiser": "Chris Gay",
+    "controller": "Paul Lowe",
+    "others": [
+      {
+        "role": "Planner",
+        "name": "Pete Gay"
+      },
+      {
+        "role": "Organiser",
+        "name": "Pete Gay"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/SS18EV3/",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#87"
+  }
+}

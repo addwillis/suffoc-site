@@ -1,0 +1,22 @@
+{
+  "title": "Rendlesham Forest",
+  "date": "2002-01-13",
+  "series": "East Anglian League",
+  "league": false,
+  "area": "Rendlesham Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Bert Park",
+    "organiser": "John Webb",
+    "controller": "Clarissa Napier"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2000-2004/Rendlesham2002Final.html",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2000-2004/Rendlesham2002FinalSplits.html"
+      }
+    ]
+  }
+}

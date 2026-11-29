@@ -1,0 +1,38 @@
+{
+  "title": "West Harling Heath",
+  "date": "2012-11-18",
+  "level": "Regional",
+  "series": "East Anglian League",
+  "league": false,
+  "area": "West Harling Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Peck",
+    "organiser": "Andrew Elliott",
+    "controller": "Paul Beckett",
+    "others": [
+      {
+        "role": "Planner",
+        "name": "Anne Elvidge"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2012/westharling2012afinal.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#50",
+    "other": [
+      {
+        "label": "String Course",
+        "url": "http://www.suffoc.co.uk/results/2012/westharling2012astring.htm"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2012/westharling2012asplits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6126"
+      }
+    ]
+  }
+}

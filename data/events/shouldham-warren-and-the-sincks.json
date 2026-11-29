@@ -1,0 +1,31 @@
+{
+  "title": "Shouldham Warren and The Sincks",
+  "date": "2018-03-11",
+  "level": "Regional",
+  "series": "Compass Sport Heat",
+  "league": false,
+  "area": "Shouldham",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Alan Bedder",
+    "controller": "Paul Beckett",
+    "others": [
+      {
+        "role": "Controller",
+        "name": "Michael Chopping"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2018/Shouldham-CSC/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=54021",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#83",
+    "other": [
+      {
+        "label": "CSC Team Results",
+        "url": "http://www.suffoc.co.uk/results/2018/Shouldham-CSC/CSCOnly/"
+      }
+    ]
+  }
+}

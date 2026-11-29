@@ -1,0 +1,25 @@
+{
+  "title": "Haughley Park",
+  "date": "2022-10-02",
+  "level": "Regional",
+  "series": "East Anglian Schools Championships",
+  "league": false,
+  "area": "Haughley Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Simon Hooton",
+    "controller": "Richard Bonnett"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2022/HaughleyPark",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=85406",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#112",
+    "other": [
+      {
+        "label": "Results of East Anglian Schools Championships",
+        "url": "http://www.suffoc.co.uk/content/east-anglian-schools-championships-2022"
+      }
+    ]
+  }
+}

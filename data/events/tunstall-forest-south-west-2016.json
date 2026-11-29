@@ -1,0 +1,24 @@
+{
+  "title": "Tunstall Forest - South West",
+  "date": "2016-02-14",
+  "level": "Regional",
+  "series": "East Anglian Championships",
+  "league": false,
+  "area": "Tunstall Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sarah Mansel",
+    "organiser": "Rod Mansel",
+    "controller": "John Collyer"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2016/TunstallSW",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#72",
+    "other": [
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=8700"
+      }
+    ]
+  }
+}

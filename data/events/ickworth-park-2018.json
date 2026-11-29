@@ -1,0 +1,19 @@
+{
+  "title": "Ickworth Park",
+  "date": "2018-09-23",
+  "level": "Regional",
+  "series": "East Anglian League",
+  "league": false,
+  "area": "Ickworth Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Will Harrison",
+    "organiser": "Simon Hooton",
+    "controller": "Bruce Marshall"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2018/Ickworth/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=58407",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#88"
+  }
+}

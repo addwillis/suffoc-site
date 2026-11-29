@@ -1,0 +1,27 @@
+{
+  "title": "Ickworth Park",
+  "date": "2005-11-06",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Ickworth Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Jon Housego",
+    "organiser": "John Webb",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/ickworth2005final.htm",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2005-2009/ickworth2005splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=1115"
+      }
+    ]
+  }
+}

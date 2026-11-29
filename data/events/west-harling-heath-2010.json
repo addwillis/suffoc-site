@@ -1,0 +1,40 @@
+{
+  "title": "West Harling Heath",
+  "date": "2010-11-07",
+  "series": [
+    "East Anglian League",
+    "Essex and Suffolk Schools Orienteering League"
+  ],
+  "league": false,
+  "area": "West Harling Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Anne Elvidge",
+    "organiser": "Andrew Elliott",
+    "controller": "Colin West",
+    "others": [
+      {
+        "role": "Planner",
+        "name": "Simon Peck"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2010/westharling2010final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#30",
+    "other": [
+      {
+        "label": "String & Off-String Courses",
+        "url": "http://www.suffoc.co.uk/results/2010/westharling2010string.htm"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2010/westharling2010splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=4270"
+      }
+    ]
+  }
+}

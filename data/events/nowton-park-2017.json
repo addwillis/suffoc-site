@@ -1,0 +1,23 @@
+{
+  "title": "Nowton Park",
+  "date": "2017-06-25",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Nowton Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "John Clarke",
+    "organiser": "John Clarke",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/Nowton_Summer_Series_2017_Results.pdf",
+    "other": [
+      {
+        "label": "Photos",
+        "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=1914618325420875"
+      }
+    ]
+  }
+}

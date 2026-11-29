@@ -1,0 +1,24 @@
+{
+  "title": "Ipswich High School, Woolverstone",
+  "date": "2017-07-09",
+  "level": "Local",
+  "series": "Simon Peck Summer Series",
+  "league": false,
+  "area": "Ipswich High School",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sally Wilkinson",
+    "organiser": "Sally Wilkinson",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss17event3",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#78",
+    "other": [
+      {
+        "label": "Photos",
+        "url": "https://www.facebook.com/pg/SUFFOC/photos/?tab=album&album_id=1921915241357850"
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2013-12-01",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Andrew Elliott",
+    "organiser": "Clive Wilkinson",
+    "controller": "Alan Bedder"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2013/knettishall2013final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#59",
+    "other": [
+      {
+        "label": "String Results",
+        "url": "http://www.suffoc.co.uk/results/2013/knettishall2013string.htm"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2013/knettishall2013splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=6934"
+      }
+    ]
+  }
+}

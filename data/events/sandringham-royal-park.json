@@ -1,0 +1,23 @@
+{
+  "title": "Sandringham Royal Park",
+  "date": "2024-03-09",
+  "level": "National",
+  "series": [
+    "UK Orienteering League",
+    "East Anglian Championships",
+    "Midland and East Anglian Championships"
+  ],
+  "league": false,
+  "area": "Sandringham",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Freya Askham",
+    "organiser": "Alan Bedder",
+    "controller": "Jeff Baker"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2024/Midland/index.html",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=95603",
+    "routegadget": "https://www.noroc.routegadget.co.uk/rg2/#129&course=10"
+  }
+}

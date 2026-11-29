@@ -1,0 +1,28 @@
+{
+  "title": "King's Forest - South",
+  "date": "2011-11-13",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Martin Hore",
+    "organiser": "Sally Wilkinson",
+    "controller": "Clive Wilkinson"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2011/kings2011final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#39",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2011/kings2011splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://splitsbrowser.org.uk/splitsgraph.php?eventId=5170"
+      }
+    ]
+  }
+}

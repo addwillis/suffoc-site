@@ -1,0 +1,23 @@
+{
+  "title": "Nowton Park",
+  "date": "2016-07-03",
+  "level": "Local",
+  "league": false,
+  "area": "Nowton Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Will Harrison",
+    "organiser": "John Clarke",
+    "controller": "Paul Lowe"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2016/NowtonPark",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/index.php#73",
+    "other": [
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=9086"
+      }
+    ]
+  }
+}

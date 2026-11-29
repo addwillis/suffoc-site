@@ -1,0 +1,25 @@
+{
+  "title": "West Harling Heath",
+  "date": "2022-02-06",
+  "level": "Regional",
+  "series": "East Anglian League",
+  "league": false,
+  "area": "West Harling Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Will Harrison",
+    "organiser": "Andrew Elliott",
+    "controller": "Tim Eden",
+    "others": [
+      {
+        "role": "Controller",
+        "name": "Kim Eden"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "https://www.suffoc.co.uk/results/2022/WestHarling/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=79718",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#108"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Christchurch Park",
+  "date": "2020-08-16",
+  "level": "Local",
+  "league": false,
+  "area": "Christchurch Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Chloe Cracknell",
+    "organiser": "Clive Wilkinson",
+    "others": [
+      {
+        "role": "Organiser",
+        "name": "Sally Wilkinson"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2020/IpswichO/Christchurch_Park_16th_August_results.pdf"
+  }
+}

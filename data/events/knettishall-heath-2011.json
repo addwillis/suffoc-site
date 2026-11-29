@@ -1,0 +1,32 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2011-01-09",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Simon Hooton",
+    "organiser": "Clive Wilkinson",
+    "controller": "Steve Nobbs"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2011/knettishall2011final.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#31",
+    "other": [
+      {
+        "label": "String Course",
+        "url": "http://www.suffoc.co.uk/results/2011/knettishall2011string.htm"
+      },
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2011/knettishall2011splits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=4336"
+      }
+    ]
+  }
+}

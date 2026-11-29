@@ -1,0 +1,25 @@
+{
+  "title": "West Harling Heath",
+  "date": "2017-12-03",
+  "level": "Regional",
+  "series": "Essex and Suffolk Schools Orienteering League",
+  "league": false,
+  "area": "West Harling Heath",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Sally Wilkinson",
+    "organiser": "Rod Mansel",
+    "controller": "Kim Eden",
+    "others": [
+      {
+        "role": "Controller",
+        "name": "Tim Eden"
+      }
+    ]
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2017/WestHarling/",
+    "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=52837",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#81"
+  }
+}

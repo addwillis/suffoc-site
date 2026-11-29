@@ -1,0 +1,19 @@
+{
+  "title": "Knettishall Heath",
+  "date": "2012-01-29",
+  "level": "Local",
+  "eventType": "Score Course",
+  "league": false,
+  "area": "Knettishall Heath",
+  "about": "<p></p>",
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2012/knettishall2012.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#41",
+    "other": [
+      {
+        "label": "Routegadget (Score Course)",
+        "url": "http://www.suffoc.routegadget.co.uk/rg2/#40"
+      }
+    ]
+  }
+}

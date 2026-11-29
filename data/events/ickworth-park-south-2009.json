@@ -1,0 +1,26 @@
+{
+  "title": "Ickworth Park - South",
+  "date": "2009-11-08",
+  "series": [
+    "East Anglian League",
+    "Essex and Suffolk Schools Orienteering League"
+  ],
+  "league": false,
+  "area": "Ickworth Park",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Martin Hore",
+    "organiser": "Peter Warland",
+    "controller": "Steve Nobbs"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/ickworth2009final.htm#brown",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#19",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2005-2009/ickworth2009splits.htm"
+      }
+    ]
+  }
+}

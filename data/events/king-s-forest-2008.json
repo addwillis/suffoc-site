@@ -1,0 +1,27 @@
+{
+  "title": "King's Forest",
+  "date": "2008-02-17",
+  "level": "Regional",
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "officials": {
+    "planner": "Paul Lowe",
+    "organiser": "Andrew Elliott",
+    "controller": "Andrew Cordle"
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2005-2009/kings2008classfinal.htm",
+    "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#4",
+    "other": [
+      {
+        "label": "Split Times",
+        "url": "http://www.suffoc.co.uk/results/2005-2009/kings2008classsplits.htm"
+      },
+      {
+        "label": "Splitsbrowser",
+        "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=2671"
+      }
+    ]
+  }
+}
