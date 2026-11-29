@@ -834,7 +834,7 @@ content:
           # BEGIN terrain
           - "Forest"
           - "Heath"
-          - "Parkland"
+          - "Park"
           - "Urban"
           # END terrain
       - name: gridRef
