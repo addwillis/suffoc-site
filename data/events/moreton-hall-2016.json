@@ -12,6 +12,7 @@
     "controller": "Paul Lowe"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event2.pdf"
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event2.pdf",
+    "resultsLabel": "Results"
   }
 }

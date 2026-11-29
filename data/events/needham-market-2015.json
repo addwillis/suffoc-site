@@ -11,6 +11,7 @@
     "organiser": "Sarah Mansel"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event1.pdf"
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event1.pdf",
+    "resultsLabel": "Results"
   }
 }

@@ -10,6 +10,7 @@
     "organiser": "Paul Lowe"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/AGM/AGM2005.html"
+    "results": "http://www.suffoc.co.uk/results/AGM/AGM2005.html",
+    "resultsLabel": "Results"
   }
 }

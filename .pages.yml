@@ -732,8 +732,12 @@ content:
         description: Paste the web address for each one you have. Leave the others blank.
         fields:
         - name: results
-          label: Results and split times
+          label: Results (or results and split times)
           type: string
+        - name: resultsLabel
+          label: Results button text (optional)
+          type: string
+          description: Leave empty and the button says "Results and split times". Type "Results" if the split times are a separate link under Other result links.
         - name: winsplits
           label: Winsplits
           type: string

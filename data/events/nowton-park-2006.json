@@ -10,6 +10,7 @@
     "controller": "Paul Lowe"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/2005-2009/nowton06final.htm"
+    "results": "http://www.suffoc.co.uk/results/2005-2009/nowton06final.htm",
+    "resultsLabel": "Results"
   }
 }

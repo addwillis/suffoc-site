@@ -11,6 +11,7 @@
     "organiser": "John Clarke"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event5.pdf"
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event5.pdf",
+    "resultsLabel": "Results"
   }
 }

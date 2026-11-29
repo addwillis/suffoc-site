@@ -6,6 +6,7 @@
   "area": "Orwell Country Park",
   "about": "<p></p>",
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/2000-2004/BridgeWood2001.html"
+    "results": "http://www.suffoc.co.uk/results/2000-2004/BridgeWood2001.html",
+    "resultsLabel": "Results"
   }
 }

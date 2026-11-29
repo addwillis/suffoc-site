@@ -11,6 +11,7 @@
     "controller": "<p></p>"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/1998-1999/19091999.html"
+    "results": "http://www.suffoc.co.uk/results/1998-1999/19091999.html",
+    "resultsLabel": "Results"
   }
 }

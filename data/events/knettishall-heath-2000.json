@@ -10,6 +10,7 @@
     "controller": "Pat Martin"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2001final.htm"
+    "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2001final.htm",
+    "resultsLabel": "Results"
   }
 }

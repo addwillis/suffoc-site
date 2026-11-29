@@ -5,6 +5,7 @@
   "area": "Shrubland Park",
   "about": "<p></p>",
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/1998-1999/20091998.html"
+    "results": "http://www.suffoc.co.uk/results/1998-1999/20091998.html",
+    "resultsLabel": "Results"
   }
 }

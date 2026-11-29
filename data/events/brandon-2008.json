@@ -6,6 +6,7 @@
   "area": "Brandon Country Park",
   "about": "<p></p>",
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/AGM/AGM2008.html"
+    "results": "http://www.suffoc.co.uk/results/AGM/AGM2008.html",
+    "resultsLabel": "Results"
   }
 }

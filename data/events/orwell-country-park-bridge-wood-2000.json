@@ -10,6 +10,7 @@
     "controller": "John Webb"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/2000-2004/26032000.html"
+    "results": "http://www.suffoc.co.uk/results/2000-2004/26032000.html",
+    "resultsLabel": "Results"
   }
 }

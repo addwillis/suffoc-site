@@ -11,6 +11,7 @@
     "controller": "Steve Nobbs"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/1998-1999/11101998.html"
+    "results": "http://www.suffoc.co.uk/results/1998-1999/11101998.html",
+    "resultsLabel": "Results"
   }
 }

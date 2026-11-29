@@ -11,6 +11,7 @@
     "organiser": "Colin Butler"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event3.pdf"
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event3.pdf",
+    "resultsLabel": "Results"
   }
 }

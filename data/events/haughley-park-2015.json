@@ -10,6 +10,7 @@
     "planner": "Roderick Mansel"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/AGM/AGM2015.html"
+    "results": "http://www.suffoc.co.uk/results/AGM/AGM2015.html",
+    "resultsLabel": "Results"
   }
 }

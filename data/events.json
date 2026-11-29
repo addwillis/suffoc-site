@@ -9,6 +9,7 @@
       "about": "<p></p>",
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2019/ParkO/Abbey_Gardens_13th_July_2019_Results.pdf",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Photos (Facebook album)",
@@ -62,6 +63,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event2.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#45"
       },
       "id": "alton-water"
@@ -80,7 +82,8 @@
         "controller": "Paul Lowe"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event4.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event4.pdf",
+        "resultsLabel": "Results"
       },
       "id": "barnham-cross-thetford"
     },
@@ -92,7 +95,8 @@
       "area": "Beccles Common",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2017/Beccles_Common_1st_May_2017.pdf"
+        "results": "http://www.suffoc.co.uk/results/2017/Beccles_Common_1st_May_2017.pdf",
+        "resultsLabel": "Results"
       },
       "id": "beccles-common"
     },
@@ -104,7 +108,8 @@
       "area": "Belstead Brook",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2005-2009/autumn08score.htm"
+        "results": "http://www.suffoc.co.uk/results/2005-2009/autumn08score.htm",
+        "resultsLabel": "Results"
       },
       "id": "belstead-brook"
     },
@@ -122,6 +127,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event4.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#47"
       },
       "id": "belstead-valley"
@@ -149,6 +155,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event2.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#24"
       },
       "id": "bourne-park"
@@ -167,6 +174,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event1.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#44"
       },
       "id": "bramford"
@@ -184,7 +192,8 @@
         "controller": "Steve Nobbs"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/1998-1999/11101998.html"
+        "results": "http://www.suffoc.co.uk/results/1998-1999/11101998.html",
+        "resultsLabel": "Results"
       },
       "id": "brandon-1998"
     },
@@ -196,7 +205,8 @@
       "area": "Brandon Country Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/AGM/AGM2008.html"
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2008.html",
+        "resultsLabel": "Results"
       },
       "id": "brandon-2008"
     },
@@ -272,6 +282,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS21EV1",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#102"
       },
       "id": "bridge-wood-2021"
@@ -309,6 +320,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event2.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#33"
       },
       "id": "broom-hill-2011"
@@ -334,6 +346,7 @@
       },
       "resultLinks": {
         "results": "http://suffoc.co.uk/results/2023/SPSS/BroomHill&TheDales09072023Results.pdf",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#117"
       },
       "id": "broom-hill-2023"
@@ -447,6 +460,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2012/chantry2012.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#43"
       },
       "id": "chantry-and-gippeswyk-parks"
@@ -460,7 +474,8 @@
       "area": "Chantry Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/ResultsChantryPark14May.pdf"
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/ResultsChantryPark14May.pdf",
+        "resultsLabel": "Results"
       },
       "id": "chantry-park-1"
     },
@@ -473,7 +488,8 @@
       "area": "Chantry Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Chantry_25_June.pdf"
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Chantry_25_June.pdf",
+        "resultsLabel": "Results"
       },
       "id": "chantry-park-2"
     },
@@ -490,6 +506,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event1.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#5"
       },
       "id": "chantry-park-2008"
@@ -507,6 +524,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event1.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#12"
       },
       "id": "chantry-park-2009"
@@ -525,7 +543,8 @@
         "organiser": "Clive Wilkinson"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2012/ssofs.htm"
+        "results": "http://www.suffoc.co.uk/results/2012/ssofs.htm",
+        "resultsLabel": "Results"
       },
       "id": "chantry-park-2012"
     },
@@ -541,7 +560,8 @@
         "organiser": "Sally Wilkinson"
       },
       "resultLinks": {
-        "results": "https://www.suffoc.co.uk/results/2022/Ipswich-O/14_May_Christchurch_Park_Results.pdf"
+        "results": "https://www.suffoc.co.uk/results/2022/Ipswich-O/14_May_Christchurch_Park_Results.pdf",
+        "resultsLabel": "Results"
       },
       "id": "christchurch-park-1-2022"
     },
@@ -554,7 +574,8 @@
       "area": "Christchurch Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Ipswich-O_Christchurch_Park_29_April.pdf"
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Ipswich-O_Christchurch_Park_29_April.pdf",
+        "resultsLabel": "Results"
       },
       "id": "christchurch-park-1-2023"
     },
@@ -570,7 +591,8 @@
         "organiser": "Sally Wilkinson"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2022/Ipswich-O/11_June_Christchurch_Park_Results.pdf"
+        "results": "http://www.suffoc.co.uk/results/2022/Ipswich-O/11_June_Christchurch_Park_Results.pdf",
+        "resultsLabel": "Results"
       },
       "id": "christchurch-park-2-2022"
     },
@@ -583,7 +605,8 @@
       "area": "Christchurch Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Christchurch_Park_10_June.pdf"
+        "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/Results_Christchurch_Park_10_June.pdf",
+        "resultsLabel": "Results"
       },
       "id": "christchurch-park-2-2023"
     },
@@ -600,6 +623,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event3.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#7"
       },
       "id": "christchurch-park-2008"
@@ -617,6 +641,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event2.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#14"
       },
       "id": "christchurch-park-2009"
@@ -635,6 +660,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event2.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#63"
       },
       "id": "christchurch-park-2014"
@@ -653,7 +679,8 @@
         "controller": "Paul Lowe"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event3.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event3.pdf",
+        "resultsLabel": "Results"
       },
       "id": "christchurch-park-2016"
     },
@@ -672,6 +699,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV3/",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#92"
       },
       "id": "christchurch-park-2019-06-30"
@@ -712,7 +740,8 @@
         ]
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2020/IpswichO/Christchurch_Park_16th_August_results.pdf"
+        "results": "http://www.suffoc.co.uk/results/2020/IpswichO/Christchurch_Park_16th_August_results.pdf",
+        "resultsLabel": "Results"
       },
       "id": "christchurch-park-2020"
     },
@@ -835,6 +864,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS21EV2",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#103"
       },
       "id": "clare-urban"
@@ -901,7 +931,8 @@
       "area": "Walberswick",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/AGM/AGM2012.html"
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2012.html",
+        "resultsLabel": "Results"
       },
       "id": "east-hill-walberswick"
     },
@@ -983,6 +1014,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event3.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#34"
       },
       "id": "eye"
@@ -1001,6 +1033,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event5.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#36"
       },
       "id": "finborough"
@@ -1018,6 +1051,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event2.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#6"
       },
       "id": "foxhall-woods-2008"
@@ -1035,6 +1069,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event5.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#27"
       },
       "id": "foxhall-woods-2010"
@@ -1053,6 +1088,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event3.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#55"
       },
       "id": "foxhall-woods-2013"
@@ -1071,6 +1107,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event5.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#48"
       },
       "id": "foxhall-woods-and-rushmere-heath"
@@ -1088,7 +1125,8 @@
         "controller": "<p></p>"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/1998-1999/19091999.html"
+        "results": "http://www.suffoc.co.uk/results/1998-1999/19091999.html",
+        "resultsLabel": "Results"
       },
       "id": "gunton-and-corton-denes"
     },
@@ -1105,7 +1143,8 @@
         "organiser": "Colin Butler"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event3.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event3.pdf",
+        "resultsLabel": "Results"
       },
       "id": "gunton-denes-and-dip-farm-2015"
     },
@@ -1124,6 +1163,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV2/",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#91"
       },
       "id": "gunton-denes-and-dip-farm-2019"
@@ -1142,6 +1182,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/Gunton_Denes_2017_Results.pdf",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Photos",
@@ -1164,6 +1205,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event3.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#15"
       },
       "id": "hardwick-heath-2009"
@@ -1182,6 +1224,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss12event3.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#46"
       },
       "id": "hardwick-heath-2012"
@@ -1231,6 +1274,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2019/ParkO/Hardwick_10th_August_2019_Results.pdf",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Photos (Facebook album)",
@@ -1311,6 +1355,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2010/haughley2010final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#29",
         "other": [
           {
@@ -1339,6 +1384,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2011/haughley2011final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#37",
         "other": [
           {
@@ -1367,6 +1413,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2013/haughley2013final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#57",
         "other": [
           {
@@ -1395,6 +1442,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event4.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#65"
       },
       "id": "haughley-park-2014"
@@ -1413,7 +1461,8 @@
         "controller": "Clive Coles"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event2.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event2.pdf",
+        "resultsLabel": "Results"
       },
       "id": "haughley-park-2015-06-18"
     },
@@ -1429,7 +1478,8 @@
         "planner": "Roderick Mansel"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/AGM/AGM2015.html"
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2015.html",
+        "resultsLabel": "Results"
       },
       "id": "haughley-park-2015"
     },
@@ -1476,6 +1526,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS20/",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/index.php#101",
         "other": [
           {
@@ -1553,6 +1604,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV1/",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#90"
       },
       "id": "haverhill"
@@ -1570,6 +1622,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event5.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#17"
       },
       "id": "holywells-and-landseer-parks-2009"
@@ -1587,6 +1640,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event4.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#26"
       },
       "id": "holywells-and-landseer-parks-2010"
@@ -1605,6 +1659,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event4.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#56"
       },
       "id": "holywells-and-landseer-parks-2013"
@@ -1648,7 +1703,8 @@
         "organiser": "Sally Wilkinson"
       },
       "resultLinks": {
-        "results": "https://www.suffoc.co.uk/results/2022/Ipswich-O/22_May_Holywells_Park_Results.pdf"
+        "results": "https://www.suffoc.co.uk/results/2022/Ipswich-O/22_May_Holywells_Park_Results.pdf",
+        "resultsLabel": "Results"
       },
       "id": "holywells-park-1"
     },
@@ -1664,7 +1720,8 @@
         "organiser": "Sally Wilkinson"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2022/Ipswich-O/Ipswich_O_Results_Holywells_Park_26_June_2022.PDF"
+        "results": "http://www.suffoc.co.uk/results/2022/Ipswich-O/Ipswich_O_Results_Holywells_Park_26_June_2022.PDF",
+        "resultsLabel": "Results"
       },
       "id": "holywells-park-2"
     },
@@ -1675,7 +1732,8 @@
       "area": "Ickworth Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/1998-1999/22021999.html"
+        "results": "http://www.suffoc.co.uk/results/1998-1999/22021999.html",
+        "resultsLabel": "Results"
       },
       "id": "ickworth-park-1999"
     },
@@ -1692,6 +1750,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/Ickworth2001Final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -1714,6 +1773,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/ickworth2003final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -1738,6 +1798,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/ickworth2004final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -1762,6 +1823,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/ickworth2005final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -1855,6 +1917,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2012/ickworth2012final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#49",
         "other": [
           {
@@ -1918,6 +1981,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/ickworth2009final.htm#brown",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#19",
         "other": [
           {
@@ -1948,6 +2012,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2010/ickworth2010final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#21",
         "other": [
           {
@@ -1976,6 +2041,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2014/ickworth2014final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#66",
         "other": [
           {
@@ -2030,7 +2096,8 @@
         "organiser": "Martin Hore"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event4.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event4.pdf",
+        "resultsLabel": "Results"
       },
       "id": "ipswich-high-school-woolverstone-park"
     },
@@ -2073,6 +2140,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event3.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#64"
       },
       "id": "kesgrave-east"
@@ -2112,6 +2180,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/kings2006final.html",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -2139,6 +2208,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/kings2008classfinal.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#4",
         "other": [
           {
@@ -2167,6 +2237,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2010/kings2010final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#20",
         "other": [
           {
@@ -2215,6 +2286,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2013/kings2013final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#58",
         "other": [
           {
@@ -2324,6 +2396,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2011/kings2011final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#39",
         "other": [
           {
@@ -2428,7 +2501,8 @@
         "controller": "Pat Martin"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2001final.htm"
+        "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2001final.htm",
+        "resultsLabel": "Results"
       },
       "id": "knettishall-heath-2000"
     },
@@ -2445,6 +2519,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2003final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -2474,6 +2549,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/knettishall2004final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -2497,6 +2573,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/knettishall2006final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -2524,6 +2601,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/knettishall2008final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#3",
         "other": [
           {
@@ -2552,6 +2630,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/Knettishall09final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#11",
         "other": [
           {
@@ -2581,6 +2660,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2011/knettishall2011final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#31",
         "other": [
           {
@@ -2609,6 +2689,7 @@
       "about": "<p></p>",
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2012/knettishall2012.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#41",
         "other": [
           {
@@ -2634,6 +2715,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2013/knettishall2013final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#59",
         "other": [
           {
@@ -2667,6 +2749,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2015/knettishall2015results.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#68",
         "other": [
           {
@@ -2764,6 +2847,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss09event4.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#16"
       },
       "id": "martlesham-heath-2009"
@@ -2777,6 +2861,7 @@
       "about": "<p></p>",
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/AGM/AGM2010.html",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#28"
       },
       "id": "martlesham-heath-2010"
@@ -2795,6 +2880,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event2.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#53"
       },
       "id": "martlesham-heath-2013"
@@ -2813,7 +2899,8 @@
         "controller": "Paul Lowe"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event2.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss16event2.pdf",
+        "resultsLabel": "Results"
       },
       "id": "moreton-hall-2016"
     },
@@ -2838,6 +2925,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS18EV2/",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#86"
       },
       "id": "moreton-hall-2018"
@@ -2939,6 +3027,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event4.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#35"
       },
       "id": "needham-market-2011"
@@ -2956,7 +3045,8 @@
         "organiser": "Sarah Mansel"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event1.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event1.pdf",
+        "resultsLabel": "Results"
       },
       "id": "needham-market-2015"
     },
@@ -3006,6 +3096,7 @@
       },
       "resultLinks": {
         "results": "https://www.suffoc.co.uk/results/2021/Nowton/index.html",
+        "resultsLabel": "Results",
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=77056",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#105"
       },
@@ -3071,7 +3162,8 @@
         "organiser": "Sally Wilkinson"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Nowton_Park-O_1st_June_2019_%20Results.pdf"
+        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Nowton_Park-O_1st_June_2019_%20Results.pdf",
+        "resultsLabel": "Results"
       },
       "id": "nowton-park-1"
     },
@@ -3087,7 +3179,8 @@
         "organiser": "Will Harrison"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Nowton_Park_07_September_2019_Results.pdf"
+        "results": "http://www.suffoc.co.uk/results/2019/ParkO/Nowton_Park_07_September_2019_Results.pdf",
+        "resultsLabel": "Results"
       },
       "id": "nowton-park-2"
     },
@@ -3098,7 +3191,8 @@
       "area": "Nowton Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2000-2004/24092000.html"
+        "results": "http://www.suffoc.co.uk/results/2000-2004/24092000.html",
+        "resultsLabel": "Results"
       },
       "id": "nowton-park-2000"
     },
@@ -3114,7 +3208,8 @@
         "controller": "Paul Lowe"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2005-2009/nowton06final.htm"
+        "results": "http://www.suffoc.co.uk/results/2005-2009/nowton06final.htm",
+        "resultsLabel": "Results"
       },
       "id": "nowton-park-2006"
     },
@@ -3137,6 +3232,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/nowton09final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#13"
       },
       "id": "nowton-park-2009"
@@ -3154,6 +3250,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event1.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#23"
       },
       "id": "nowton-park-2010"
@@ -3172,6 +3269,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss13event1.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#52"
       },
       "id": "nowton-park-2013"
@@ -3190,6 +3288,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2014/nowton2014final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#61",
         "other": [
           {
@@ -3217,7 +3316,8 @@
         "organiser": "John Clarke"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event5.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event5.pdf",
+        "resultsLabel": "Results"
       },
       "id": "nowton-park-2015"
     },
@@ -3257,7 +3357,8 @@
         "organiser": "Will Harrison"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/AGM/Peg%20Race%20results%2017%2009%2016.pdf"
+        "results": "http://www.suffoc.co.uk/results/AGM/Peg%20Race%20results%2017%2009%2016.pdf",
+        "resultsLabel": "Results"
       },
       "id": "nowton-park-2016"
     },
@@ -3276,6 +3377,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/Nowton_Summer_Series_2017_Results.pdf",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Photos",
@@ -3316,7 +3418,8 @@
         "controller": "John Webb"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2000-2004/26032000.html"
+        "results": "http://www.suffoc.co.uk/results/2000-2004/26032000.html",
+        "resultsLabel": "Results"
       },
       "id": "orwell-country-park-bridge-wood-2000"
     },
@@ -3328,7 +3431,8 @@
       "area": "Orwell Country Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2000-2004/BridgeWood2001.html"
+        "results": "http://www.suffoc.co.uk/results/2000-2004/BridgeWood2001.html",
+        "resultsLabel": "Results"
       },
       "id": "orwell-country-park-bridge-wood-2001"
     },
@@ -3340,7 +3444,8 @@
       "area": "Orwell Country Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2005-2009/eveningstar.htm"
+        "results": "http://www.suffoc.co.uk/results/2005-2009/eveningstar.htm",
+        "resultsLabel": "Results"
       },
       "id": "orwell-country-park-bridge-wood-2005"
     },
@@ -3357,6 +3462,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/bridgewood2007final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#1"
       },
       "id": "orwell-country-park-bridge-wood-2007-09-09"
@@ -3372,7 +3478,8 @@
         "planner": "Paul Lowe"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/AGM/AGM2007.html"
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2007.html",
+        "resultsLabel": "Results"
       },
       "id": "orwell-country-park-bridge-wood-2007"
     },
@@ -3389,6 +3496,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss08event4.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#8"
       },
       "id": "orwell-country-park-bridge-wood-2008"
@@ -3406,6 +3514,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/AGM/AGM2009.html",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#18"
       },
       "id": "orwell-country-park-bridge-wood-2009"
@@ -3423,6 +3532,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2010/bridge2010final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#22"
       },
       "id": "orwell-country-park-bridge-wood-2010"
@@ -3441,6 +3551,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2013/bridge2013.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#54"
       },
       "id": "orwell-country-park-bridge-wood-2013"
@@ -3488,6 +3599,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss11event1.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#32"
       },
       "id": "orwell-country-park-piper-s-vale-and-brazier-s-wood-2011"
@@ -3506,6 +3618,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss14event1.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#62"
       },
       "id": "orwell-country-park-piper-s-vale-and-brazier-s-wood-2014"
@@ -3524,6 +3637,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2015/OrwellCountryPark2015.pdf",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#69"
       },
       "id": "orwell-country-park"
@@ -3564,6 +3678,7 @@
       },
       "resultLinks": {
         "results": "https://suffoc.co.uk/results/BSR_2025/index.html",
+        "resultsLabel": "Results",
         "routegadget": "https://www.boc.routegadget.co.uk/rg2/#65"
       },
       "id": "raf-honington"
@@ -3604,6 +3719,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/Rendlesham2002Final.html",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -3627,6 +3743,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/rendlesham2004final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -3648,7 +3765,8 @@
         "organiser": "Paul Lowe"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/AGM/AGM2005.html"
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2005.html",
+        "resultsLabel": "Results"
       },
       "id": "rendlesham-forest-2005"
     },
@@ -3667,6 +3785,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/daisy2005final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -3688,7 +3807,8 @@
         "organiser": "Simon Peck"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/AGM/AGM2006.html"
+        "results": "http://www.suffoc.co.uk/results/AGM/AGM2006.html",
+        "resultsLabel": "Results"
       },
       "id": "rendlesham-forest-daisy-s-wood-2006"
     },
@@ -3706,6 +3826,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/daisy2007final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -3734,6 +3855,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2013/daisy2013final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#51",
         "other": [
           {
@@ -3790,6 +3912,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2011/hundred2011final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#38",
         "other": [
           {
@@ -3818,6 +3941,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/rendnorth2002final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -3844,6 +3968,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/tangham2007final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#2",
         "other": [
           {
@@ -3875,6 +4000,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/tangham08final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#9",
         "other": [
           {
@@ -3948,6 +4074,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS21EV3",
+        "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#104"
       },
       "id": "rhs-holbrook"
@@ -4066,6 +4193,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/shrubland2002final.html",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -4086,7 +4214,8 @@
         "organiser": "Louise Walker"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2000-2004/shrubland2003final.html"
+        "results": "http://www.suffoc.co.uk/results/2000-2004/shrubland2003final.html",
+        "resultsLabel": "Results"
       },
       "id": "shrubland-park-2003"
     },
@@ -4102,7 +4231,8 @@
         "controller": "Paul Lowe"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2005-2009/shrubland2005.htm"
+        "results": "http://www.suffoc.co.uk/results/2005-2009/shrubland2005.htm",
+        "resultsLabel": "Results"
       },
       "id": "shrubland-park-2005"
     },
@@ -4113,7 +4243,8 @@
       "area": "Shrubland Park",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/1998-1999/20091998.html"
+        "results": "http://www.suffoc.co.uk/results/1998-1999/20091998.html",
+        "resultsLabel": "Results"
       },
       "id": "shrubland"
     },
@@ -4136,7 +4267,8 @@
         ]
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/1998-1999/31101999.html"
+        "results": "http://www.suffoc.co.uk/results/1998-1999/31101999.html",
+        "resultsLabel": "Results"
       },
       "id": "shrublands"
     },
@@ -4228,6 +4360,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/SummerSeries/ss10event3.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#25"
       },
       "id": "sudbury-meadows"
@@ -4349,7 +4482,8 @@
       "area": "Sutton Common",
       "about": "<p></p>",
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/1998-1999/17011999.html"
+        "results": "http://www.suffoc.co.uk/results/1998-1999/17011999.html",
+        "resultsLabel": "Results"
       },
       "id": "sutton-common-1999"
     },
@@ -4365,7 +4499,8 @@
         "controller": "Bill McLean"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/2000-2004/09012000.html"
+        "results": "http://www.suffoc.co.uk/results/2000-2004/09012000.html",
+        "resultsLabel": "Results"
       },
       "id": "sutton-common-2000"
     },
@@ -4386,6 +4521,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/sutton2001final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -4415,6 +4551,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/sutton2004final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -4438,6 +4575,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/sutton2007final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -4465,6 +4603,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/sutton09final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#10",
         "other": [
           {
@@ -4494,6 +4633,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2000-2004/tunstall2003final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -4558,6 +4698,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/tunstallnorth2005final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -4609,6 +4750,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2005-2009/tunstallse2006final.htm",
+        "resultsLabel": "Results",
         "other": [
           {
             "label": "Split Times",
@@ -4637,6 +4779,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2014/tunstall2014final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#60",
         "other": [
           {
@@ -4829,7 +4972,8 @@
         "organiser": "Jonathan Creak"
       },
       "resultLinks": {
-        "results": "http://www.suffoc.co.uk/results/SummerSeries/Wattisham%20results%2001%2009%2016.pdf"
+        "results": "http://www.suffoc.co.uk/results/SummerSeries/Wattisham%20results%2001%2009%2016.pdf",
+        "resultsLabel": "Results"
       },
       "id": "wattisham-airfield"
     },
@@ -4856,6 +5000,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2010/westharling2010final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#30",
         "other": [
           {
@@ -4889,6 +5034,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2012/westharling2012final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#42",
         "other": [
           {
@@ -4924,6 +5070,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2012/westharling2012afinal.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#50",
         "other": [
           {
@@ -4957,6 +5104,7 @@
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2014/westharling2014final.htm",
+        "resultsLabel": "Results",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#67",
         "other": [
           {

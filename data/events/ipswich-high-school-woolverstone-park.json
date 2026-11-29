@@ -11,6 +11,7 @@
     "organiser": "Martin Hore"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event4.pdf"
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event4.pdf",
+    "resultsLabel": "Results"
   }
 }

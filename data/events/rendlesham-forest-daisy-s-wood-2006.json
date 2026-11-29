@@ -10,6 +10,7 @@
     "organiser": "Simon Peck"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/AGM/AGM2006.html"
+    "results": "http://www.suffoc.co.uk/results/AGM/AGM2006.html",
+    "resultsLabel": "Results"
   }
 }

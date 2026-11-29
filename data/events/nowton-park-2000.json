@@ -5,6 +5,7 @@
   "area": "Nowton Park",
   "about": "<p></p>",
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/2000-2004/24092000.html"
+    "results": "http://www.suffoc.co.uk/results/2000-2004/24092000.html",
+    "resultsLabel": "Results"
   }
 }

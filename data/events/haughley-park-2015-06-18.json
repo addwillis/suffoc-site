@@ -12,6 +12,7 @@
     "controller": "Clive Coles"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event2.pdf"
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/ss15event2.pdf",
+    "resultsLabel": "Results"
   }
 }

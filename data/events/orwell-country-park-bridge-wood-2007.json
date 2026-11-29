@@ -9,6 +9,7 @@
     "planner": "Paul Lowe"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/AGM/AGM2007.html"
+    "results": "http://www.suffoc.co.uk/results/AGM/AGM2007.html",
+    "resultsLabel": "Results"
   }
 }

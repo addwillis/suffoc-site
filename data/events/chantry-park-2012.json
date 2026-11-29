@@ -12,6 +12,7 @@
     "organiser": "Clive Wilkinson"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/2012/ssofs.htm"
+    "results": "http://www.suffoc.co.uk/results/2012/ssofs.htm",
+    "resultsLabel": "Results"
   }
 }

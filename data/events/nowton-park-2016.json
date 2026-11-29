@@ -10,6 +10,7 @@
     "organiser": "Will Harrison"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/AGM/Peg%20Race%20results%2017%2009%2016.pdf"
+    "results": "http://www.suffoc.co.uk/results/AGM/Peg%20Race%20results%2017%2009%2016.pdf",
+    "resultsLabel": "Results"
   }
 }

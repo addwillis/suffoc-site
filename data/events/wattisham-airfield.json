@@ -10,6 +10,7 @@
     "organiser": "Jonathan Creak"
   },
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/SummerSeries/Wattisham%20results%2001%2009%2016.pdf"
+    "results": "http://www.suffoc.co.uk/results/SummerSeries/Wattisham%20results%2001%2009%2016.pdf",
+    "resultsLabel": "Results"
   }
 }

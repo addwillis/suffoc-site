@@ -5,6 +5,7 @@
   "area": "Ickworth Park",
   "about": "<p></p>",
   "resultLinks": {
-    "results": "http://www.suffoc.co.uk/results/1998-1999/22021999.html"
+    "results": "http://www.suffoc.co.uk/results/1998-1999/22021999.html",
+    "resultsLabel": "Results"
   }
 }
