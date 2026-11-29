@@ -385,7 +385,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 198';
+const BUILD = 'build 199';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -414,7 +414,7 @@ const tagSlug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace
 const tagPill = (kind, v) => `<a class="pill" href="#tag-${kind}-${tagSlug(v)}" title="See all ${esc(v)} events">${esc(v)}</a>`;
 const seriesByName = s => { const k = String(s || '').trim().toLowerCase(); return k ? SERIES.find(x => String(x.name || '').trim().toLowerCase() === k || String(x.abbreviation || '').trim().toLowerCase() === k) : null; };
 const serList = e => (Array.isArray(e.series) ? e.series : [e.series]).map(s => { s = String(s || '').trim(); const x = seriesByName(s); return x ? String(x.name).trim() : s; }).filter(Boolean);
-const pills = (e, showLocal) => (e.level && (showLocal || e.level !== 'Local') ? tagPill('level', e.level) + ' ' : '') + serList(e).map(s => tagPill('series', s)).join(' ');
+const pills = (e, showLocal) => (e.level && (showLocal || e.level !== 'Local') ? tagPill('level', e.level) + ' ' : '') + (e.eventType ? tagPill('type', e.eventType) + ' ' : '') + serList(e).map(s => tagPill('series', s)).join(' ');
 function upgradeEvent(e){
   const o = Object.assign({}, e);
   if (!o.level && o.type) o.level = o.type;  /* older entries used a single Event type */
@@ -1160,8 +1160,8 @@ function commentsPage(id){
 }
 /* A tag page: every event of one level or series, upcoming and previous. */
 function tagPage(kind, slug){
-  const key = kind === 'series' ? 'series' : 'level';
-  const vals = e => key === 'series' ? serList(e) : (e.level ? [e.level] : []);
+  const key = kind === 'series' ? 'series' : kind === 'type' ? 'type' : 'level';
+  const vals = e => key === 'series' ? serList(e) : key === 'type' ? (e.eventType ? [String(e.eventType).trim()] : []) : (e.level ? [e.level] : []);
   const here = EVENTS.filter(e => vals(e).some(v => tagSlug(v) === slug));
   if (!here.length) return VIEWS.events();
   const name = vals(here[0]).find(v => tagSlug(v) === slug);
@@ -1169,7 +1169,7 @@ function tagPage(kind, slug){
   const up = here.filter(e => !isPast(e)).sort((x, y) => parseDate(x.date) - parseDate(y.date)), old = here.filter(isPast).sort((x, y) => parseDate(y.date) - parseDate(x.date));
   return `<section class="pagehead"><div class="wrap">
       <a class="back" href="#events">&larr; Back to Events</a>
-      <p class="meta" style="margin:.8rem 0 0">${kind === 'series' ? 'Event series' : 'Event level'}</p>
+      <p class="meta" style="margin:.8rem 0 0">${kind === 'series' ? 'Event series' : kind === 'type' ? 'Event type' : 'Event level'}</p>
       <h1 class="event-title">${esc(name)}</h1>
       ${(kind === 'series' && (sx = seriesByName(name))) ? ((sx.abbreviation ? '<p class="meta" style="margin:.4rem 0 0">Also known as <span class="pill">' + esc(sx.abbreviation) + '</span></p>' : '') + (sx.description ? '<div class="prose" style="margin-top:.8rem">' + richHTML(sx.description) + '</div>' : '')) : ''}
     </div></section>
@@ -1571,15 +1571,15 @@ function nameToPath(n){
   if ((m = n.match(/^news-(.+)$/))) return 'news/' + m[1];
   if ((m = n.match(/^club-(.+)$/))) return 'club/' + m[1];
   if ((m = n.match(/^person-(.+)$/))) return 'people/' + m[1];
-  if ((m = n.match(/^tag-(level|series)-(.+)$/))) return 'events/' + m[1] + '/' + m[2];
+  if ((m = n.match(/^tag-(level|series|type)-(.+)$/))) return 'events/' + m[1] + '/' + m[2];
   return n;
 }
 function pathToName(p){
   p = p.replace(/^\/+|\/+$/g, '');
   if (!p) return 'home';
   const s = p.split('/'), rest = s.slice(1).join('/');
-  if (s[0] === 'events' && s.length === 3 && s[2] === 'comments' && !/^(level|series)$/.test(s[1])) return 'comments-' + s[1];
-  if (s[0] === 'events' && s.length > 1) return /^(level|series)$/.test(s[1]) && s[2] ? 'tag-' + s[1] + '-' + s.slice(2).join('/') : 'event-' + rest;
+  if (s[0] === 'events' && s.length === 3 && s[2] === 'comments' && !/^(level|series|type)$/.test(s[1])) return 'comments-' + s[1];
+  if (s[0] === 'events' && s.length > 1) return /^(level|series|type)$/.test(s[1]) && s[2] ? 'tag-' + s[1] + '-' + s.slice(2).join('/') : 'event-' + rest;
   if ((s[0] === 'areas' || s[0] === 'mapped') && s.length > 1) return 'area-' + rest;
   if (s[0] === 'areas') return 'mapped';
   if (s[0] === 'news' && s.length > 1) return 'news-' + rest;
@@ -1691,6 +1691,7 @@ function adminTarget(h){
   if (h === 'news') return cmsList('news');
   if (h.startsWith('tag-series-')) { const s = SERIES.find(x => tagSlug(x.name) === h.slice(11)); return s && s.id ? cmsEntry('series', s.id) : cmsList('series'); }
   if (h.startsWith('tag-level-')) return cmsList('levels');
+  if (h.startsWith('tag-type-')) return cmsList('eventtypes');
   const m = { events:cmsList('events'), mapped:cmsList('areas'), anytime:cmsList('permanent'), permanent:cmsList('permanent'), maprun:cmsFile('maprun'), otherclubs:cmsList('clubs'),
     'club-committee':cmsList('roles'), 'club-league':cmsFile('league'), 'club-championships':cmsFile('championships'), 'club-agm':cmsFile('agm'), 'club-privacy':cmsFile('privacy') };
   return m[h] || cmsFile('pagetext');
@@ -1710,7 +1711,7 @@ function route(){
   if (h.startsWith('club-')) { key = 'club'; html = h === 'club-safeguarding' ? clubPage('safeguarding') : introText(h.slice(5), clubPage(h.slice(5))); }
   else if (h.startsWith('otherclub-')) { key = 'club'; html = otherClubPage(h.slice(10)); }
   else if (h.startsWith('person-')) { key = 'club'; html = personPage(h.slice(7)); }
-  else if (/^tag-(level|series)-/.test(h)) { key = 'events'; html = tagPage(h.split('-')[1], h.replace(/^tag-(level|series)-/, '')); }
+  else if (/^tag-(level|series|type)-/.test(h)) { key = 'events'; html = tagPage(h.split('-')[1], h.replace(/^tag-(level|series|type)-/, '')); }
   else if (h.startsWith('area-')) { key = 'events'; html = areaPage(h.slice(5)); }
   else if (h.startsWith('news-')) { key = 'news'; html = newsPage(h.slice(5)); }
   else if (h.startsWith('permanent-')) { key = 'anytime'; html = permanentPage(h.slice(10)); }

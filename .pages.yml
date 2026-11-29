@@ -48,6 +48,17 @@ content:
           - "Regional"
           - "Local"
           # END levels
+      - name: eventType
+        label: Event type (optional)
+        type: select
+        description: What kind of event this is, for example MapRun or AGM. To change the list, use Event types in the menu.
+        options:
+          values:
+          # BEGIN eventtypes
+          - "MapRun"
+          - "Score Course"
+          - "AGM"
+          # END eventtypes
       - name: series
         label: Event series
         type: select
@@ -56,7 +67,6 @@ content:
           multiple: true
           values:
           # BEGIN series
-          - "Annual General Meeting"
           - "Autumn in Anglia"
           - "British Middle Distance Championships"
           - "British Sprint Relay Championships"
@@ -864,6 +874,25 @@ content:
         type: string
         required: true
         description: A town or region that groups mapped areas, for example Ipswich or Bury St Edmunds.
+    - name: eventtypes
+      label: Event types
+      type: collection
+      path: data/eventtypes
+      format: json
+      filename: '{primary}.json'
+      view:
+        primary: name
+        fields: [name, order]
+      fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+        description: For example MapRun, Score Course or AGM.
+      - name: order
+        label: Order
+        type: number
+        description: Optional. Sets the order in the list. Lowest first.
     - name: terrain
       label: Terrain Types
       type: collection

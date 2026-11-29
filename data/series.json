@@ -1,12 +1,6 @@
 {
   "series": [
     {
-      "name": "Annual General Meeting",
-      "abbreviation": "AGM",
-      "description": "<p></p>",
-      "id": "agm"
-    },
-    {
       "name": "Autumn in Anglia",
       "id": "autumn-in-anglia"
     },

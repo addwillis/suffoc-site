@@ -63,9 +63,6 @@
       "title": "Bridge Wood ",
       "date": "2025-09-07",
       "level": "Local",
-      "series": [
-        "Annual General Meeting"
-      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -88,15 +85,13 @@
           }
         ]
       },
+      "eventType": "AGM",
       "id": "brdige-wood"
     },
     {
       "title": "Christchurch Park",
       "date": "2026-10-03",
       "level": "Local",
-      "series": [
-        "Annual General Meeting"
-      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -121,6 +116,7 @@
           }
         ]
       },
+      "eventType": "AGM",
       "id": "christchurch-park"
     },
     {
