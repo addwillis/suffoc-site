@@ -2,7 +2,15 @@
   "title": "Kings Forest West Stow",
   "date": "2027-01-10",
   "level": "Regional",
-  "area": "Kings Forest",
+  "series": [
+    "East Anglian League"
+  ],
+  "league": false,
+  "area": "King's Forest",
+  "about": "<p></p>",
+  "location": {
+    "gridRef": "TL 821760"
+  },
   "timings": {
     "registrationFrom": "10:00",
     "registrationTo": "12:00",
@@ -11,11 +19,13 @@
     "courseClose": "14:00"
   },
   "officials": {
-    "organiser": "Rod Mansel",
     "planner": "Phil Halford",
+    "organiser": "Rod Mansel",
     "controller": "Mike Bickle"
   },
-  "location": {
-    "gridRef": "TL 821760"
+  "comments": {
+    "planner": "<p></p>",
+    "organiser": "<p></p>",
+    "controller": "<p></p>"
   }
 }
