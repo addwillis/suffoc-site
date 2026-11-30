@@ -1319,12 +1319,6 @@ content:
         label: East Anglian Orienteering Association (EAOA)
         type: boolean
         description: Tick if the club is in the East Anglian Orienteering Association. The Neighbouring clubs page lists these first, and the rest under Further afield.
-      - name: badge
-        label: Club badge or logo (optional)
-        type: image
-        options:
-          path: images/clubs
-        description: A small square-ish logo. Shows next to the club name.
       - name: website
         label: Website
         type: string
