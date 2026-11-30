@@ -1,0 +1,49 @@
+{
+  "title": "SUFFOC Mid-Week Street-O 6",
+  "date": "2027-04-13",
+  "level": "Local",
+  "eventType": "MapRun",
+  "series": [
+    "Mid-Week Street-O"
+  ],
+  "league": false,
+  "area": "Cedars Park",
+  "location": {
+    "address": [
+      "The Little Wellington",
+      "12 Stowupland Road",
+      "Stowmarket"
+    ],
+    "postcode": "IP145AG",
+    "gridRef": "TM 05185 59031",
+    "w3w": "folks.feels.emotional"
+  },
+  "courses": [
+    {
+      "name": "45 min Score Course",
+      "colour": "White"
+    }
+  ],
+  "fees": {
+    "entryUrl": "https://racesignup.co.uk/2026-street-O-6",
+    "rows": [
+      {
+        "category": "Senior Member",
+        "early": "5"
+      },
+      {
+        "category": "Junior",
+        "early": "3"
+      }
+    ]
+  },
+  "timings": {
+    "startsFrom": "18:00",
+    "startsTo": "18:30",
+    "courseClose": "19:15"
+  },
+  "officials": {
+    "planner": "Gareth Radcliffe",
+    "riskAssessor": "Sarah Mansel"
+  }
+}
