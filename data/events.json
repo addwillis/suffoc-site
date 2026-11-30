@@ -651,7 +651,14 @@
       "area": "Christchurch Park",
       "about": "<p></p>",
       "officials": {
-        "organiser": "Sally Wilkinson"
+        "planner": "Adam Willis",
+        "organiser": "Sally Wilkinson",
+        "controller": "Clive Wilkinson"
+      },
+      "comments": {
+        "planner": "<p></p>",
+        "organiser": "<p></p>",
+        "controller": "<p></p>"
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2022/Ipswich-O/11_June_Christchurch_Park_Results.pdf",
