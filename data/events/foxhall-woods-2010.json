@@ -1,7 +1,9 @@
 {
   "title": "Foxhall Woods",
   "date": "2010-07-21",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Foxhall Woods",
   "about": "<p></p>",

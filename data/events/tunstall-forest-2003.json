@@ -2,7 +2,9 @@
   "title": "Tunstall Forest",
   "date": "2003-11-02",
   "level": "Regional",
-  "series": "EAGAL",
+  "series": [
+    "EAGAL"
+  ],
   "league": false,
   "area": "Tunstall Forest",
   "about": "<p></p>",

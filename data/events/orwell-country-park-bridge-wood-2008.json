@@ -1,7 +1,9 @@
 {
   "title": "Orwell Country Park - Bridge Wood",
   "date": "2008-07-02",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Orwell Country Park",
   "about": "<p></p>",

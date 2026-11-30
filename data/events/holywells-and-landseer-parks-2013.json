@@ -2,7 +2,9 @@
   "title": "Holywells and Landseer Parks",
   "date": "2013-07-03",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Holywells and Landseer Parks",
   "about": "<p></p>",

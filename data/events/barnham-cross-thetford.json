@@ -2,7 +2,9 @@
   "title": "Barnham Cross, Thetford",
   "date": "2016-07-19",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Barnham Cross Common",
   "about": "<p></p>",

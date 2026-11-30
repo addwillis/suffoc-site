@@ -2,7 +2,9 @@
   "title": "Brandon Country Park",
   "date": "2026-02-22",
   "level": "National",
-  "series": "Compass Sport Heat",
+  "series": [
+    "Compass Sport Heat"
+  ],
   "league": false,
   "area": "Brandon Country Park",
   "about": "<p></p>",

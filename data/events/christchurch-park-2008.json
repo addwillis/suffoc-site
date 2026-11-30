@@ -1,7 +1,9 @@
 {
   "title": "Christchurch Park",
   "date": "2008-06-18",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Christchurch Park",
   "about": "<p></p>",

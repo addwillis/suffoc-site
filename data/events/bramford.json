@@ -2,7 +2,9 @@
   "title": "Bramford",
   "date": "2012-05-30",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Bramford",
   "about": "<p></p>",

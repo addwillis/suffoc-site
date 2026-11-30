@@ -2,7 +2,9 @@
   "title": "Haughley Park",
   "date": "2015-06-18",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Haughley Park",
   "about": "<p></p>",

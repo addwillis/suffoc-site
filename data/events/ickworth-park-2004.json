@@ -2,7 +2,9 @@
   "title": "Ickworth Park",
   "date": "2004-10-03",
   "level": "Regional",
-  "series": "EAGAL",
+  "series": [
+    "EAGAL"
+  ],
   "league": false,
   "area": "Ickworth Park",
   "about": "<p></p>",

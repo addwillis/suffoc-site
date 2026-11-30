@@ -2,7 +2,9 @@
   "title": "West Harling Heath",
   "date": "2012-11-18",
   "level": "Regional",
-  "series": "East Anglian League",
+  "series": [
+    "East Anglian League"
+  ],
   "league": false,
   "area": "West Harling Heath",
   "about": "<p></p>",

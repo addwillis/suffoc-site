@@ -2,7 +2,9 @@
   "title": "Gunton Denes and Dip Farm",
   "date": "2019-06-23",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Gunton Denes and Dip Farm",
   "about": "<p></p>",

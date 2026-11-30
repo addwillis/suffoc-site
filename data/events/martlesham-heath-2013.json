@@ -2,7 +2,9 @@
   "title": "Martlesham Heath",
   "date": "2013-06-05",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Martlesham Heath",
   "about": "<p></p>",

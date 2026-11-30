@@ -1,7 +1,9 @@
 {
   "title": "Nowton Park",
   "date": "2010-05-26",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Nowton Park",
   "about": "<p></p>",

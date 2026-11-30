@@ -2,7 +2,9 @@
   "title": "Knettishall Heath",
   "date": "2015-01-25",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Knettishall Heath",
   "about": "<p></p>",

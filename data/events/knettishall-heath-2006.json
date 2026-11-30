@@ -1,7 +1,9 @@
 {
   "title": "Knettishall Heath",
   "date": "2006-01-08",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Knettishall Heath",
   "about": "<p></p>",

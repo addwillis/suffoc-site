@@ -1,7 +1,9 @@
 {
   "title": "Tunstall Forest - South East",
   "date": "2006-03-26",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Tunstall Forest",
   "about": "<p></p>",

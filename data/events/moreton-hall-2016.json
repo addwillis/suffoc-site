@@ -2,7 +2,9 @@
   "title": "Moreton Hall",
   "date": "2016-06-22",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Moreton Hall",
   "about": "<p></p>",

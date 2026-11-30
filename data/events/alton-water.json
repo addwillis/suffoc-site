@@ -2,7 +2,9 @@
   "title": "Alton Water",
   "date": "2012-06-13",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Alton Water",
   "about": "<p></p>",

@@ -2,7 +2,9 @@
   "title": "West Harling Heath",
   "date": "2022-02-06",
   "level": "Regional",
-  "series": "East Anglian League",
+  "series": [
+    "East Anglian League"
+  ],
   "league": false,
   "area": "West Harling Heath",
   "about": "<p></p>",
@@ -21,5 +23,10 @@
     "results": "https://www.suffoc.co.uk/results/2022/WestHarling/",
     "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=79718",
     "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#108"
+  },
+  "comments": {
+    "organiser": "<p class=\"MsoNormal\"> <span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Thank you Julia, Louise, Sarah, Rod, Paul, Simon, Martin, Phil, Neil and Bert for their hard work on Sunday which made this happen.   Thank you to Kim and Tim for controlling the event.  It was great to see so many of you and I hope you enjoyed Will's courses.  The weather forecast was rain and strong winds.  On driving to the event I could not see out of my car windscreen at one point the rain was so heavy.  At 9 it stopped and except for a strong gust of wind at 11-45 which nearly blew away the remaining maps,  it turned out to be fine.  We planned for 125 entrants and I am sorry that I could not accommodate all the changes to courses as we had sold out of maps on most courses.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Andrew Elliott</span></p>\n<p class=\"MsoNormal\"><strong><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Lost Property:</span></strong></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Black “The North Face” right hand glove. 22cm in length</span></p>",
+    "planner": "",
+    "controller": ""
   }
 }

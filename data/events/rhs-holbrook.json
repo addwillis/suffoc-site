@@ -2,7 +2,9 @@
   "title": "RHS Holbrook",
   "date": "2021-07-18",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Royal Hospital School",
   "about": "<p></p>",

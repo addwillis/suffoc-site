@@ -396,7 +396,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 210';
+const BUILD = 'build 213';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -448,6 +448,7 @@ function upgradeEvent(e){
   /* result links: the fixed boxes first, then the website's own Comments page (when someone has written comments), then any extra links */
   const cm = e.comments || {}, plain = v => String(v == null ? '' : v).replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim();
   const hasComments = ['planner', 'organiser', 'controller'].some(k => plain(cm[k]));
+  o.hasResultLinks = !![rl.results, rl.winsplits, rl.routegadget].some(v => v && String(v).trim()) || pairs(rl.other, 'label', 'url').length > 0 || (Array.isArray(e.results) && pairs(e.results, 'label', 'url').length > 0);
   o.results = [[String(rl.resultsLabel || '').trim() || 'Results and split times', rl.results], ['Winsplits', rl.winsplits], ['Routegadget', rl.routegadget]]
     .filter(x => x[1] && String(x[1]).trim()).map(x => [x[0], String(x[1]).trim()])
     .concat(hasComments ? [['Comments', '#comments-' + e.id]] : [], pairs(rl.other, 'label', 'url'), Array.isArray(e.results) ? pairs(e.results, 'label', 'url') : []);
@@ -604,7 +605,6 @@ const ext = 'target="_blank" rel="noopener"';
 
 /* An event moves from Events to Results this many minutes after its course close time
    (or at the end of the day if no close time is set). Change the number to adjust. */
-const GRACE_MINUTES = 60;
 const clean = v => String(v == null ? '' : v).trim();
 const rng = (a, b) => a && b ? a + '\u2013' + b : (a || b || '');
 /* Timings come from e.timings (older entries with plain time / courseClose still work). */
@@ -617,11 +617,10 @@ function tm(e){
 const timeRange = e => { const t = tm(e); return t.sumStart && t.sumEnd ? t.sumStart + '\u2013' + t.sumEnd : t.sumStart || (t.sumEnd ? 'closes ' + t.sumEnd : ''); };
 function endsAt(e){
   const d = parseDate(e.date);
-  const m = /^(\d{1,2})[:.](\d{2})/.exec(tm(e).sumEnd);
-  if (m) { d.setHours(+m[1], +m[2] + GRACE_MINUTES, 0, 0); return d; }
   d.setHours(23, 59, 59, 999); return d;
 }
-const isPast = e => new Date() >= endsAt(e);
+/* An event moves from Events to Results once any results link has been filled in, otherwise at the end (23:59) of its day. */
+const isPast = e => !!e.hasResultLinks || new Date() >= endsAt(e);
 const upcoming = () => EVENTS.filter(e => !isPast(e)).sort((a,b) => parseDate(a.date) - parseDate(b.date));
 const past = () => EVENTS.filter(e => isPast(e)).sort((a,b) => parseDate(b.date) - parseDate(a.date));
 

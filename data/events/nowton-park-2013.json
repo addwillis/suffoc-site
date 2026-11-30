@@ -2,7 +2,9 @@
   "title": "Nowton Park",
   "date": "2013-05-22",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Nowton Park",
   "about": "<p></p>",

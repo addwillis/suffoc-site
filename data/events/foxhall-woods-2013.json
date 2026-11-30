@@ -2,7 +2,9 @@
   "title": "Foxhall Woods",
   "date": "2013-06-19",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Foxhall Woods",
   "about": "<p></p>",

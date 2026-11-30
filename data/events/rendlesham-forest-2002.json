@@ -1,7 +1,9 @@
 {
   "title": "Rendlesham Forest",
   "date": "2002-01-13",
-  "series": "EAGAL",
+  "series": [
+    "EAGAL"
+  ],
   "league": false,
   "area": "Rendlesham Forest",
   "about": "<p></p>",

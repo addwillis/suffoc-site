@@ -1,7 +1,9 @@
 {
   "title": "Sutton Common",
   "date": "2007-01-14",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Sutton Common",
   "about": "<p></p>",

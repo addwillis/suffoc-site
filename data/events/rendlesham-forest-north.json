@@ -1,7 +1,9 @@
 {
   "title": "Rendlesham Forest - North",
   "date": "2002-11-03",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Rendlesham Forest",
   "about": "<p></p>",

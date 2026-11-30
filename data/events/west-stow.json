@@ -2,7 +2,9 @@
   "title": "West Stow",
   "date": "2023-10-07",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "King's Forest",
   "about": "<p></p>",
@@ -15,5 +17,10 @@
     "results": "http://www.suffoc.co.uk/results/2023/West_Stow/",
     "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=93209",
     "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#119"
+  },
+  "comments": {
+    "organiser": "<p><span style=\"font-size: 13.008px;\">Thank you to everyone from SUFFOC and WAOC who helped with the organisation during the weeks (and months) before and on the day of the event and also those who sorted all the necessary stuff that goes on in the background such as arranging land permission, access keys, portaloo delivery,  publicity, keeping the web site up to date and managing the entries and dibbers.</span></p>\n<p><span style=\"font-size: 13.008px;\">I was pleased that we had 165 competitors which is about the number we used to get BC (before COVID-19). I hope this is an indication that people are getting back into Orienteering.</span></p>\n<p><span style=\"font-size: 13.008px;\">See you in the forest somewhere....</span></p>\n<p>Regards,</p>\n<p>Louise Walker</p>",
+    "planner": "",
+    "controller": ""
   }
 }

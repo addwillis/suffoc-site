@@ -2,7 +2,9 @@
   "title": "Rendlesham Forest - Tangham",
   "date": "2023-02-05",
   "level": "Regional",
-  "series": "East Anglian Championships",
+  "series": [
+    "East Anglian Championships"
+  ],
   "league": false,
   "area": "Rendlesham Forest",
   "about": "<p></p>",
@@ -15,5 +17,10 @@
     "results": "http://suffoc.co.uk/results/2023/Tangham",
     "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=87326",
     "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#115"
+  },
+  "comments": {
+    "organiser": "<p class=\"MsoNormal\">Firstly thank you to the weather for making it a lovely February day to be running in the forest.  Thank you to all of you for coming to our event and making the organising  and planning worthwhile.   Also a big thanks to the willing team of volunteers for coming forward to help at the event and making my life easy on the day.  Working with Martin and Colin as always was a pleasure and it was great to hear the appreciative remarks about the courses and the forest.  Tangham showed that it isn’t a standard block forest but has some very interesting navigational challenges.  Finally congratulations to all the East Anglian Champions this year</p>\n<p>Kind Regards,</p>\n<p>Clive</p>",
+    "controller": "<p><span style=\"font-family: 'trebuchet ms', geneva;\">What a lovely forest for the EA championships! Lots of runnable blocks, well mapped by Martin to indicate the state of undergrowth. Varied vegetation, old stump banks crouching down trying to hide. The brambled areas were not used. Good weather, good team of volunteers, nicely planned courses - all in all a good event, appreciated by many runners making comments at download. Controlling made easy by a good planner plus Maprun Checksites function.</span></p>\n<p><span style=\"font-family: 'trebuchet ms', geneva;\">Kind regards,</span></p>\n<p><span style=\"font-family: 'trebuchet ms', geneva;\">Colin</span></p>",
+    "planner": ""
   }
 }

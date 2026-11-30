@@ -2,7 +2,9 @@
   "title": "Rendlesham Forest - Daisy's Wood",
   "date": "2013-01-20",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Rendlesham Forest",
   "about": "<p></p>",

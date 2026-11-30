@@ -2,7 +2,9 @@
   "title": "SUFFOC Mid-Week Street-O 1 Combs Ford",
   "date": "2026-11-10",
   "level": "Local",
-  "series": "Mid-Week Street-O",
+  "series": [
+    "Mid-Week Street-O"
+  ],
   "area": "Combs Ford",
   "about": "<p></p>",
   "fees": {

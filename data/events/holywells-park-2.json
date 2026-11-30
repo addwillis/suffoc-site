@@ -2,7 +2,9 @@
   "title": "Holywells Park 2",
   "date": "2022-06-26",
   "level": "Local",
-  "series": "Park-O",
+  "series": [
+    "Park-O"
+  ],
   "league": false,
   "area": "Holywells and Landseer Parks",
   "about": "<p></p>",

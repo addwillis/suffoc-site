@@ -1,7 +1,9 @@
 {
   "title": "Hardwick Heath",
   "date": "2009-06-24",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Hardwick Heath",
   "about": "<p></p>",

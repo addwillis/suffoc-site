@@ -2,7 +2,9 @@
   "title": "Ipswich High School, Woolverstone",
   "date": "2017-07-09",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Ipswich High School",
   "about": "<p></p>",

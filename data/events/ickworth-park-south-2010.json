@@ -1,7 +1,9 @@
 {
   "title": "Ickworth Park - South",
   "date": "2010-04-25",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Ickworth Park",
   "about": "<p></p>",

@@ -2,7 +2,9 @@
   "title": "King's Forest",
   "date": "2024-02-18",
   "level": "Regional",
-  "series": "Compass Sport Heat",
+  "series": [
+    "Compass Sport Heat"
+  ],
   "league": false,
   "area": "King's Forest",
   "about": "<p></p>",

@@ -2,7 +2,9 @@
   "title": "Tunstall Forest - North",
   "date": "2005-01-23",
   "level": "Regional",
-  "series": "EAGAL",
+  "series": [
+    "EAGAL"
+  ],
   "league": false,
   "area": "Tunstall Forest",
   "about": "<p></p>",

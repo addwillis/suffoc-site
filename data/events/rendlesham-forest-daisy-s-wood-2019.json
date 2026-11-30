@@ -2,7 +2,9 @@
   "title": "Rendlesham Forest - Daisy's Wood",
   "date": "2019-12-01",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Rendlesham Forest",
   "about": "<p></p>",
@@ -15,5 +17,10 @@
     "results": "http://www.suffoc.co.uk/results/2019/Daisy/",
     "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=67196",
     "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#96"
+  },
+  "comments": {
+    "planner": "",
+    "organiser": "<p class=\"MsoNormal\">I hope you all enjoyed the event despite the weather being wetter than I had expected. A change of allowed parking area meant that I wanted to keep as much space as possible for parking, and so sited registration and download at the path junction, which meant a bit of a trek from the car park.</p>\n<p class=\"MsoNormal\">We were trying Fabian 4 for pre-entry and apologies to those of you who went straight to the start by-passing the pre-entry desk at registration and missed out on your control descriptions.</p>\n<p class=\"MsoNormal\">My small but willing band of helpers made my life very easy on the day and I only had to break into a trot once between the start and the car park!</p>\n<p class=\"MsoNormal\">Thanks again to all of them, Martin for his interesting courses and Clive Tant of SOS for his very efficient controlling. I received lots of compliments on the day and afterwards via email on the well run event.</p>\n<p class=\"MsoNormal\">Also thanks to Forestry England for their permission to use the area and explaining their new logo.</p>\n<p class=\"MsoNormal\">Rod Mansel</p>",
+    "controller": "<p class=\"MsoNormal\"><span style=\"font-size: medium;\"><em><span style=\"font-family: 'Times New Roman', serif;\">Whatever view competitors might have about the quality and challenge of East Anglian forests, I am in no doubt that they generally present a challenge to the planner to provide interesting courses within the recommended guidelines.  The results and the comments from so many competitors are testimony to my view that Martin Hore achieved this across the spectrum of all courses.  It was a pleasure to work with Martin and with Rod Mansel who, along with all the SUFFOC organising team, demonstrated an efficiency and experience which made my responsibilities easier to manage and made for a good event for all.</span></em></span></p>\n<p class=\"MsoNormal\"><span style=\"font-size: medium;\"><em><span style=\"font-family: 'Times New Roman', serif;\">Clive Tant</span></em></span></p>"
   }
 }

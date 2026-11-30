@@ -1,7 +1,9 @@
 {
   "title": "Martlesham Heath",
   "date": "2009-07-08",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Martlesham Heath",
   "about": "<p></p>",

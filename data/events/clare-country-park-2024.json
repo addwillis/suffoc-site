@@ -2,7 +2,9 @@
   "title": "Clare Country Park",
   "date": "2024-08-11",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Clare",
   "about": "<p></p>",

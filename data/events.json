@@ -37,7 +37,7 @@
       "comments": {
         "planner": "<p>What a day!</p><p>Despite the classic curveball of a mid-event British summer downpour, I am really proud of how the event went and grateful for the brilliant turnout from newcomers, long-standing club members and competitors from further afield.</p><p>It was particularly rewarding to see how receptive people were to the experimental format, introducing this untimed, historic-themed course into the mix. I hope it helped with navigating the later courses, and maybe even revealed something new about the Abbey’s history or its sheer scale.</p><p>Thanks for your patience as we worked through the logistical headscratchers caused by the unusual format in the registration/download tent. And thank you for all the warm comments throughout the day, I especially enjoyed hearing about the now mythic puddle that formed around one of the bridges, following the deluge!</p><p>Thanks again for embracing the challenge, and to everyone who helped on the day and in preparation. Until next time.</p><p>Best,</p><p>Adam</p>",
         "organiser": "<p>Well done to Adam on planning an innovative event which all participants enjoyed.&nbsp; It is a shame more SUFFOC members were not able to attend – they missed fun courses which tested your reading comprehension as well as your navigation skills.</p><p>Best wishes</p><p>Sally</p>",
-        "controller": "<p></p>"
+        "controller": ""
       },
       "resultLinks": {
         "other": [
@@ -53,7 +53,9 @@
       "title": "Alton Water",
       "date": "2012-06-13",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Alton Water",
       "about": "<p></p>",
@@ -72,7 +74,9 @@
       "title": "Barnham Cross, Thetford",
       "date": "2016-07-19",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Barnham Cross Common",
       "about": "<p></p>",
@@ -98,6 +102,11 @@
         "results": "http://www.suffoc.co.uk/results/2017/Beccles_Common_1st_May_2017.pdf",
         "resultsLabel": "Results"
       },
+      "comments": {
+        "organiser": "<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Many thanks for all those that came along on May Day to enjoy Beccles Common. The day ran very smoothly apart from the issue of two controls ‘moving’ during the course of the event. I was alerted to the issue by one of the experienced Suffolk Orienteering Club runners who should know what she was talking about around 11.15 and ran out to check positions and eventually got them relocated. It appears they were both moved along a path but out of immediate sight. When I heard from runners on the score event that had searched and not found the control (and I met a couple out in the field seeking) I have re-instated that control for them though I appreciate that can’t make up for lost time running around thinking ‘I’m sure I’m in the right place!’  It would also have affected the Long course, but the missing control was just further down the path you are likely to have taken and so most people punched the control. Our apologies if it spoilt the day in any way. If anyone wants to have their results modified because of this issue then do email me.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Otherwise the only other trauma was a punch breaking from old age on control 1 for the score. The punch was replaced and perhaps no-one other than the reporter of the problem was affected.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">My thanks to the volunteers who helped register, start &amp; finish, and collect controls. The chilly wind blew right through those at the start and finish so my particular thanks to them. Thanks also to the Deputy Town Clerk, an orienteer himself, who worked with me to bring this idea to fruition. Charlie did all the pre-printing, supplied the biscuits and kept the Mayor’s chain safe while he completed a course so was a great asset. The Town Council are interested to see if further orienteering activities/events can be put on in the Town so look out for a possible relay event or something down on the marshes at some point.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Simon Hooton</span></p>",
+        "planner": "",
+        "controller": ""
+      },
       "id": "beccles-common"
     },
     {
@@ -117,7 +126,9 @@
       "title": "Belstead Valley",
       "date": "2012-07-11",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Belstead Brook",
       "about": "<p></p>",
@@ -135,7 +146,9 @@
     {
       "title": "Bourne Park",
       "date": "2010-06-09",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Bourne Park",
       "about": "<p></p>",
@@ -164,7 +177,9 @@
       "title": "Bramford",
       "date": "2012-05-30",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Bramford",
       "about": "<p></p>",
@@ -182,7 +197,9 @@
     {
       "title": "Brandon",
       "date": "1998-10-11",
-      "series": "EAGAL",
+      "series": [
+        "EAGAL"
+      ],
       "league": false,
       "area": "Brandon Country Park",
       "about": "<p></p>",
@@ -214,7 +231,9 @@
       "title": "Brandon Country Park",
       "date": "2026-02-22",
       "level": "National",
-      "series": "Compass Sport Heat",
+      "series": [
+        "Compass Sport Heat"
+      ],
       "league": false,
       "area": "Brandon Country Park",
       "about": "<p></p>",
@@ -272,7 +291,9 @@
       "title": "Bridge Wood",
       "date": "2021-06-06",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -291,7 +312,9 @@
       "title": "Bridge Wood",
       "date": "2022-06-05",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -310,7 +333,9 @@
       "title": "Broom Hill",
       "date": "2011-06-08",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Broom Hill and The Dales",
       "about": "<p></p>",
@@ -329,7 +354,9 @@
       "title": "Broom Hill",
       "date": "2023-07-09",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Broom Hill and The Dales",
       "about": "<p></p>",
@@ -392,6 +419,11 @@
           }
         ]
       },
+      "comments": {
+        "planner": "<span style=\"font-size: medium; font-family: trebuchet ms, geneva;\">Good to see so many braving the weather to enjoy the varied challenges of navigating through Bury. Feedback, for which many thanks, suggested that courses were generally well received. It was hard yesterday to imagine the crowds who were enjoying the sunshine in the Abbey Gardens when I was checking control sites in the late summer. Phil's fine map enabled courses to take in a good range of different street and park scenes. </span>\n<p><span style=\"font-size: medium; font-family: trebuchet ms, geneva;\">There was potential empty running to reach the complex residential area in the south - hopefully the longer diagonal legs offered some route choice, and with Bury known for brewing I could not resist the control by the old copper outside the Greene King visitor centre en route. </span></p>\n<p><span style=\"font-size: medium; font-family: trebuchet ms, geneva;\">There was a comment that a locked door in the not-to-be-crossed wall between Abbey gardens and the churchyard might have been briefly opened, but on investigation it seems more likely that residents had been seen using their garden door - the door in the wall was locked when checked. </span></p>\n<p><span style=\"font-size: medium; font-family: trebuchet ms, geneva;\">The use of the 'paved area' symbol in the descriptions to distinguish parking courts separated by fences caught a few out - the key was to look for which edge was identified, e.g. south west side. Council lamp posts provided suitable public-realm tether points but were too far from the fences to use e.g. fence north east side as a description. This applied also to a car park on the west side of the area - the paved area description is a useful (and sometimes only) way to describe controls on available tether points but it requires careful reading. </span></p>\n<p><span style=\"font-size: medium; font-family: trebuchet ms, geneva;\">The stairs in the Arc shopping centre were also a challenge to describe, with stairways going both up and down from ground level where the control was placed, but I don't think we lost anybody to the basement level - thankyou to the shopping centre management for allowing us to use this private area.</span></p>\n<p><span style=\"font-size: medium; font-family: trebuchet ms, geneva;\">Peter Duthie</span></p>",
+        "organiser": "<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Isn’t it just the way? We have people taking about how dry it’s been and the very low water table and then the hurricane remnants arrive and we get continuous rain. The Controller at one point did ask if I had a bucket so I could chuck water at the later runners as it was drying up a bit by noon and that would make it fair for all! Unsurprisingly he was joking and anyway the rain came back. It must have put some people off but well done to all competitors who braved the weather and visited the lovely town of Bury St Edmunds. There were many positive comments about the map – well done Phil Halford – and the cleverness of the planner – well done Peter Duthie. Mike Chopping as controller joined in with the early start for the day and all was ready to run before 10am. Congratulations to that team. My huge thanks to the stalwarts who volunteered at start and finish which must have been a touch unpleasant in the rain. The team on registration, help and download were also chipper all the way through and the welcome event centre gave a dry and pleasant place to review the errors and successes of the runs. </span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">We did have a grumpy person not liking the location of one of the controls and thanks to the competitors who stopped to try and talk him around. The control was not removed so your words worked. I did also get an email from an annoyed resident finding runners in the road albeit in a residential area. She also reported having abuse when she remonstrated. We must always remember whilst it may seem logical for us to dash around a town on a weekend morning it is odd for some and maintaining good relations with locals means we will be welcomed back again. A chance to re-visit BSE in the future will certainly be on many folks’ wish list.</span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">I am glad to say that West Suffolk Council and through them, Suffolk County Council, happily gave us the permissions we asked for along with the Arc shopping centre. Bury Town Football Club remained welcoming even after a crowd of soggy runners had dropped in all day. Our big thanks to all of them.</span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">This was a joint venture between Suffoc and WAOC. All the way through Helen Hague as chair of WAOC was keen to use the opportunity to mix up members and find new friendships. This appeared to work very well and some Suffoc members have started pondering on how to build on it. Certainly the input of Peter Woods and Paul Lowe on the IT side made the entries and results run smoothly. I’d not been an organiser for an event with pre-entry before but I certainly welcomed the more relaxed time at the registration desk. Paul’s amazingly rapid posting of the results was great even if you didn’t want to see certain split times!</span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Overall, a great team effort and something to try again. Though perhaps without the rain next time?</span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Some kit left behind in the Clubhouse on Sunday was a thumb compass and a black folding umbrella which I now have. If their owners wish to make contact with me we can see about returning them to their proper home.</span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Simon Hooton</span></p>",
+        "controller": ""
+      },
       "id": "bury-st-edmunds-urban"
     },
     {
@@ -416,6 +448,11 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=77968",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#106"
       },
+      "comments": {
+        "planner": "<p><span style=\"font-size: 13.008px;\">Having controlled 4 urban events I was keen to have a go at planning my first urban orienteering event in my local town.  I started to think about the courses during lockdown and decided that the Abbey Gardens was just too small for a sensible M/W16- course – that is why I decided to use the Water Meadows as well, so thanks to Phil Halford for adding that section onto the map for me.  I then just hoped that it wasn’t as wet as the previous Bury Urban in 2019 when I guess the water meadowns might have been underwater!  We were thankfully lucky on the day.</span></p>\n<p><span style=\"font-size: 13.008px;\">When I decided to use that newly opened part of the Abbey Gardens east of the river for the finish I had assumed that we would be able to use the football club as a base again, so I hadn’t considered participants aiming straight for the download tent instead of the finish banner!  Apologies for that.</span></p>\n<p><span style=\"font-size: 13.008px;\">It was great to work with Mike Capper and I learnt a lot from his extensive experience of both controlling and urban orienteering.  Permissions seemed hard to pin down precisely, but after a phone call with a friendly park ranger it seemed we were good to go.  Planning good urban courses is always going to be a compromise as control sites are limited to something you can securely gripple the box and kite to, so I was pleased to receive several complements and only a couple of minor grumbles.  There were some last minute changes to the control sites in the southern most part of the area (Sextons Meadow) after we received concerns from one resident about using the rear parking courts there.  I hope that there was still enough of a challenge there.</span></p>\n<p><span style=\"font-size: 13.008px;\">The gate giving access between #146 and Hatter Street was only locked since 1st October, which limited route choice.  Every other time we visited the area it was open for pedestrians.</span></p>\n<p><span style=\"font-size: 13.008px;\">And finally a list of thank-yous:</span></p>\n<p><span style=\"font-size: 13.008px;\">I need to thank in particular my son Roderick for getting up early, cycling into town to put out some of the controls, and then cycling home again – I couldn’t have managed to get it all ready without help.  </span></p>\n<p><span style=\"font-size: 13.008px;\">Thanks too to Peter for his meticulous organisation, Mike for all his useful advice, Rod and Bronwen for generally putting up with me and sorting out download on the day.</span></p>\n<p><span style=\"font-size: 13.008px;\">The event couldn’t have happened without all the other volunteers who helped on the day as of course without participants all that effort would have been worthless – so thanks to everyone for just being there!</span></p>\n<p>Sarah Mansel</p>",
+        "organiser": "",
+        "controller": ""
+      },
       "id": "bury-urban-2021"
     },
     {
@@ -435,9 +472,9 @@
         "controller": "Colin West"
       },
       "comments": {
-        "planner": "<p></p>",
-        "organiser": "<p></p>",
-        "controller": "<p></p>"
+        "planner": "<p class=\"MsoNormal\">I really enjoyed planning my first urban event and have learned loads in the process.  Thank you to everyone for their feedback.  It was lovely so many people took the time to say that they had enjoyed their course.  One thing I will take away for next time is to work out the optimum running distance electronically rather than by putting a piece of string along a map and marking it off against the map scale! I think most adult courses were around 500 – 800m longer than I calculated.  Using the optimum distance on urban events is fairly new and now I have two electronic ways of doing this on Purple Pen in future which I’m sure will be more accurate thanks to Phil and Freya’s recommendations.</p>\n<p class=\"MsoNormal\">Best wishes,</p>\n<p class=\"MsoNormal\">Sally Wilkinson</p>",
+        "organiser": "",
+        "controller": ""
       },
       "resultLinks": {
         "results": "http://suffoc.co.uk/results/2024/Bury",
@@ -495,7 +532,9 @@
       "title": "Chantry Park 2",
       "date": "2023-06-25",
       "level": "Local",
-      "series": "Park-O",
+      "series": [
+        "Park-O"
+      ],
       "league": false,
       "area": "Chantry Park",
       "about": "<p></p>",
@@ -508,7 +547,9 @@
     {
       "title": "Chantry Park",
       "date": "2008-05-21",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Chantry Park",
       "about": "<p></p>",
@@ -526,7 +567,9 @@
     {
       "title": "Chantry Park",
       "date": "2009-05-20",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Chantry Park",
       "about": "<p></p>",
@@ -546,7 +589,9 @@
       "date": "2012-08-18",
       "level": "Local",
       "eventType": "Score Course",
-      "series": "Suffolk Summer of Sport",
+      "series": [
+        "Suffolk Summer of Sport"
+      ],
       "league": false,
       "area": "Chantry Park",
       "about": "<p></p>",
@@ -564,7 +609,9 @@
       "title": "Christchurch Park 1",
       "date": "2022-05-14",
       "level": "Local",
-      "series": "Park-O",
+      "series": [
+        "Park-O"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -581,7 +628,9 @@
       "title": "Christchurch Park 1",
       "date": "2023-04-29",
       "level": "Local",
-      "series": "Park-O",
+      "series": [
+        "Park-O"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -595,7 +644,9 @@
       "title": "Christchurch Park 2",
       "date": "2022-06-11",
       "level": "Local",
-      "series": "Park-O",
+      "series": [
+        "Park-O"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -612,7 +663,9 @@
       "title": "Christchurch Park 2",
       "date": "2023-06-10",
       "level": "Local",
-      "series": "Park-O",
+      "series": [
+        "Park-O"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -625,7 +678,9 @@
     {
       "title": "Christchurch Park",
       "date": "2008-06-18",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -643,7 +698,9 @@
     {
       "title": "Christchurch Park",
       "date": "2009-06-10",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -662,7 +719,9 @@
       "title": "Christchurch Park",
       "date": "2014-06-18",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -681,7 +740,9 @@
       "title": "Christchurch Park",
       "date": "2016-07-12",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -700,7 +761,9 @@
       "title": "Christchurch Park",
       "date": "2019-06-30",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -713,6 +776,11 @@
         "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV3/",
         "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#92"
+      },
+      "comments": {
+        "organiser": "<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">A compass (the base-plate type) was left at the Christchurch Park event - please <a href=\"mailto:web_chris@suffoc.co.uk\">contact us</a> if it's yours</span></p>",
+        "planner": "",
+        "controller": ""
       },
       "id": "christchurch-park-2019-06-30"
     },
@@ -731,6 +799,11 @@
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2019/Christchurch",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#95"
+      },
+      "comments": {
+        "organiser": "<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: Calibri;\"><span style=\"font-size: medium;\">Many thanks to everyone who came along to the score event in Christchurch Park.<span style=\"\">  </span></span><span style=\"font-size: medium;\">A score course probably takes less planning than other courses and offer an event suitable for all abilities.</span><span style=\"\"><span style=\"font-size: medium;\">  </span></span><span style=\"font-size: medium;\">The concept of a 2-map score is ideal for a small area and I think I pitched the time limit about right.</span><span style=\"\"><span style=\"font-size: medium;\">  </span></span><span style=\"font-size: medium;\">I put the extra controls in for the experienced orienteers and I’m sorry if some of you didn’t quite understand my instructions.</span><span style=\"\"><span style=\"font-size: medium;\">  </span></span><span style=\"font-size: medium;\">The controls numbered 111, 113, 114, 115, 116 and 118 had to be visited in a correct sequence. For example, control 111 would only gain a score if it was sandwiched between 101 and 121 (but in either order).</span><span style=\"\"><span style=\"font-size: medium;\">  </span></span><span style=\"font-size: medium;\">Participants who visited these controls in any other order have had their results adjusted manually.</span><span style=\"\"><span style=\"font-size: medium;\">  </span></span><span style=\"font-size: medium;\">Other participants have had manual adjustments for visiting odd controls whilst on the even map.</span><span style=\"\"><span style=\"font-size: medium;\">  </span></span><span style=\"font-size: medium;\">There are also penalties for participants who were over time.</span></span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: Calibri;\"><span style=\"font-size: medium;\">This was the first time I have used gripples, so it was a learning curve for me putting out the controls.<span style=\"\">  </span></span><span style=\"font-size: medium;\">Otherwise it was easy to put on this type of event with a short start window with limited man-power.</span></span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: Calibri; font-size: medium;\">The weather was kind to us, and I hope everyone enjoyed themselves.</span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: Calibri; font-size: medium;\">Thanks to my long-suffering family – Rod and Roderick – who helped with transport, SI kit and other stuff, and to Clive, Sally, Will and Martin for collecting controls.</span></p>\n<p style=\"margin: 0cm 0cm 8pt;\"><span style=\"font-family: Calibri; font-size: medium;\">Sarah Mansel</span></p>",
+        "planner": "",
+        "controller": ""
       },
       "id": "christchurch-park-2019"
     },
@@ -792,7 +865,9 @@
       "title": "Clare Country Park",
       "date": "2026-06-21",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Clare",
       "about": "<p></p>",
@@ -821,7 +896,9 @@
       "title": "Clare Country Park",
       "date": "2022-07-03",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Clare",
       "about": "<p></p>",
@@ -846,7 +923,9 @@
       "title": "Clare Country Park",
       "date": "2024-08-11",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Clare",
       "about": "<p></p>",
@@ -866,7 +945,9 @@
       "title": "Clare Urban",
       "date": "2021-06-20",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Clare",
       "about": "<p></p>",
@@ -917,9 +998,9 @@
         "controller": "Richard Bonnett"
       },
       "comments": {
-        "planner": "<p></p>",
-        "organiser": "<p></p>",
-        "controller": "<p></p>"
+        "planner": "<p>Thank you to everyone who braved today’s less than perfect weather and ventured to Daisy’s Wood. You probably won’t want to know that I was enjoying glorious sunlit forests while putting out the controls on Saturday!</p>\n<p>Thank you also to those who were complimentary about their course, or offered constructive criticism.</p>\n<p> Please do enter your route on RouteGadget. Then I can visit the site later this week and see how successful I was in keeping runners on the senior courses off the paths and offering different route choices, both of which I tried to do where possible. By learning from the routes you actually took I can try to improve the courses next time I plan.</p>\n<p> (If you’ve not used Routegadget before, just click on “Draw”, then select your course and name, and then click on the map to draw your route. There are “undo” and “reset” buttons if you need them. You can then animate and compare your route with others in “Results”.)</p>\n<p> Martin Hore</p>",
+        "organiser": "<div id=\"yiv9226810698\">\n<div id=\"yui_3_16_0_ym19_1_1484511380327_4275\">\n<div id=\"yui_3_16_0_ym19_1_1484511380327_4274\"><span id=\"yui_3_16_0_ym19_1_1484511380327_4273\" style=\"font-family: trebuchet ms,geneva;\">Thanks to all of you for attending today's event and hope you have dried out and warmed up.  It was good to see a good number of newcomers trying orienteering for the first time. I hope to see you in the forest again soon. The courses Martin prepared were well received and provided good use of what is a small, but interesting, area.  </span></div>\n<div> </div>\n<div><span id=\"yui_3_16_0_ym19_1_1484511380327_4273\" style=\"font-family: trebuchet ms,geneva;\">Thank you to all the SUFFOC helpers who made my job very easy on the day.  Finally thanks to Martin  and Richard for an enjoyable event.</span></div>\n<div> </div>\n<div><span style=\"font-family: trebuchet ms,geneva;\">Clive Wilkinson</span></div>\n<div> </div>\n<div> </div>\n<div> </div>\n<div> </div>\n</div>\n</div>",
+        "controller": ""
       },
       "resultLinks": {
         "results": "http://www.suffoc.co.uk/results/2017/DaisysWood",
@@ -1016,7 +1097,9 @@
       "title": "Eye",
       "date": "2011-06-22",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Eye",
       "about": "<p></p>",
@@ -1035,7 +1118,9 @@
       "title": "Finborough",
       "date": "2011-07-20",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Finborough",
       "about": "<p></p>",
@@ -1053,7 +1138,9 @@
     {
       "title": "Foxhall Woods",
       "date": "2008-06-04",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Foxhall Woods",
       "about": "<p></p>",
@@ -1071,7 +1158,9 @@
     {
       "title": "Foxhall Woods",
       "date": "2010-07-21",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Foxhall Woods",
       "about": "<p></p>",
@@ -1090,7 +1179,9 @@
       "title": "Foxhall Woods",
       "date": "2013-06-19",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Foxhall Woods",
       "about": "<p></p>",
@@ -1109,7 +1200,9 @@
       "title": "Foxhall Woods and Rushmere Heath",
       "date": "2012-07-25",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Foxhall Woods",
       "about": "<p></p>",
@@ -1146,7 +1239,9 @@
       "title": "Gunton Denes and Dip Farm",
       "date": "2015-07-05",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Gunton Denes and Dip Farm",
       "about": "<p></p>",
@@ -1164,7 +1259,9 @@
       "title": "Gunton Denes and Dip Farm",
       "date": "2019-06-23",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Gunton Denes and Dip Farm",
       "about": "<p></p>",
@@ -1184,7 +1281,9 @@
       "title": "Gunton Denes",
       "date": "2017-06-11",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Gunton Denes and Dip Farm",
       "about": "<p></p>",
@@ -1207,7 +1306,9 @@
     {
       "title": "Hardwick Heath",
       "date": "2009-06-24",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Hardwick Heath",
       "about": "<p></p>",
@@ -1226,7 +1327,9 @@
       "title": "Hardwick Heath",
       "date": "2012-06-27",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Hardwick Heath",
       "about": "<p></p>",
@@ -1246,7 +1349,9 @@
       "date": "2016-06-05",
       "level": "Local",
       "eventType": "Score Course",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Hardwick Heath",
       "about": "<p></p>",
@@ -1270,6 +1375,11 @@
             "url": "http://www.suffoc.co.uk/results/SummerSeries/ss16event1C.pdf"
           }
         ]
+      },
+      "comments": {
+        "planner": "<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">Thank you to those who supported the first of the SUFFOC summer series at Hardwick especially Paul Lowe who controlled the event and the volunteers who collected in the controls at the end of the day. Thankfully we were blessed with sunshine and not the rain and thunder that was forecast.</p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\"> </p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">There were three options and many opted for the full score countdown which had 26 points (one control for each of the letters in the alphabet) to be visited in the park and in the adjoining estate giving a mix of ‘traditional’ and urban orienteering. The score was restricted to 45 mins which the majority of competitors managed to keep within, with a further 15 mins to come up with the longest Orienteering term using the letters that had been collected then a further boost to their score by coming up with other orienteering terms. Richard B from SOS was a clear winner. Both Richard and  Sandra came up with the longest orienteering term which was of course ‘Orienteering’</p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\"> </p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">There were three things that I hadn’t anticipated</p>\n<ul>\n<li>\n<div style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">The huge variety of ‘Orienteering’ terms people use that are not actually in the IOF list of Orienteering terms; Pub, Wizard, Holly bush and Brambles being just a few that were not counted in the total points. <span style=\"font-style: italic;\">PS The judges (my) word is final and there is no appeal process!</span></div>\n</li>\n<li>\n<div style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">The Circus which thankfully didn’t affect the event</div>\n</li>\n<li>\n<div style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">The Scouts camping in the southern half of the area, which as I discovered, is actually the old gardens of the Hardwick Manor which the Scouts bought and now own. They did allow two of the three controls to be used but control #13 which was in their fire pit had to be relocated necessitating a map correction at the last minute</div>\n</li>\n</ul>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\"> </p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">See <a href=\"http://www.burypastandpresent.org.uk/jarman-captions/hardwick/manor.shtml\"><span style=\"text-decoration: underline;\"><span style=\"color: #0066cc;\">http://www.burypastandpresent.org.uk/jarman-captions/hardwick/manor.shtml</span></span></a></p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">for more info on Hardwick Manor</p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\"> </p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\"> The other options were based on a score event but the Option B for the under 16’s (or less nimble) kept within the boundary of the park with 15 controls. Option B used a cross-number to identify the other letters. Option C was more of a training opportunity where the competitors only had sight of a small portion of the map at each control and had to memorise the route form control to control.</p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\"> </p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">I would welcome any feedback, good or bad, so that I can improve the next event Sally persuades me to do!</p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\"> </p>\n<p style=\"margin: 0in; font-family: Calibri; font-size: 11pt;\">Lousie Walker</p>",
+        "organiser": "",
+        "controller": ""
       },
       "id": "hardwick-heath-2016"
     },
@@ -1300,7 +1410,9 @@
       "title": "SUFFOC Mid-Week Street-O 2 Hardwick",
       "date": "2026-12-08",
       "level": "Local",
-      "series": "Mid-Week Street-O",
+      "series": [
+        "Mid-Week Street-O"
+      ],
       "area": "Hardwick",
       "about": "<p>Suffolk Orienteering Club presents 6 informal evening street-O events this winter, using the Maprun app on your mobile phone. </p><p>Each event will be launched on the second Tuesday of the month, but will remain available to run in your own time for 4 weeks following the event date. </p><p>The 6-event series will be a mini-league format with prizes awarded at the end of the season for best performance for both men and women. The best five out of 6 scores will be added up for the overall total. </p><p>As these events are street events, entries can only be made by over-16s. Under-16s can be accompanied by a responsible adult. </p><p>We will meet at or near a pub on the day of the event, and hope that you will join us afterwards for a social drink and/or food (and a debrief). </p><p>Don't forget to bring a torch!</p>",
       "location": {
@@ -1356,7 +1468,9 @@
     {
       "title": "Haughley Park",
       "date": "2010-10-03",
-      "series": "Yvette Baker Trophy",
+      "series": [
+        "Yvette Baker Trophy"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1444,7 +1558,9 @@
       "title": "Haughley Park",
       "date": "2014-07-16",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1463,7 +1579,9 @@
       "title": "Haughley Park",
       "date": "2015-06-18",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1500,7 +1618,9 @@
       "date": "2017-09-23",
       "level": "Local",
       "eventType": "Score Course",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1528,7 +1648,9 @@
       "title": "Haughley Park",
       "date": "2020-09-06",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1547,13 +1669,20 @@
           }
         ]
       },
+      "comments": {
+        "organiser": "<p class=\"MsoNormal\">It was great to see everyone at the Haughley Park event and I hope that you all enjoyed having the opportunity to get back to orienteering in the woods.<span style=\"\">  </span>I only had about a month to sort everything out, and did my best to adhere to the guidance for post-COVID events from BOF.<span style=\"\">  </span>I hope that the courses were sufficiently challenging for experienced orienteers but were not too difficult for the newcomers – it is a difficult balancing act when there are only a few courses.<span style=\"\">  </span>I was pleased to receive more complements than criticisms, so maybe it sort of worked.</p>\n<p class=\"MsoNormal\">Please put your routes up on Routegadget as it will be interesting to see the tactics used for the Score course.</p>\n<p class=\"MsoNormal\">Thanks to Rod, Roderick and Bronwen, who had no choice but to help and to Clive, Sally and Will for being the First-Aid presence (glad that they weren’t needed).<span style=\"\">  </span>Thanks too to Robert Williams and his staff for allowing us to use the park on such a lovely autumn day.</p>\n<p class=\"MsoNormal\">Looking forward to seeing you all again soon at another event.</p>\n<p> Sarah Mansel</p>",
+        "planner": "",
+        "controller": ""
+      },
       "id": "haughley-park-2020"
     },
     {
       "title": "Haughley Park",
       "date": "2022-10-02",
       "level": "Regional",
-      "series": "East Anglian Schools Championships",
+      "series": [
+        "East Anglian Schools Championships"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1579,7 +1708,9 @@
       "title": "Haughley Park",
       "date": "2023-09-03",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1605,7 +1736,9 @@
       "title": "Haverhill",
       "date": "2019-06-09",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Haverhill",
       "about": "<p></p>",
@@ -1619,12 +1752,19 @@
         "resultsLabel": "Results",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#90"
       },
+      "comments": {
+        "organiser": "<p style=\"margin: 0cm 0cm 10pt;\"><span style=\"font-family: Calibri; font-size: medium;\">I hope that you all enjoyed the event today. We were very fortunate with the weather. Thank you for all of the positive comments regarding the new map and the courses. When I started to map this area I did not have any knowledge of the estates of Haverhill. However it soon became apparent that there was an excellent path network that would give plenty of route choice and provide runnable courses.</span></p>\n<p style=\"margin: 0cm 0cm 10pt;\"><span style=\"font-family: Calibri; font-size: medium;\">I would like to thank Will Harrison, Paul Lowe, Alesha Lowe and Ben Clarke for all of their help on the day. Special thanks must go to Matt Clarke who helped me with all of the computer aspects of the event. He has spent many hours in his breaks from revision helping me amend the Open Orienteering map and plotting the courses. The event could not have gone ahead without his assistance.</span></p>\n<p style=\"margin: 0cm 0cm 10pt;\"><span style=\"font-family: Calibri; font-size: medium;\">John Clarke</span></p>",
+        "planner": "",
+        "controller": ""
+      },
       "id": "haverhill"
     },
     {
       "title": "Holywells and Landseer Parks",
       "date": "2009-07-22",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Holywells and Landseer Parks",
       "about": "<p></p>",
@@ -1642,7 +1782,9 @@
     {
       "title": "Holywells and Landseer Parks",
       "date": "2010-07-07",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Holywells and Landseer Parks",
       "about": "<p></p>",
@@ -1661,7 +1803,9 @@
       "title": "Holywells and Landseer Parks",
       "date": "2013-07-03",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Holywells and Landseer Parks",
       "about": "<p></p>",
@@ -1707,7 +1851,9 @@
       "title": "Holywells Park 1",
       "date": "2022-05-22",
       "level": "Local",
-      "series": "Park-O",
+      "series": [
+        "Park-O"
+      ],
       "league": false,
       "area": "Holywells and Landseer Parks",
       "about": "<p></p>",
@@ -1724,7 +1870,9 @@
       "title": "Holywells Park 2",
       "date": "2022-06-26",
       "level": "Local",
-      "series": "Park-O",
+      "series": [
+        "Park-O"
+      ],
       "league": false,
       "area": "Holywells and Landseer Parks",
       "about": "<p></p>",
@@ -1799,7 +1947,9 @@
       "title": "Ickworth Park",
       "date": "2004-10-03",
       "level": "Regional",
-      "series": "EAGAL",
+      "series": [
+        "EAGAL"
+      ],
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -1824,7 +1974,9 @@
       "title": "Ickworth Park",
       "date": "2005-11-06",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -1853,7 +2005,9 @@
       "title": "Ickworth Park",
       "date": "2016-09-25",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -1872,13 +2026,20 @@
           }
         ]
       },
+      "comments": {
+        "planner": "<p>This was my first attempt at planning a Level C event. I really enjoyed the whole process, although I could have done without my car breaking down the day before which limited the number of points I got out in advance. The other challenges which Ickworth always presents a planner are the moveable sheep fences and the cultivated land which both restrict the placing of controls and offering route choices. As the maps were sent to be printed, the land had been cleared of crops and no new ones planted, so I saw the cultivated land as crossable.  However, I forgot that cultivated land is often considered ‘out of bounds’ and so should have asked the organiser to flag it up with the start team. I apologise for this oversight and for the confusion it caused – definitely a learning point to take away.</p>\n<p>Thank you to Phil for his excellent advice as controller and to Will for superb organisation.</p>\n<p>Sally Wilkinson</p>",
+        "organiser": "<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">We hope you enjoyed the event on Sunday.</span><br/><span style=\"font-family: trebuchet ms,geneva; font-size: small;\"> During the day we had reports of some competitors crossing cultivated land that was marked out-of-bounds. Apologies for the lack of clarity over this, but it has been decided that the information on the map must stand. Therefore, if you identify yourself as one of the runners crossing the cultivated land in error please let me know &amp; we will record your run as </span><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">non-competitive.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">With thanks to all helpers &amp; to Sally &amp; Phil for their many hours of work.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Will Harrison</span></p>",
+        "controller": "<p class=\"p1\">It is always a pleasure to spend time at Ickworth and although it is always a challenge to plan courses here the end result is a good run in some very pleasant surroundings. Sally coped very well with the challenges and overcame the constraints of Ickworth which included the wandering sheep, moveable electric fences, the sudden appearance of cycle tracks and the changing condition of the crop land. The organization of registration and the start and finish very much added to the smooth running of the event. We had many reports of people who enjoyed their run around the estate and had a good day in the park. The courses provided a good challenge and produced a very good start to Sally's planning career.</p>\n<p class=\"p1\">Phil Halford</p>"
+      },
       "id": "ickworth-park-2016"
     },
     {
       "title": "Ickworth Park",
       "date": "2018-09-23",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": [
+        "East Anglian League"
+      ],
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -1892,13 +2053,20 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=58407",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#88"
       },
+      "comments": {
+        "planner": "<p><span style=\"font-size: 13.008px;\">Despite the rain I hope you enjoyed the courses. Fortunately the maps proved to be truly waterproof.</span></p>\n<p>Producing challenging route choices is not easy at Ickworth, but to balance that we are fortunate to be able to run in such beautiful and varied landscapes – from the shaded paths in Albana Wood, the open sheep-grazed parkland to the very pleasant, and runnable, Twist and Dairy woodland.</p>\n<p>The headland corridor next to the river, though rough underfoot, allowed the longer courses to do a wide circuit. Apologies to those who were caught out by the ‘rough open land’ near to the shooting platform control – this had been cultivated and drilled in the previous fortnight and was indistinguishable from the adjoining cultivated land.</p>\n<p>With many thanks to Simon for his calm organising, to Bruce for his meticulous controlling and all helpers on the day.</p>\n<p>Will Harrison</p>",
+        "organiser": "",
+        "controller": ""
+      },
       "id": "ickworth-park-2018"
     },
     {
       "title": "Ickworth Park",
       "date": "2020-03-01",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -1912,13 +2080,20 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=68469",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#98"
       },
+      "comments": {
+        "planner": "<p>I'm really pleased the sun came out and showed Ickworth off to its best.  I know it was a bit wet under foot but hopefully it didn't take too long to dry out. It was lovely to plan on the south part of the map 'thanks to Martin for updating this area so excellently' the first time we've had an event on it in six years. Thanks also to the controller and organiser for support and guidance and to everyone who came and tried my courses.</p>\n<p>Sally Wilkinson</p>",
+        "organiser": "<p>Thank to you all for coming out on what ended up as a lovely day to be in Ickworth.  Thank you to all the helpers who made my life very simple on the day.  Thank you for Colin's calm presence and Sally's excellent well managed courses.  One thing I have to pass on is we had the shepherd approach us to say that some of the gates had been left open around the park.  This could be other users of the park so I hope it wasn't a fault of any of our competitors.  Hope to see you at an event soon.</p>\n<p>Clive Wilkinson</p>",
+        "controller": "<p>Sally made great use of the woodland blocks to produce runnable courses - with the natural features of pesky brambles in places, and more water underfoot than usual. Some paths were so wet that woodland running became attractive. Sunshine on the day allayed the cold temperature and wind in the open areas. The usual Suffoc organisation delivered a good day’s orienteering at Ickworth. Well done team!</p>\n<p>Colin West</p>"
+      },
       "id": "ickworth-park-2020"
     },
     {
       "title": "Ickworth Park - North",
       "date": "2012-10-14",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -2011,7 +2186,9 @@
     {
       "title": "Ickworth Park - South",
       "date": "2010-04-25",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Ickworth Park",
       "about": "<p></p>",
@@ -2089,8 +2266,8 @@
       },
       "comments": {
         "planner": "<p>The glorious sunshine on the 2nd brought some lovely smiles to people's faces and helped any event be more enjoyable. The southern woods and parkland give some wonderful views of the estate and I hope competitors found time to at least glance at them at times. The woods have an enormous amount of fallen timber and past felling meaning some of it was ankle turning as you crossed it. There were some other parts that were open and runnable and multiple ditches gave the planner a chance to confuse in what is not a technically difficult place. In places it was remarkably wet - often the grassland and paths rather than the depressions. The start by the church kept a trickle of people asking 'what on earth are you doing?' along with a few 'I did orienteering at school /scouts and will have to think about it again'.&nbsp; Many thanks to the SuffOC members who worked with Phil to make it all so smooth. We've learnt that controls that go to sleep can be a pain for early SIAC users and a number of solutions were discussed (though it is the runner's responsibility to check their passage has been recorded). Hopefully, download were able to modify results to be fair. I learnt that Finish controls DO need a kite as well. The popularity of the estate on a sunny day was astounding and we hope that those caught in a long queue to get in were calmed by their run, or the NT cream tea. Huge thanks to controller Mike Bickle who pleasantly and calmly drew attention to my occasional glitches and ensured errors were rectified. I'm still not sure we have consistently marked standing dead trunks as either 'prominent trees' or as 'root-stocks' across the whole estate so that debate may continue. I hope however competitors had a 'good day' and will come again to Suffolk.</p><p>Simon Hooton</p>",
-        "organiser": "<p></p>",
-        "controller": "<p></p>"
+        "organiser": "",
+        "controller": ""
       },
       "resultLinks": {
         "results": "https://suffoc.co.uk/results/2025/Ickworth/index.html",
@@ -2103,7 +2280,9 @@
       "title": "Ipswich High School, Woolverstone Park",
       "date": "2015-07-14",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Ipswich High School",
       "about": "<p></p>",
@@ -2121,7 +2300,9 @@
       "title": "Ipswich High School, Woolverstone",
       "date": "2017-07-09",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Ipswich High School",
       "about": "<p></p>",
@@ -2146,7 +2327,9 @@
       "title": "Kesgrave East",
       "date": "2014-07-02",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Kesgrave",
       "about": "<p></p>",
@@ -2268,7 +2451,9 @@
       "title": "King's Forest",
       "date": "2024-02-18",
       "level": "Regional",
-      "series": "Compass Sport Heat",
+      "series": [
+        "Compass Sport Heat"
+      ],
       "league": false,
       "area": "King's Forest",
       "about": "<p></p>",
@@ -2353,7 +2538,9 @@
       "title": "King's Forest - North East",
       "date": "2017-10-08",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "King's Forest",
       "about": "<p></p>",
@@ -2366,6 +2553,11 @@
         "results": "http://www.suffoc.co.uk/results/2017/KingsNE/",
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=51977",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#80"
+      },
+      "comments": {
+        "planner": "<p>The big issue for the event was that as I started putting controls out on Saturday afternoon, I found a brand new 6ft fence around a block of wood which was to have 3 controls within it. I don’t know when it was erected but could easily have been anytime in the last 10 days. This meant some rapid re-thinking of the 4 courses that used it – Light Green, Green, Blue and Brown. Back at home that night I devised the best simple solution I could that kept the same number of controls and for Green and Brown that meant a tweak around one corner of the block. The Light Green and Blue had to be re-routed around the fence increasing length but keeping the general flow. The controls were put in easy locations to hopefully compensate for a lack of control descriptions. With my wife we hand altered the 178 maps that night after getting agreement from the controller. It meant an early start on Sunday to meet Phil and check things on the ground though with Phil’s rapid run round everything was in place for an early start.</p>\n<p>On the older bits of fencing was an explanation about the fencing. The Forestry Commission are facing problems with new diseases and pest arriving with changing climatic conditions. They are therefore experimenting with new species and establishment techniques so we might find more of these fenced enclosures popping up [though I hope they may recognise how useful it would be to warn us in advance!]</p>\n<p>There are some interesting bits in the forest to the East though it’s is hard to get the short courses to visit them. The first desk top planning took people too close to edges and after discussion with Controller Phil, the next iteration was a lot better. Phil’s sensible comments helped polish the courses and I hope people found then interesting enough in a typical gird pattern forest with challenges of new plantings, brash still sitting proud in places and not a huge range of features.</p>\n<p>As well as thanks for Phil, it was also great that so many people offered to help collect controls which made it a very swift and easy end. My thanks therefore to all the Suffoc colleagues who made it such a smooth and enjoyable event – and to Janet Cronk for helping to gather controls having been persuaded by CUOC to collect the controls paraphernalia  for their next event. </p>\n<p>Simon Hooton</p>",
+        "organiser": "",
+        "controller": ""
       },
       "id": "king-s-forest-north-east-2017"
     },
@@ -2395,13 +2587,20 @@
           }
         ]
       },
+      "comments": {
+        "planner": "<div id=\"yiv3680775596AppleMailSignature\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">It is always a treat to run in an area for the first time and this northern part of the extensive Kings Forest was used for the first time for a long while if it has ever  been used before. The area has a wealth of paths and linear features which makes it ideal for the shorter courses. However it is a challenge to get the longer course runners off the paths and into the forest blocks with a range of route choices. Hopefully people enjoyed their runs and didn't get too much tangled up in the bracken. Many thanks go to controller Mike who was a great help with his suggestions and battled well with the chest high bracken back in September. We will hopefully take you to some more new parts of Kings Forest in the future.</span></div>\n<div> </div>\n<div id=\"yiv3680775596AppleMailSignature\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Phil Halford</span></div>",
+        "organiser": "<p>A<span style=\"font-family: trebuchet ms,geneva; font-size: small;\">n Organiser’s job is always made easy when</span></p>\n<ul>\n<li><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Sufficient club members volunteer to help out on the day and this event was no exception.</span></li>\n<li><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">The Planner and Controller get ahead of schedule with setting out and checking the controls that means that we can allow starts before 1030.</span></li>\n<li><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">The rain stays away!</span></li>\n</ul>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">We had just short of 200 registered competitors, and those who I spoke to didn’t have any issues apart from their own mistakes in route choice or lack of concentration. We also had an early finish and all the controls were safely collected in by 1430.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thanks to all helpers and to Phil and Mike for their many hours of work in producing the courses.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\"><strong><span style=\"text-decoration: underline;\">Lost and Found:</span></strong> Pair of glasses in case from ‘The outside clinic’ Community opticians &amp; hearing. Please contact me via <a href=\"mailto:chair@suffoc.co.uk\">chair@suffoc.co.uk</a> or 07917555949</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Louise Walker</span></p>",
+        "controller": "<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479144141185_8661\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479144141185_6075\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479144141185_6074\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479144141185_6073\">\n<div id=\"yiv5735257417\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479144141185_6072\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479144141185_6071\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479115198097_8410\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479115198097_8317\" style=\"margin-bottom: 8pt;\">\n<p class=\"yiv5735257417MsoNormal\" id=\"yui_3_16_0_ym19_1_1479209333594_5544\" style=\"background: white;\"><span id=\"yui_3_16_0_ym19_1_1479209333594_5543\" style=\"color: black; font-size: small; font-family: trebuchet ms,geneva;\">Once again I have controlled a great Suffolk Event, Phil took a lot of time thinking and planning (as well as mapping a whole new part of King’s) he used the area very well, ensuring you avoided the majority of the nasty bits. The area was really lovely just after sunrise and although the grassed areas were a little dangerous in places the forest was runnable on and off the tracks, you may not have seen the very heavy bracken, but at least it was not the head high stuff Phil and I encountered during the summer. The courses were about the right length with some good times achieved. Thanks to well drilled helpers all were happy and helpful throughout with an organised organisers quietly controlling affairs, who also found time for a run.</span></p>\n</div>\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479115198097_8319\" style=\"margin-bottom: 8pt;\">\n<p class=\"yiv5735257417MsoNormal\" id=\"yui_3_16_0_ym19_1_1479209333594_5540\" style=\"background: white;\"><span id=\"yui_3_16_0_ym19_1_1479209333594_5541\" style=\"color: black; font-size: small; font-family: trebuchet ms,geneva;\">Well done Suffolk you hosted a great EAL event.</span></p>\n</div>\n</div>\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479115198097_8287\">\n<div id=\"yiv5735257417yui_3_16_0_ym19_1_1479115198097_8530\">\n<p class=\"yiv5735257417MsoNormal\" id=\"yui_3_16_0_ym19_1_1479209333594_5538\" style=\"background: white;\"><span style=\"color: black; font-size: small; font-family: trebuchet ms,geneva;\"> Michael Chopping</span></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n</div>\n<p class=\"yiv5735257417MsoNormal\" id=\"yui_3_16_0_ym19_1_1479209333594_5537\" style=\"background: white; margin-bottom: 12pt;\"><span style=\"color: black; font-size: 12pt;\">  <br/></span></p>"
+      },
       "id": "king-s-forest-north"
     },
     {
       "title": "King's Forest - South",
       "date": "2011-11-13",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "King's Forest",
       "about": "<p></p>",
@@ -2578,7 +2777,9 @@
     {
       "title": "Knettishall Heath",
       "date": "2006-01-08",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2606,7 +2807,9 @@
     {
       "title": "Knettishall Heath",
       "date": "2008-01-06",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2635,7 +2838,9 @@
     {
       "title": "Knettishall Heath",
       "date": "2009-02-22",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2665,7 +2870,9 @@
       "title": "Knettishall Heath",
       "date": "2011-01-09",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2720,7 +2927,9 @@
       "title": "Knettishall Heath",
       "date": "2013-12-01",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2754,7 +2963,9 @@
       "title": "Knettishall Heath",
       "date": "2015-01-25",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2784,7 +2995,9 @@
       "title": "Knettishall Heath",
       "date": "2017-02-26",
       "level": "Regional",
-      "series": "Yvette Baker Trophy",
+      "series": [
+        "Yvette Baker Trophy"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2808,13 +3021,20 @@
           }
         ]
       },
+      "comments": {
+        "planner": "<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Firstly I would like to thank Steve Nobbs for his advice and guidance as controller and to Sally Wilkinson for organising the event which I think was successful.  I think that we were lucky that the damage caused by Storm Doris only 4 days earlier was minimal and there were no last minute changes to the courses.  The weather also helped so I hope that everyone enjoyed the event.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Knettishall is a small area with some interesting pits, depressions and gullies, but it also has an intricate network of paths.  I think that this makes it ideal for the YBT as I was able to plan some interesting junior courses as well as the more technical longer courses.  It also has a distinct boundary so it is almost impossible to run off the map so it was great to see a number of beginners attempting the sport.  Suffolk Wildlife Trust are doing a lot of clearance work and I think that the area is improving, despite the restrictions of the fence.  I did have to make some changes due to the nesting birds in the north western open area, and due to the forestry operations nearer the start.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">I decided to avoid road crossings on all the YBT courses, but that did mean that the Green course had a double-sided map and it didn’t go to the far eastern technical area. Hopefully I made good use of the rest of the area. The definition of what constitutes a good course is subjective, but when I plan I attempt to avoid the things that I moan about as a participant at other events, and I can be quite opinionated.  I am also trying to learn from my previous mistakes, so I was pleased to hear positive comments from some experience orienteers.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">It was good to see a number of juniors competing in the YBT heat and congratulations to NOR – I think that it is the first time they have ever qualified for the final.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Hope to see you again in the forest soon.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Sarah Mansel</span></p>",
+        "organiser": "<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">It was a pleasure to be the organiser for Knettishall today.  The helpers were a fantastic bunch and everything was ready to go soon after 10AM. The event passed without incident and so many people gave positive comments about the area and Sarah’s courses – they made it sound so good I’m definitely going to come and run a blue course one weekend.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thanks go to Suffolk Wildlife Trust for allowing us to use the area and also for the recent improvements that have been made to the terrain through felling and clearing of undergrowth. Several people also remarked on how the removal of fences had created greater route choice.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">This is definitely an area to look forward to returning to in the future as the terrain will continue to improve.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Sally Wilkinson</span></p>",
+        "controller": ""
+      },
       "id": "knettishall-heath-2017"
     },
     {
       "title": "Knettishall Heath",
       "date": "2019-02-10",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2828,13 +3048,20 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=60518",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#89"
       },
+      "comments": {
+        "planner": "<p><span style=\"font-size: small;\">Knettishall Heath is a delightful little area to plan on (and within cycling distance from home), but I was a bit concerned that I had also planned SUFFOC’s last event at Knettishall in 2017.  I have developed my own style of planning but hope that the courses were different enough from last time.  I think that some the Green runners enjoyed the challenge of the eastern contoured area over the road for a change.  Hopefully some of you appreciated the use of SIAC enabled controls, I suggested this to Louise as I feel that we should be making more use of this technology.</span></p>\n<p><span style=\"font-size: small;\">We had a great turn out thanks to some more distant orienteers staying in the area following the Icenian event on the Saturday, and a good number of beginners, as well as the usual East Anglian crowd.  I received several compliments on the day, so I hope you all enjoyed your run, once you had dried out and warmed up.  Apologies for the lack of Brown and White maps, but it is always hard to estimate numbers.  Downloadable pdf copies of these maps are available on the website.</span></p>\n<p><span style=\"font-size: small;\">Thanks to Richard for controlling and Louise for organising another successful event.  Finally, I have to say a big thank you to my husband cum chauffeur for driving me to and from Wormley on Saturday so I could put out some controls in the afternoon, and another early start on Sunday morning to finish the job.</span></p>\n<p><span style=\"font-size: small;\">Sarah Mansel</span></p>",
+        "organiser": "<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">I decided to base the registration etc. close to the starts and finish rather than the main car park and hope that this didn’t cause any issues.</span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">The main challenge in using this area is the car parking as orienteering events held here are very popular plus the area is well used by dog walkers, families and joggers. Despite the rain we had 210 units competing which equates to 250 people in total. The car parking attendants did a good job in squeezing most people into the main car park with only a few being redirected to the smaller car park.</span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Everything was in place before 10:00 allowing SUFFOC helpers to have an early start. Thank you to all the SUFFOC helpers, without whom the event would not have happened on the day.</span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">I hope that all competitors appreciated the pop up coffee stall; a welcome way to warm up on a very wet day…..unfortunately SUFFOC will not be able to offer this facility at any of our other events!</span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Louise Walker</span></p>",
+        "controller": ""
+      },
       "id": "knettishall-heath-2019"
     },
     {
       "title": "Knettishall Heath",
       "date": "2020-01-12",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -2848,12 +3075,19 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=67683",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#97"
       },
+      "comments": {
+        "planner": "<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">This was my first attempt at planning a Level C event and I was very fortunate to have been allocated such a beautiful area. I have thoroughly enjoyed my trips to Knettishall over the past three months. The mixture of heather, bracken, silver birches and Scots Pine is wonderful.The area has an extensive path network and I tried to keep the more technical courses off the paths where possible. I hope that you all enjoyed the courses. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Many thanks to Phil Halford for updating the map and to Kim Eden for controlling the event. Kim’s comments throughout were very supportive and pointed me in the right direction. The event itself went very smoothly thanks to Will Harrison and his band of helpers from SUFFOC who quietly assembled on Sunday morning and got on with their tasks with effortless efficiency. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">We were blessed with wonderful weather for early January and this certainly helped swell the numbers running the courses. I am sorry that I underestimated the numbers of maps on the more technical courses and am most grateful to those that allowed their maps to be recycled so that everyone could run their preferred choice of course. I will arrange the maps to be placed on the website so that anyone can download a pdf of their course. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">John Clarke</span></p>",
+        "organiser": "",
+        "controller": ""
+      },
       "id": "knettishall-heath-2020"
     },
     {
       "title": "Martlesham Heath",
       "date": "2009-07-08",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Martlesham Heath",
       "about": "<p></p>",
@@ -2886,7 +3120,9 @@
       "title": "Martlesham Heath",
       "date": "2013-06-05",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Martlesham Heath",
       "about": "<p></p>",
@@ -2905,7 +3141,9 @@
       "title": "Moreton Hall",
       "date": "2016-06-22",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Moreton Hall",
       "about": "<p></p>",
@@ -2924,7 +3162,9 @@
       "title": "Moreton Hall",
       "date": "2018-07-08",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Moreton Hall",
       "about": "<p></p>",
@@ -2950,7 +3190,9 @@
       "title": "Needham Lakes",
       "date": "2026-07-05",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Needham Market",
       "about": "<p></p>",
@@ -2979,7 +3221,9 @@
       "title": "Needham Lakes",
       "date": "2018-07-15",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Needham Market",
       "about": "<p></p>",
@@ -3008,7 +3252,9 @@
       "title": "Needham Lakes",
       "date": "2022-07-17",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Needham Market",
       "about": "<p></p>",
@@ -3033,7 +3279,9 @@
       "title": "Needham Market",
       "date": "2011-07-06",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Needham Market",
       "about": "<p></p>",
@@ -3052,7 +3300,9 @@
       "title": "Needham Market",
       "date": "2015-05-31",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Needham Market",
       "about": "<p></p>",
@@ -3122,7 +3372,9 @@
       "title": "Nowton and Hardwick",
       "date": "2023-01-08",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Nowton Park",
       "about": "<p></p>",
@@ -3135,6 +3387,11 @@
         "results": "http://suffoc.co.uk/results/2023/Nowton",
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=86876",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#114"
+      },
+      "comments": {
+        "planner": "<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">I was really pleased that today’s event could take place after Suffolk Wildlife Trust decided in October that we could no longer hold events at Knettishall.  I know that people will have missed the challenge that the latter area brings, but I hope you found that the intricate urban area that was part of the longer courses in some way recompensed.  However, I do know that views are split on urban orienteering and it is not everyone’s bag.  I was really surprised at how runnable Nowton Park is in winter – the club usually uses it in the summer – so this also provided some different route choices without getting tangled in the brambles that sprout later in the year.  I’m looking forward to seeing where everyone went on Routegadget.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Best wishes</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Sally</span></p>",
+        "organiser": "<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">It wasn’t exactly an easy ride to get this event up and running. We had originally hoped to hold an event and Knettishall Heath, but when the Wildlife Trust withdrew permission a few weeks before the date of the event this was clearly not possible. Thanks go to Sally for gaining permission at this late stage from West Suffolk Council to use Nowton Park and Hardwick Heath and for planning the courses. I heard mostly positive comments from participants. Thanks too to Peter Woods for controlling this event. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">I decided to ask Grounds Café if we would be able to put the download in their Café, and was delighted when they agreed. This meant that we didn’t have to worry about more tents and a generator, and we were even more grateful once that heavy rain appeared in the early afternoon. We had got a dry base! It looked like many orienteers were patronising the café, so I hope that we might be able to do this again. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Participation in orienteering events is still recovering from COVID and it is always difficult to estimate how many people are likely to attend. We had over 130 online entries and I think that regular orienteers are getting used to having to enter online in advance. We had some late entries from Barnardiston School and a few entries on the day, but I was pleased with the total number of attendees. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">We can’t put on events without volunteers, so a big thank you to all the people who helped on the day, especially those of us who went out to collect controls in the torrential downpour. At least the Registration tent and equipment had mostly been put away before getting wet, we only have some sopping stuff drying out in our conservatory. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Until next time. </span></p>\n<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Sarah Mansel</span></p>",
+        "controller": ""
       },
       "id": "nowton-and-hardwick-2023"
     },
@@ -3256,7 +3513,9 @@
     {
       "title": "Nowton Park",
       "date": "2010-05-26",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Nowton Park",
       "about": "<p></p>",
@@ -3275,7 +3534,9 @@
       "title": "Nowton Park",
       "date": "2013-05-22",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Nowton Park",
       "about": "<p></p>",
@@ -3323,7 +3584,9 @@
       "title": "Nowton Park",
       "date": "2015-07-22",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Nowton Park",
       "about": "<p></p>",
@@ -3382,7 +3645,9 @@
       "title": "Nowton Park",
       "date": "2017-06-25",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Nowton Park",
       "about": "<p></p>",
@@ -3502,7 +3767,9 @@
     {
       "title": "Orwell Country Park - Bridge Wood",
       "date": "2008-07-02",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -3576,7 +3843,9 @@
       "title": "Orwell Country Park - Bridge Wood",
       "date": "2018-06-10",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -3605,7 +3874,9 @@
       "title": "Orwell Country Park - Piper's Vale and Brazier's Wood",
       "date": "2011-05-25",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -3624,7 +3895,9 @@
       "title": "Orwell Country Park - Piper's Vale and Brazier's Wood",
       "date": "2014-06-04",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -3724,7 +3997,9 @@
     {
       "title": "Rendlesham Forest",
       "date": "2002-01-13",
-      "series": "EAGAL",
+      "series": [
+        "EAGAL"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -3790,7 +4065,9 @@
       "title": "Rendlesham Forest - Daisy's Wood",
       "date": "2005-03-06",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -3831,7 +4108,9 @@
     {
       "title": "Rendlesham Forest - Daisy's Wood",
       "date": "2007-03-25",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -3860,7 +4139,9 @@
       "title": "Rendlesham Forest - Daisy's Wood",
       "date": "2013-01-20",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -3894,7 +4175,9 @@
       "title": "Rendlesham Forest - Daisy's Wood",
       "date": "2019-12-01",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -3907,6 +4190,11 @@
         "results": "http://www.suffoc.co.uk/results/2019/Daisy/",
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/default.asp?page=classes&databaseId=67196",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#96"
+      },
+      "comments": {
+        "planner": "",
+        "organiser": "<p class=\"MsoNormal\">I hope you all enjoyed the event despite the weather being wetter than I had expected. A change of allowed parking area meant that I wanted to keep as much space as possible for parking, and so sited registration and download at the path junction, which meant a bit of a trek from the car park.</p>\n<p class=\"MsoNormal\">We were trying Fabian 4 for pre-entry and apologies to those of you who went straight to the start by-passing the pre-entry desk at registration and missed out on your control descriptions.</p>\n<p class=\"MsoNormal\">My small but willing band of helpers made my life very easy on the day and I only had to break into a trot once between the start and the car park!</p>\n<p class=\"MsoNormal\">Thanks again to all of them, Martin for his interesting courses and Clive Tant of SOS for his very efficient controlling. I received lots of compliments on the day and afterwards via email on the well run event.</p>\n<p class=\"MsoNormal\">Also thanks to Forestry England for their permission to use the area and explaining their new logo.</p>\n<p class=\"MsoNormal\">Rod Mansel</p>",
+        "controller": "<p class=\"MsoNormal\"><span style=\"font-size: medium;\"><em><span style=\"font-family: 'Times New Roman', serif;\">Whatever view competitors might have about the quality and challenge of East Anglian forests, I am in no doubt that they generally present a challenge to the planner to provide interesting courses within the recommended guidelines.  The results and the comments from so many competitors are testimony to my view that Martin Hore achieved this across the spectrum of all courses.  It was a pleasure to work with Martin and with Rod Mansel who, along with all the SUFFOC organising team, demonstrated an efficiency and experience which made my responsibilities easier to manage and made for a good event for all.</span></em></span></p>\n<p class=\"MsoNormal\"><span style=\"font-size: medium;\"><em><span style=\"font-family: 'Times New Roman', serif;\">Clive Tant</span></em></span></p>"
       },
       "id": "rendlesham-forest-daisy-s-wood-2019"
     },
@@ -3946,7 +4234,9 @@
     {
       "title": "Rendlesham Forest - North",
       "date": "2002-11-03",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -4035,7 +4325,9 @@
       "title": "Rendlesham Forest - Tangham",
       "date": "2015-10-04",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -4054,13 +4346,20 @@
           }
         ]
       },
+      "comments": {
+        "planner": "<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thanks to all of you for coming today on a beautiful Autumn day. Thank you for the many positive remarks about the courses which were challenging due to the high bracken growth this year. You will have to believe me that there were worse areas of the forest that you didn’t visit!! Thanks to Paul for his calm controlling of the event. I enjoyed working with him to create the courses that you all ran. Also thanks to Sally for her efficient organising of the event.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Clive</span></p>\n<p align=\"LEFT\"> </p>",
+        "organiser": "<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thank you to everyone for making today such a pleasure to organise. Thank you particularly to all the SUFFOC members that helped – it was a good team effort. The wonderful weather also helped. Seeing so many people enjoying picnics after their runs in October showed what a glorious day it was.</span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">We had a good number of new orienteers, particularly secondary age pupils, and they all seemed to have fun with many completing two runs. Several mentioned how much they had enjoyed the experience and looked forward to coming again. </span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">As our first event of the new orienteering season I feel it has given everyone a positive start from which to rise to the challenges the forest presents us over the next few months.</span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Sally</span></p>",
+        "controller": ""
+      },
       "id": "rendlesham-forest-tangham-2015"
     },
     {
       "title": "Rendlesham Forest - Tangham",
       "date": "2023-02-05",
       "level": "Regional",
-      "series": "East Anglian Championships",
+      "series": [
+        "East Anglian Championships"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -4074,13 +4373,20 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=87326",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#115"
       },
+      "comments": {
+        "organiser": "<p class=\"MsoNormal\">Firstly thank you to the weather for making it a lovely February day to be running in the forest.  Thank you to all of you for coming to our event and making the organising  and planning worthwhile.   Also a big thanks to the willing team of volunteers for coming forward to help at the event and making my life easy on the day.  Working with Martin and Colin as always was a pleasure and it was great to hear the appreciative remarks about the courses and the forest.  Tangham showed that it isn’t a standard block forest but has some very interesting navigational challenges.  Finally congratulations to all the East Anglian Champions this year</p>\n<p>Kind Regards,</p>\n<p>Clive</p>",
+        "controller": "<p><span style=\"font-family: 'trebuchet ms', geneva;\">What a lovely forest for the EA championships! Lots of runnable blocks, well mapped by Martin to indicate the state of undergrowth. Varied vegetation, old stump banks crouching down trying to hide. The brambled areas were not used. Good weather, good team of volunteers, nicely planned courses - all in all a good event, appreciated by many runners making comments at download. Controlling made easy by a good planner plus Maprun Checksites function.</span></p>\n<p><span style=\"font-family: 'trebuchet ms', geneva;\">Kind regards,</span></p>\n<p><span style=\"font-family: 'trebuchet ms', geneva;\">Colin</span></p>",
+        "planner": ""
+      },
       "id": "rendlesham-forest-tangham-2023"
     },
     {
       "title": "RHS Holbrook",
       "date": "2021-07-18",
       "level": "Local",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Royal Hospital School",
       "about": "<p></p>",
@@ -4168,7 +4474,9 @@
       "title": "Shouldham Warren and The Sincks",
       "date": "2018-03-11",
       "level": "Regional",
-      "series": "Compass Sport Heat",
+      "series": [
+        "Compass Sport Heat"
+      ],
       "league": false,
       "area": "Shouldham",
       "about": "<p></p>",
@@ -4193,6 +4501,11 @@
             "url": "http://www.suffoc.co.uk/results/2018/Shouldham-CSC/CSCOnly/"
           }
         ]
+      },
+      "comments": {
+        "planner": "<p>I originally offered to plan the Compass Sport heat as the opportunity to plan a National (level B) event don’t crop up that often, and I thought it would be good CPD if I wanted to become a level B controller.  However, that was some time ago last year, and my life has since changed. I am now deemed medically unfit to drive and coupled with medical advice not to go out alone to places with “less than one tractor a day”, probably means that I am not suited to become a level B controller in the foreseeable future.</p>\n<p>After a couple of initial forays into the terrain last autumn, I then lost motivation and didn’t really start any serious planning until after Christmas, when Paul, with Michael’s assistance, agreed to be my controller.  I rose to the challenge of getting to Shouldham via public transport with the aid of a folding bike – I’m amazed I managed to get across that boggy track between the Sincks and the Warren on such small wheels!  No punctures either!</p>\n<p>Being somewhat opinionated about what I think makes a good course, meant that Paul and I disagreed on some aspects of my planning.  Planning orienteering courses is a subjective art and if we all had the same ideas, it would make the sport less interesting.  I tried to incorporate different length legs with some route choice on all the TD 5 courses and those of you who have already uploaded to Routegadget make me think I succeeded in that aim at least to some extent.  I don’t believe you can ever completely avoid some path running in East Anglian forests.</p>\n<p>I was pleased to receive several complements on the courses and only a few minor complaints.  We were certainly blessed with spring weather and although the later runners did get caught in some heavy showers, at least it wasn’t cold.</p>\n<p>I think it was a good East Anglian effort to put the event on, and thanks to Alan (NOR) for organising and to both Paul (HAVOC) and Michael (NOR) for their advice (even if I didn’t always follow it).  Thanks too, to Bruce Marshall (WAOC) for updating the map for this event.  Also, thanks to the other helpers from across the region, my control collectors (my least favourite aspect of planning events) and of course my long-suffering husband cum chauffeur who had to spend a lot of time hanging round the Kings Lynn area whilst I was checking and placing controls, as well as setting up the SI results system for the event.</p>\n<p>It was great to see clubs from EA, EM and SE competing in this heat and a pleasant surprise that SUFFOC and NOR qualified for the final.</p>\n<p>Sarah Mansel</p>",
+        "organiser": "",
+        "controller": ""
       },
       "id": "shouldham-warren-and-the-sincks"
     },
@@ -4267,7 +4580,9 @@
     {
       "title": "Shrublands",
       "date": "1999-10-31",
-      "series": "EAGAL",
+      "series": [
+        "EAGAL"
+      ],
       "league": false,
       "area": "Shrubland Park",
       "about": "<p></p>",
@@ -4292,7 +4607,9 @@
       "title": "SUFFOC Mid-Week Street-O 3 Claydon",
       "date": "2027-01-12",
       "level": "Local",
-      "series": "Mid-Week Street-O",
+      "series": [
+        "Mid-Week Street-O"
+      ],
       "area": "Claydon",
       "about": "<p></p>",
       "location": {
@@ -4366,7 +4683,9 @@
     {
       "title": "Sudbury Meadows",
       "date": "2010-06-23",
-      "series": "Simon Peck Summer Series",
+      "series": [
+        "Simon Peck Summer Series"
+      ],
       "league": false,
       "area": "Sudbury",
       "about": "<p></p>",
@@ -4403,13 +4722,20 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=89672",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#116"
       },
+      "comments": {
+        "planner": "<p class=\"MsoNormal\">What lovely weather it was on Saturday.  You would not have believed that the meadows and the area around the start was underwater six weeks ago.    I hope you all enjoyed my courses , the feedback on the day was generally good.  I tried to provide route choice and long legs without too much dead running.  I also wanted to bring the old railway line into play as an possible option on many courses.  Six weeks before the event we had to totally replan our event as we lost the parking and assembly to the north of the town centre  and only parking we could gain at short notice was the football club to the south.   Big thanks to them for letting us use their parking. This meant that my hope of having all courses orienteering around the complicated estates to the north of Sudbury was lost.  I still managed to get course 1 and 2 into those areas.  It meant that the juniors courses I had planned which would have been more interesting than a run round a park had to be planned on the meadows.  These are lovely to run round but with restrictions on siting of controls so that they didn’t receive the attentions of the resident cattle,  they  were of a lower technical difficulty than I would have preferred.  A big thank you to Mike for his calm controlling of the last minute changes and also to John and the team for their excellent organising.  See you at an urban soon</p>\n<p class=\"MsoNormal\">Clive</p>",
+        "organiser": "<p>This was my first attempt at organising a large scale orienteering event and I must thank all of the volunteers from SUFFOC that helped the event run so smoothly on the day. We were blessed with the weather and the meadows looked beautiful in the spring sunshine. </p>\n<p>We had a difficult start to organising this event as approximately 6 weeks before the event we discovered that our original event centre was due to be redeveloped and we could not use it. It was necessary to find another event centre at very short notice. We are very grateful to AFC Sudbury for allowing us to use their car park and to the Bridge Project for use of the toilets and the bar. There were some problems with the parking on the day as the club had a Presentation Day but this was resolved by parking on the access roads. Apologies if you had to walk further than expected.</p>\n<p><span>The movement of the event centre meant that the water meadows had to be incorporated into the </span>map and the courses replanned. Unfortunately as the day progressed it became apparent that an error had been made on the map. The southernmost tunnel on the water meadows had been mapped as impassable when in fact it was passable. A large number of competitors had run through this tunnel and had breached the rules regarding running through features that were marked impassable. A complaint was raised and I investigated the matter. I made a thorough investigation of all of the courses; the split times for all competitors and the affect that the voiding of the leg would have on the overall results. I concluded that only a small number of competitors had been affected by the mapping error and my decision was to let the results stand as this produced the fairest result to all of the competitors. The Controller agreed with my decision and this has been accepted by the Complainant. Apologies to anyone who was affected by this issue.</p>\n<p><span>I must thank Clive Wilkinson for planning all of the courses and making all of the changes at such </span>short notice and to Michael Chopping for controlling the event. Finally a big thank you to Andrew Elliott for preparing the new map of Sudbury centre which received many compliments.</p>\n<p><span>Many thanks to all of you for coming to Suffolk and hope that you had a good weekend.</span></p>\n<p><span>John</span></p>",
+        "controller": ""
+      },
       "id": "sudbury-urban-2023"
     },
     {
       "title": "SUFFOC Mid-Week Street-O 1 Combs Ford",
       "date": "2026-11-10",
       "level": "Local",
-      "series": "Mid-Week Street-O",
+      "series": [
+        "Mid-Week Street-O"
+      ],
       "area": "Combs Ford",
       "about": "<p></p>",
       "fees": {
@@ -4580,7 +4906,9 @@
     {
       "title": "Sutton Common",
       "date": "2007-01-14",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Sutton Common",
       "about": "<p></p>",
@@ -4608,7 +4936,9 @@
     {
       "title": "Sutton Common",
       "date": "2009-01-18",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Sutton Common",
       "about": "<p></p>",
@@ -4638,7 +4968,9 @@
       "title": "Tunstall Forest",
       "date": "2003-11-02",
       "level": "Regional",
-      "series": "EAGAL",
+      "series": [
+        "EAGAL"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4663,7 +4995,9 @@
       "title": "Tunstall Forest",
       "date": "2021-12-05",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": [
+        "East Anglian League"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4677,13 +5011,20 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=78972",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#107"
       },
+      "comments": {
+        "planner": "<p class=\"MsoNormal\"> </p>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"\" xml:lang=\"EN-US\">Thank you to everyone who made the journey to East Suffolk to take part in our club’s first forest event since COVID. I’ve spent quite a lot of time in Tunstall Forest over the last two years, first updating Simon Peck’s 15 year-old map, with lots of help from LiDAR and other recent additions to the mapper’s toolkit, and then planning for this event. After COVID forced a cancelation last year, it was great to see orienteers running through the forest again. </span></p>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"\" xml:lang=\"EN-US\">I say “running”, but as most competitors found out, brashings and bracken make fast running quite challenging in many parts of Tunstall. I tried to route the courses through the most interesting and runnable bits, with the grain of planting/thinning where possible. Talking to people after their run, and looking at the routes so far posted on RouteGadget, it does seem that competitors generally favoured cross country route choices, which was what I had hoped. Please do post your route on RouteGadget if you’ve not yet done so. It does give the planner a lot of useful feedback.</span></p>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"\" xml:lang=\"EN-US\">Thank you to everyone who gave me comments after their run. There were lots of positive comments, along with a few valuable “learning points” for me to take on board next time. All much appreciated.</span></p>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"\" xml:lang=\"EN-US\">Our current plan is to return to Tunstall in late Autumn 2023 when the brashings should have decayed a quite a bit further. All the Suffolk Sandlings forests are of similar age, having been planted after the 1987 storm, and all are currently on a roughly 5 year thinning cycle. 2023 should be optimum for orienteering in Tunstall before the tractors move in again for another timber feast.</span></p>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"\" xml:lang=\"EN-US\">It was good to have a visit during the event from Forestry England’s local recreation ranger. She was very interested in how we run our events and might even be tempted to take part on a future occasion.</span></p>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"\" xml:lang=\"EN-US\">Many thanks to Controller Colin, Organiser Louise and all SUFFOC helpers who made the day possible.</span></p>\n<p class=\"MsoNormal\"><span lang=\"EN-US\" style=\"\" xml:lang=\"EN-US\">Martin</span></p>\n<p class=\"MsoNormal\"> </p>",
+        "organiser": "<br/>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">As ever a big thank you to </span></p>\n<ul>\n<li><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Martin for all the work he’s put in for updating the map and planning some excellent courses </span></li>\n<li><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Colin West SOS for controlling him </span></li>\n<li><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">everyone who helped out on the day, especially those who stepped in last minute to help collect controls, never a popular choice but easier the more volunteers we have</span></li>\n<li><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">everyone who turned up on the day to compete </span></li>\n</ul>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">We have a number of independent competitors new to Orienteering, some of whom took on the advice to try easier course first, some who didn’t. Thankfully the two who were still out on the Blue course when the course closed at 14:30, turned up unharmed just as I was initiated a search for them.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">I wish I could have organised the weather better as I’ve now got lots of damp equipment, including two soggy tents, to dry out.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">There are a few ‘lessons learned’ from my first experience of using Fabian4 as a pre-entry system which I will share with other Organisers in the club. </span></p>\n<p class=\"MsoNormal\"><span style=\"color: #ff0000; background-color: #ffffff;\"><img alt=\"\" src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAloAAAAxCAYAAAAC9wdaAAAKnElEQVR4nO2dzXHqPBSG6YEOsqADNtmSGrL08haQCjKs3UGyZ+6aSQqgABfwFUAKSAH6VvIV4pyjI2NdIPd5ZjKTYCydP0kvsoMXAQAAAACasLi2AQAAAAA/FYQWAAAAQCMQWgAAAACNmFVoDcMQlstl2O/3czZ7M7y8vIRhGK5txhklu27V7nults6vHf9r93/L3HNsfvp8e0vcc6zzGr9Gzd/zOJuDxff3d9hsNqHv+5MD8XVvYe33+/Dw8BCOx2P4/PxsYetVqY3H3PR9HzabTfj+/g7H4zE8PDyEvu+Ldl3b7hpSH2+V2jqfM/77/T4sFovxJx2zXdedjeG5+/9p3Ets0vEe+anzreTrtbnnWOc17q35OfNwL+OsJbMJrb7vQ9d1FxvUdd0s7czd17WLRRMhCK2/S6nO85qaK/7SJ+r39/cxVgiteuaKzd+csyJzzbdQzt89x3qq0LqEVnPgPeMWWq+vr+F4PI6fqtOg9X0/fspeLpcnW4RRGeevx/a6rhsX167rTj6xxz7ybcf9fj8m0rIrEttNk6/1FcKfRS1d9NN4dF131k/f9+5CkuyRSH3KRUiMSWqXFIPSccvnEOQ81fhUyo/lY45WS55+LB+9/Vh1nsYgrSlP/D12DcMQ1ut1OB6P4nGP0NL6t/xN83k8HsPT09OJDZrtsV8pTrHt1N5hGMLz8/NJG+m4t2Kk1WgprtoCoMVD8smaRzyxsGo6JY1FqQ5Tu2rGo2deK83nc4y/1NdSHZXsytsL4XT9KOVPi7VnLrLmTM8aUDtGpDZLQuv7+zs8Pz+LsU3b9uQ3taHFHFiK3ZR5wLsWX4pLaMXfo0HR8PQcSfV3XTduucbC7LpuTO5qtQp9348Biufkk/vDw8OZsNtsNuHr68u0Kz83T4D0SSZ9T7qLkMYjFwTH4zGs1+viNeiSPVrsYjHE91q5SeOc5lE7XvJZy5PHp1LdWD5a8Sj5KNWn5mNNPyFM39GyYuCxK9oSbZP6tYSWln/L3zS30jyh2T4MQ1itVuMHge12e5bT/X5/kuu+708WrbQNK0ZajXriKgktLR6WT9aOSOk8q9YsO7U6vGQ8luY1az6fa/ylvnrqqBRHa/3w5E+KdWkusubMmjXAO0Y+Pj6KOZeElnV5sHb9z/PRcg7U/KyZB2ryMAdVQssq1rwY00GSv3Y4HMQ+Q5gmtCy7UnKb8r6kXYPoV16g6QSUDwgvUoy011O/SrlJ7ykoHff4XHOdPp8ctfwcDgfTx1I8vP3EAab5WNOPdl6KZ9s8jYHHrrwtaSej5tJhzP/Hx0fR3/jet7e3s0+Jmu2l3bcQThfxfJKsiZFUo95857Gx8v/+/q76VBJa0nmeWtPs1PzR+veOE2te88znl46/3FdPHZXiOLfQ8s5F3jlTy3kI/jFizZea0Hp7ezPvwapd/1NazoElP6fMA3lbLZgstCS1nTqQLuaRWDjSwIxcKrRyu+L50vZv3lfc1sx/cqGVn6stchKWPVbsaoRWaXJNj9f4XOuTVTe73c70sRSPfBKy6sDysaafaOOlQiuNgccurZ+8lr1CK+Z/u90W/ZX6ij5YtscdSm0HLrU5XpJMxVw8VupHi68nrvm5pfxrPpUWauk8T61pdoZg1+GU8SiJjrSmaufzKeNP8rVUR6U4zi20psxFOZ41IOIZI1abmtCyrh6k7/Ou/7nNrebA2tq22q7Jw6UspMCkRtyz0MpVamlHS7I5ok3K0q6ARskey46WQsvrc61PtyS0rAXf20+0cU6h5bFLQtr6biG04ntXq5V7rKTklztS0jjEy5rr9Tp8fHyMNpT6Ke3YWtQKLc2n0kItnddKaE0dj3HMafPapULLW+fanKPV0b0JLe8akPpXGiM1OY9/73a7sNlsirvnf0NoeWtjSm1rbdfm4VIW0SDpRtjS5SdLaNUKpPQ9UpJy5e4RWnmgcz89Nud25AX7+Pgo7oxIbZTs0exIfdaEVp6L/L3a8RqfJSyfrLr577//TB+teGg+anVg+VjTT/y75n6OmhhY/P79+2TCkD40WEJLyr/UvxTXvu/DMJzeO1ETU+3+xXhstVqdCMbHx0d37qT4em3Lz/XkX/LJe6mjVgBYPmp9Th2PsU9tXrvkA683H5qveezy1701nL5/6pieMheleNeA3G9rjNTkPP07+uK9R8srtFrNgbW1bdWdJw/aOj6F8QtL0/+uyLdqpwit+B6pTasY44S+WPz5nqC0neVyGbbbrWuAp9uki8UiPD09nX1az/tKX4s/fS9/X1WMWe6H9gmpZI8Wu9RnSWg9Pz+H7XYrboGWjtf6XONTzSW93EcrHlPqU/Oxpp8QypNyXlMl26baldedJbSs/Fv+SiIzPa7ZnrdZ2gGU7MnvtdBipNWoJ66eyw3RX8snaR7R2rNuVajZWS7d4zRlPKZtS/NazXw+dfylbXnrqBTH0jxj5U+Kde1c5M2PRmmM1OQ8/zv/ACXloVZotZoDa2s7t0Va26w8eHeqPfAIngvIVXEI/v9ABAC4RaR5DeBfYu51HKE1EW3bte97UY0DANw61uUkgH+FuddxhBYAAABAIxBaAAAAAI1AaAEAAAA0AqEFAAAA0AiEFgAAAEAjEFoAAAAAjViEEMLLy8vdfO/TnLbeit/al8bNya34CgAA8C+xKH2T7S0xp6234nf65YCfn59N+vibvtY8bgMAAOCng9Bq7HfNA0tb9YnQAgAAuA5nQis+G016Fp70bCPt2Ovr68kzwkrfstp1XfG5aNaDI7UHc2rHPX57+sgvye33+9GH6JP0bLoQTp8vmbet9Rnj2nWdmA+pT+n5YdozoaQ201ym9sRz0tzek3AHAABozYnQkh6/kC7o+b1E2rH0gY1d143tSiIq3wHRBEQI54t413XjZTepD+u49ynmVhulJ7nH82t3tLQ+oxhcrVah7/tRAEk2SztaMR+5QLJynJ8bhVp8enx8+roUVwAAgH+dUWi9vb2diY1hGMJ6vT5ZzKMwsI5pT+v2PKh0GIawWq3EnaW0Xel96Wul45bfli3pay2EltXn4XAIm83GtTtYunQY7TwcDmoetXPz9tMnsSO0AAAA/rBIdyzynaS4e5H/pDsb0jFpsbUEVBQs2mW0SH4JLBdu6RO3S8ctv1P/rTZaCC2rzyi0SiLGI7SiONrtdmoetXMRWgAAAD5GobXb7cJmsyku+p5jNUIrf927ozWX0JL8tnz8iULL2mlEaAEAAEzHvEfL+g8y61hsMxUcuQCJ5MIiv+Faaje1VRM5peOee7S8beTxyv2uEVpWn19fXy4Rk7dpCa14j5XWZq3QAgAAgD+c/ddhfjN0/Du9rBSFhXYstvnr1y/35cD4vqenp3HHSHtvtC2/fJnvzFjHS3572siPL5fLsN1uT0RHGiPp3ipJiGl9eneL8j4toZXeAC/luFZoWf9YAAAA8K/R5BE8XD4CAAAAQGgBAAAANIOHSgMAAAA0AqEFAAAA0AiEFgAAAEAjEFoAAAAAjUBoAQAAADQCoQUAAADQCIQWAAAAQCMQWgAAAACNQGgBAAAANAKhBQAAANAIhBYAAABAIxBaAAAAAI1AaAEAAAA0AqEFAAAA0AiEFgAAAEAj/geO/EK9rTI3YwAAAABJRU5ErkJggg==\"/></span></p>\n<p class=\"MsoNormal\">Louise</p>\n<p><span style=\"font-size: 11.0pt; line-height: 107%; font-family: 'Calibri',sans-serif;'Times New Roman';\"> </span></p>",
+        "controller": "<p>How to make a controller’s task easier? Give him an event with a new map, planned by the mapper, good communications with the planner and organiser, and plenty of time to deliver the event. Two big pluses for me - orange ribbons were used for taping sites, it’s very visible, and I was given a Checksites code for Maprun so that I had GPS location to help me in the forest.</p>\n<p>Tunstall is becoming good terrain. Some areas are runnable now, and the brashing and stump banks are maturing.  The bracken was late in dying off this year, but December through to late spring has reduced bracken cover. Areas of heather will get more challenging over time.  </p>\n<p>Martin used the area well to offer the full range of courses. Weather on the day was mixed, but always cold.</p>\n<p>Thanks to Louise and the team of volunteers who ran a problem -free event.</p>\n<p>We did note that the pre-entry system, while efficient, lacks a record of car registration numbers which are helpful in accounting for missing runners, and phone numbers are not as available as with paper entry forms - something for organisers to think about going forward. </p>\n<p>Colin West</p>"
+      },
       "id": "tunstall-forest-2021"
     },
     {
       "title": "Tunstall Forest - Barnes Carr and The Birches",
       "date": "2024-12-01",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": [
+        "East Anglian League"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4703,7 +5044,9 @@
       "title": "Tunstall Forest - North",
       "date": "2005-01-23",
       "level": "Regional",
-      "series": "EAGAL",
+      "series": [
+        "EAGAL"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4755,7 +5098,9 @@
     {
       "title": "Tunstall Forest - South East",
       "date": "2006-03-26",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4784,7 +5129,9 @@
       "title": "Tunstall Forest - South West",
       "date": "2014-02-23",
       "level": "Regional",
-      "series": "Yvette Baker Trophy",
+      "series": [
+        "Yvette Baker Trophy"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4818,7 +5165,9 @@
       "title": "Tunstall Forest - South West",
       "date": "2016-02-14",
       "level": "Regional",
-      "series": "East Anglian Championships",
+      "series": [
+        "East Anglian Championships"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4837,13 +5186,20 @@
           }
         ]
       },
+      "comments": {
+        "planner": "<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Tunstall is a fairly typical East Anglian block forest so it is not the most technically challenging area, but I attempted to plan courses with some route choice. At least the forest didn’t seem to be too bramble or bracken infested so there was usually an option of round the paths or across the blocks. Hopefully most of you enjoyed the event.</span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">I need to apologise about the mix up in control numbers either side of the road crossing which affected the first few runners on the longer courses. I put those controls out before dawn, and my eyesight is not good enough to read in the half light. Thanks to Paul for sorting out the results for these people.</span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">I would like to thank in particular Martin Hore for his meticulous approach to mapping, and both Clive and Sally Wilkinson who tagged some of my controls whilst I was unwell over the festive period. John and Jenny Collyer were very calm controllers and I appreciated and acted on some of their advice. Living with the organiser of the event had advantages and disadvantages, but at least we are still together!</span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Sarah Mansel</span></p>",
+        "organiser": "<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">We were blessed with better weather than predicted and I hope that everyone enjoyed their day out at Tunstall.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">The event went well apart from a minor hitch with the road crossing and a few gremlins in the results. I gather some people were confused by coming to the road crossing before the parking which I should have anticipated and signed accordingly.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Many thanks must go to my conscientious and hard working band of volunteers from SUFFOC without which the event could not place.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">I would also like to thank the planner and controller for making sure that the event was ready to start on time.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Finally our thanks to the Forestry Commission for allowing the use of the forest and particularly the Recreation Ranger, Alice Greenacre.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\"> </span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Lost property: a right hand child’s Nike black glove</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\"> </span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Rod Mansel</span></p>",
+        "controller": ""
+      },
       "id": "tunstall-forest-south-west-2016"
     },
     {
       "title": "Tunstall Forest - South West",
       "date": "2018-02-25",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -4857,13 +5213,20 @@
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=53812",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#82"
       },
+      "comments": {
+        "planner": "<div lang=\"EN-GB\" xml:lang=\"EN-GB\">\n<div class=\"WordSection1\">\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet\\ ms, geneva; font-size: small;\">Thank you all for coming today and trying out my courses.The challenge of this area is trying to cut down on path running.  From discussing afterwards with runners it looks like I succeeded in that aim. I also enjoyed watching the start and seeing the effects on orienteers of a south facing start and the need to turn right off the path immediately. The works of the Forestry Commission contractors up to the event meant that it was impossible for me to keep you totally out of the areas of brashings. It was possible at one point in February that the event would have been cancelled if they started working in the area that I had planned on. I hope the physicality of running though the brashings did not spoil your enjoyment of this area of the forest.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet\\ ms, geneva; font-size: small;\">Thanks to Paul Beckett for his guidance during the course planning and to Louise Walker and her helpers for the efficient organising of the event.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet\\ ms, geneva; font-size: small;\">See you in the forest soon.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet\\ ms, geneva; font-size: small;\">Clive Wilkinson</span></p>\n</div>\n</div>",
+        "organiser": "<div lang=\"EN-GB\" xml:lang=\"EN-GB\">\n<div class=\"WordSection1\">\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet\\ ms, geneva; font-size: small;\">The success of any O’ing event can be influenced by the weather. Although the day was sunny, it was bitterly cold which may have put some people off….their loss as I very much enjoyed Clive’s green course. My job as ever was made so much easier by willing helpers who mucked in allowing everyone who wanted to run an opportunity to do so.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet\\ ms, geneva; font-size: small;\">I also experienced part of the blue course when we initiated a preliminary search for an overdue competitor. Although the competitor eventually found their way round the course it is always best to do a preliminary search as soon as it becomes apparent that something's not right, not only for their safety but to alleviate any concerns their partner has for their wellbeing. </span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet\\ ms, geneva; font-size: small;\">I was very pleased to see some past members of SUFFOC; Bob who kindly helped out and the Sherwen family who were introducing some new blood to the sport.</span></p>\n<p class=\"MsoNormal\"><span style=\"color: #000000; font-family: trebuchet\\ ms, geneva; font-size: small;\">Louise Walker</span></p>\n</div>\n</div>",
+        "controller": ""
+      },
       "id": "tunstall-forest-south-west-2018"
     },
     {
       "title": "Tunstall Forest - Viking",
       "date": "2023-11-26",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": [
+        "East Anglian League"
+      ],
       "league": false,
       "area": "Tunstall Forest",
       "about": "<p></p>",
@@ -5039,7 +5402,9 @@
       "title": "West Harling Heath",
       "date": "2012-02-26",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "West Harling Heath",
       "about": "<p></p>",
@@ -5069,7 +5434,9 @@
       "title": "West Harling Heath",
       "date": "2012-11-18",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": [
+        "East Anglian League"
+      ],
       "league": false,
       "area": "West Harling Heath",
       "about": "<p></p>",
@@ -5109,7 +5476,9 @@
       "title": "West Harling Heath",
       "date": "2014-11-30",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": [
+        "East Anglian League"
+      ],
       "league": false,
       "area": "West Harling Heath",
       "about": "<p></p>",
@@ -5139,7 +5508,9 @@
       "title": "West Harling Heath",
       "date": "2017-12-03",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "West Harling Heath",
       "about": "<p></p>",
@@ -5158,6 +5529,11 @@
         "results": "http://www.suffoc.co.uk/results/2017/WestHarling/",
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=52837",
         "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#81"
+      },
+      "comments": {
+        "planner": "<div lang=\"EN-GB\" xml:lang=\"EN-GB\">\n<div class=\"WordSection1\">\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">I really enjoyed planning the courses for today as I didn’t know this part of West Harling very well and found it had some lovely runnable areas. Although there are some parts that are block forest, there are also some beech and other deciduous parts. Even in the month between taping the sites and the event the whole area had become so much more runnable so I knew there would be some quick times today. I tried to create some route choices on the longer courses that challenged the view that sticking to the paths would be quicker. I hope people put their routes on Routegadget so I can see whether this was the case.  Thanks go to Kim and Tim as controllers. Their attention to detail definitely helped me improve my courses. Also thanks to Rod as organiser who ensured that the event ran smoothly and provided very welcome chocolates!</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Sally Wilkinson</span></p>\n</div>\n</div>",
+        "organiser": "<p><span style=\"font-size: xx-small;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">I hope you all enjoyed today's event and Sally's courses.</span></span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thank you to all the team of SUFFOC helpers who ensured that the event ran smoothly and meant that I had very little to do apart from wandering about dispensing chocolates! </span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Special thanks to Paul Lowe for resurrecting the dead download laptop in time for the event.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thank you also to Kim and Tim for their controlling, and also to Forest Enterprise for allowing us to use West Harling.</span></p>\n<p><span style=\"font-size: xx-small;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Rod Mansel</span></span></p>",
+        "controller": ""
       },
       "id": "west-harling-heath-2017"
     },
@@ -5188,13 +5564,20 @@
           }
         ]
       },
+      "comments": {
+        "planner": "<p class=\"MsoPlainText\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">In planning West Harling,<span style=\"\">  </span>I wanted to use the eastern<span style=\"\">  </span>area as some of it had never been used by the club before.<span style=\"\">  </span>In walking the area I discovered the fastrunning areas had not many good features for control sites whilst the areas with lots of features were bramble strewn.<span style=\"\">  </span>We were also given additional land restrictions not experienced at previous events where controls could not be placed - but orienteers could happily run through.<span style=\"\">  </span>The courses were thereforeplanned trying to avoid the brambles as much as possible but using the most runnable parts.<span style=\"\">  </span>From the feedback I am glad you enjoyed courses and the open area with rootstock banks.<span style=\"\">  </span>This area is owned by the Norfolk Wildlife Trust which I would like to thank as well the Forestry Commission for the use of the land.<span style=\"\">  </span>The sheep in the area were a surprise as the first time they were encountered putting the controls out in the rain on Friday afternoon.</span></p>\n<p class=\"MsoPlainText\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Orienteering has been transformed by the internet and e-mail.<span style=\"\">  </span>These failed during the planning of this event turning it into a last minute affair from well planned in advance.<span style=\"\">   </span>The maps were printed on the Wednesday before the event.<span style=\"\">  </span>Many thanks to David at BD&amp;H for his service in doing this.</span></p>\n<p class=\"MsoPlainText\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Thank you also to Rod Mansel and Paul Lowe for their help with the SI Equipment and to all the helpers in Phil Halfords team from SUFFOC and WAOC and for ordering the lovely weather.</span></p>\n<p class=\"MsoPlainText\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\"> Andrew Elliott</span></p>",
+        "organiser": "<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">It is always a pleasure to be involved with an event where all those with a task complete it in an efficient and good humored manner. Many thanks go to planner Andrew and controller Mike who eventually got together to provide a thoroughly enjoyable event according to the numerous comments received. In some areas the vegetation provided much more of a challenge than when the area was mapped but runners rose above that challenge. The team of volunteers from both SUFFOC and WAOC worked well together and created a good atmosphere which permeated throughout  the day. The splendid weather also played its part.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Thanks also go to Forestry England and their various parts that provided the permission to use this area.</span></p>\n<p class=\"MsoNormal\" style=\"margin-bottom: 12.0pt;\"><span style=\"font-family: trebuchet ms, geneva; font-size: medium;\">Phil Halford</span></p>",
+        "controller": ""
+      },
       "id": "west-harling-heath-2019"
     },
     {
       "title": "West Harling Heath",
       "date": "2022-02-06",
       "level": "Regional",
-      "series": "East Anglian League",
+      "series": [
+        "East Anglian League"
+      ],
       "league": false,
       "area": "West Harling Heath",
       "about": "<p></p>",
@@ -5213,6 +5596,11 @@
         "results": "https://www.suffoc.co.uk/results/2022/WestHarling/",
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=79718",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#108"
+      },
+      "comments": {
+        "organiser": "<p class=\"MsoNormal\"> <span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Thank you Julia, Louise, Sarah, Rod, Paul, Simon, Martin, Phil, Neil and Bert for their hard work on Sunday which made this happen.   Thank you to Kim and Tim for controlling the event.  It was great to see so many of you and I hope you enjoyed Will's courses.  The weather forecast was rain and strong winds.  On driving to the event I could not see out of my car windscreen at one point the rain was so heavy.  At 9 it stopped and except for a strong gust of wind at 11-45 which nearly blew away the remaining maps,  it turned out to be fine.  We planned for 125 entrants and I am sorry that I could not accommodate all the changes to courses as we had sold out of maps on most courses.</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Andrew Elliott</span></p>\n<p class=\"MsoNormal\"><strong><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Lost Property:</span></strong></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Black “The North Face” right hand glove. 22cm in length</span></p>",
+        "planner": "",
+        "controller": ""
       },
       "id": "west-harling-heath-2022"
     },
@@ -5233,7 +5621,7 @@
         "controller": "Sally Wilkinson"
       },
       "comments": {
-        "planner": "<p></p>",
+        "planner": "",
         "organiser": "<p>Most people seemed to be glad that the event was going ahead despite the warnings of wind. My team of helpers worked well and we were ready to go ahead of time.</p><p>The rain held off for most runners and we managed to get one tent down before the rain struck but the later runners and the control collectors got a bit soggy.</p><p>Sally also managed to reunite a stray dog with its owner which isn’t usually part of the controller’s job!</p><p>Hopefully everyone enjoyed it and see you again soon.</p><p>Rod Mansel</p>",
         "controller": "<p>I fully supported the organiser's decision for this event to go ahead. It lived up to its name as it did feel very autumnal. Most runners enjoyed a sunny run with rain and gusts of wind only making an appearance in the afternoon. This did make control collecting more challenging, but a great team were in place for this.&nbsp;</p><p>Oliver planned some good courses with longer ones including tricky areas not necessarily expected in an area known to be an FE block forest. He also gave runners the opportunity to run through some lovely beech and sweet chestnut woodland which again add variety to this area.</p><p>Well done to Rod and Oliver for organising and planning such a good event.</p><p>Thanks</p><p>Sally</p>"
       },
@@ -5248,7 +5636,9 @@
       "title": "West Stow",
       "date": "2023-10-07",
       "level": "Regional",
-      "series": "Essex and Suffolk Schools Orienteering League",
+      "series": [
+        "Essex and Suffolk Schools Orienteering League"
+      ],
       "league": false,
       "area": "King's Forest",
       "about": "<p></p>",
@@ -5261,6 +5651,11 @@
         "results": "http://www.suffoc.co.uk/results/2023/West_Stow/",
         "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=93209",
         "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#119"
+      },
+      "comments": {
+        "organiser": "<p><span style=\"font-size: 13.008px;\">Thank you to everyone from SUFFOC and WAOC who helped with the organisation during the weeks (and months) before and on the day of the event and also those who sorted all the necessary stuff that goes on in the background such as arranging land permission, access keys, portaloo delivery,  publicity, keeping the web site up to date and managing the entries and dibbers.</span></p>\n<p><span style=\"font-size: 13.008px;\">I was pleased that we had 165 competitors which is about the number we used to get BC (before COVID-19). I hope this is an indication that people are getting back into Orienteering.</span></p>\n<p><span style=\"font-size: 13.008px;\">See you in the forest somewhere....</span></p>\n<p>Regards,</p>\n<p>Louise Walker</p>",
+        "planner": "",
+        "controller": ""
       },
       "id": "west-stow"
     }

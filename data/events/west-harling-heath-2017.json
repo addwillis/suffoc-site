@@ -2,7 +2,9 @@
   "title": "West Harling Heath",
   "date": "2017-12-03",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "West Harling Heath",
   "about": "<p></p>",
@@ -21,5 +23,10 @@
     "results": "http://www.suffoc.co.uk/results/2017/WestHarling/",
     "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=52837",
     "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#81"
+  },
+  "comments": {
+    "planner": "<div lang=\"EN-GB\" xml:lang=\"EN-GB\">\n<div class=\"WordSection1\">\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">I really enjoyed planning the courses for today as I didn’t know this part of West Harling very well and found it had some lovely runnable areas. Although there are some parts that are block forest, there are also some beech and other deciduous parts. Even in the month between taping the sites and the event the whole area had become so much more runnable so I knew there would be some quick times today. I tried to create some route choices on the longer courses that challenged the view that sticking to the paths would be quicker. I hope people put their routes on Routegadget so I can see whether this was the case.  Thanks go to Kim and Tim as controllers. Their attention to detail definitely helped me improve my courses. Also thanks to Rod as organiser who ensured that the event ran smoothly and provided very welcome chocolates!</span></p>\n<p class=\"MsoNormal\"><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">Sally Wilkinson</span></p>\n</div>\n</div>",
+    "organiser": "<p><span style=\"font-size: xx-small;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">I hope you all enjoyed today's event and Sally's courses.</span></span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thank you to all the team of SUFFOC helpers who ensured that the event ran smoothly and meant that I had very little to do apart from wandering about dispensing chocolates! </span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Special thanks to Paul Lowe for resurrecting the dead download laptop in time for the event.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thank you also to Kim and Tim for their controlling, and also to Forest Enterprise for allowing us to use West Harling.</span></p>\n<p><span style=\"font-size: xx-small;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Rod Mansel</span></span></p>",
+    "controller": ""
   }
 }

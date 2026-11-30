@@ -2,7 +2,9 @@
   "title": "Tunstall Forest - Viking",
   "date": "2023-11-26",
   "level": "Regional",
-  "series": "East Anglian League",
+  "series": [
+    "East Anglian League"
+  ],
   "league": false,
   "area": "Tunstall Forest",
   "about": "<p></p>",

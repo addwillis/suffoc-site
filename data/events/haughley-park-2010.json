@@ -1,7 +1,9 @@
 {
   "title": "Haughley Park",
   "date": "2010-10-03",
-  "series": "Yvette Baker Trophy",
+  "series": [
+    "Yvette Baker Trophy"
+  ],
   "league": false,
   "area": "Haughley Park",
   "about": "<p></p>",

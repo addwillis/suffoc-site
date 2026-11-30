@@ -1,7 +1,9 @@
 {
   "title": "Bourne Park",
   "date": "2010-06-09",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Bourne Park",
   "about": "<p></p>",

@@ -2,7 +2,9 @@
   "title": "Hardwick Heath",
   "date": "2012-06-27",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Hardwick Heath",
   "about": "<p></p>",

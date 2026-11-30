@@ -2,7 +2,9 @@
   "title": "Haughley Park",
   "date": "2020-09-06",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Haughley Park",
   "about": "<p></p>",
@@ -20,5 +22,10 @@
         "url": "https://www.suffoc.routegadget.co.uk/rg2/index.php#100"
       }
     ]
+  },
+  "comments": {
+    "organiser": "<p class=\"MsoNormal\">It was great to see everyone at the Haughley Park event and I hope that you all enjoyed having the opportunity to get back to orienteering in the woods.<span style=\"\">  </span>I only had about a month to sort everything out, and did my best to adhere to the guidance for post-COVID events from BOF.<span style=\"\">  </span>I hope that the courses were sufficiently challenging for experienced orienteers but were not too difficult for the newcomers – it is a difficult balancing act when there are only a few courses.<span style=\"\">  </span>I was pleased to receive more complements than criticisms, so maybe it sort of worked.</p>\n<p class=\"MsoNormal\">Please put your routes up on Routegadget as it will be interesting to see the tactics used for the Score course.</p>\n<p class=\"MsoNormal\">Thanks to Rod, Roderick and Bronwen, who had no choice but to help and to Clive, Sally and Will for being the First-Aid presence (glad that they weren’t needed).<span style=\"\">  </span>Thanks too to Robert Williams and his staff for allowing us to use the park on such a lovely autumn day.</p>\n<p class=\"MsoNormal\">Looking forward to seeing you all again soon at another event.</p>\n<p> Sarah Mansel</p>",
+    "planner": "",
+    "controller": ""
   }
 }

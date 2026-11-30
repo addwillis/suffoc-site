@@ -2,7 +2,9 @@
   "title": "Haughley Park",
   "date": "2022-10-02",
   "level": "Regional",
-  "series": "East Anglian Schools Championships",
+  "series": [
+    "East Anglian Schools Championships"
+  ],
   "league": false,
   "area": "Haughley Park",
   "about": "<p></p>",

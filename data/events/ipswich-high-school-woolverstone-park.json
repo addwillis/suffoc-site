@@ -2,7 +2,9 @@
   "title": "Ipswich High School, Woolverstone Park",
   "date": "2015-07-14",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Ipswich High School",
   "about": "<p></p>",

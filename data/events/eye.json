@@ -2,7 +2,9 @@
   "title": "Eye",
   "date": "2011-06-22",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Eye",
   "about": "<p></p>",

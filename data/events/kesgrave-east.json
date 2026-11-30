@@ -2,7 +2,9 @@
   "title": "Kesgrave East",
   "date": "2014-07-02",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Kesgrave",
   "about": "<p></p>",

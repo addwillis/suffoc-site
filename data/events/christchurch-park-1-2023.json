@@ -2,7 +2,9 @@
   "title": "Christchurch Park 1",
   "date": "2023-04-29",
   "level": "Local",
-  "series": "Park-O",
+  "series": [
+    "Park-O"
+  ],
   "league": false,
   "area": "Christchurch Park",
   "about": "<p></p>",

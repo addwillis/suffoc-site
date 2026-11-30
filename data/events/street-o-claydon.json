@@ -2,7 +2,9 @@
   "title": "SUFFOC Mid-Week Street-O 3 Claydon",
   "date": "2027-01-12",
   "level": "Local",
-  "series": "Mid-Week Street-O",
+  "series": [
+    "Mid-Week Street-O"
+  ],
   "area": "Claydon",
   "about": "<p></p>",
   "location": {

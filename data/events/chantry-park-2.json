@@ -2,7 +2,9 @@
   "title": "Chantry Park 2",
   "date": "2023-06-25",
   "level": "Local",
-  "series": "Park-O",
+  "series": [
+    "Park-O"
+  ],
   "league": false,
   "area": "Chantry Park",
   "about": "<p></p>",

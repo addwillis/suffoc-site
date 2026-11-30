@@ -2,7 +2,9 @@
   "title": "Rendlesham Forest - Tangham",
   "date": "2015-10-04",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Rendlesham Forest",
   "about": "<p></p>",
@@ -20,5 +22,10 @@
         "url": "http://www.splitsbrowser.org.uk/splitsgraph.php?eventId=8395"
       }
     ]
+  },
+  "comments": {
+    "planner": "<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thanks to all of you for coming today on a beautiful Autumn day. Thank you for the many positive remarks about the courses which were challenging due to the high bracken growth this year. You will have to believe me that there were worse areas of the forest that you didn’t visit!! Thanks to Paul for his calm controlling of the event. I enjoyed working with him to create the courses that you all ran. Also thanks to Sally for her efficient organising of the event.</span></p>\n<p><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Clive</span></p>\n<p align=\"LEFT\"> </p>",
+    "organiser": "<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Thank you to everyone for making today such a pleasure to organise. Thank you particularly to all the SUFFOC members that helped – it was a good team effort. The wonderful weather also helped. Seeing so many people enjoying picnics after their runs in October showed what a glorious day it was.</span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">We had a good number of new orienteers, particularly secondary age pupils, and they all seemed to have fun with many completing two runs. Several mentioned how much they had enjoyed the experience and looked forward to coming again. </span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">As our first event of the new orienteering season I feel it has given everyone a positive start from which to rise to the challenges the forest presents us over the next few months.</span></p>\n<p class=\"western\" style=\"margin-bottom: 0cm;\"><span style=\"font-family: trebuchet ms,geneva; font-size: small;\">Sally</span></p>",
+    "controller": ""
   }
 }

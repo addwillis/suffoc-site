@@ -2,7 +2,9 @@
   "title": "King's Forest - South",
   "date": "2011-11-13",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "King's Forest",
   "about": "<p></p>",

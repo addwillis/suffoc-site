@@ -2,7 +2,9 @@
   "title": "Needham Lakes",
   "date": "2018-07-15",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Needham Market",
   "about": "<p></p>",

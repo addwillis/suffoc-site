@@ -2,7 +2,9 @@
   "title": "Ickworth Park",
   "date": "2005-11-06",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "Ickworth Park",
   "about": "<p></p>",

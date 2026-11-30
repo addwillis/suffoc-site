@@ -2,7 +2,9 @@
   "title": "Clare Urban",
   "date": "2021-06-20",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Clare",
   "about": "<p></p>",

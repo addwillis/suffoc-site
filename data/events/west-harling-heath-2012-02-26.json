@@ -2,7 +2,9 @@
   "title": "West Harling Heath",
   "date": "2012-02-26",
   "level": "Regional",
-  "series": "Essex and Suffolk Schools Orienteering League",
+  "series": [
+    "Essex and Suffolk Schools Orienteering League"
+  ],
   "league": false,
   "area": "West Harling Heath",
   "about": "<p></p>",

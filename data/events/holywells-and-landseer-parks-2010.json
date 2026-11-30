@@ -1,7 +1,9 @@
 {
   "title": "Holywells and Landseer Parks",
   "date": "2010-07-07",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Holywells and Landseer Parks",
   "about": "<p></p>",

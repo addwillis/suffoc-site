@@ -2,7 +2,9 @@
   "title": "Ickworth Park",
   "date": "2018-09-23",
   "level": "Regional",
-  "series": "East Anglian League",
+  "series": [
+    "East Anglian League"
+  ],
   "league": false,
   "area": "Ickworth Park",
   "about": "<p></p>",
@@ -15,5 +17,10 @@
     "results": "http://www.suffoc.co.uk/results/2018/Ickworth/",
     "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=58407",
     "routegadget": "http://www.suffoc.routegadget.co.uk/rg2/#88"
+  },
+  "comments": {
+    "planner": "<p><span style=\"font-size: 13.008px;\">Despite the rain I hope you enjoyed the courses. Fortunately the maps proved to be truly waterproof.</span></p>\n<p>Producing challenging route choices is not easy at Ickworth, but to balance that we are fortunate to be able to run in such beautiful and varied landscapes – from the shaded paths in Albana Wood, the open sheep-grazed parkland to the very pleasant, and runnable, Twist and Dairy woodland.</p>\n<p>The headland corridor next to the river, though rough underfoot, allowed the longer courses to do a wide circuit. Apologies to those who were caught out by the ‘rough open land’ near to the shooting platform control – this had been cultivated and drilled in the previous fortnight and was indistinguishable from the adjoining cultivated land.</p>\n<p>With many thanks to Simon for his calm organising, to Bruce for his meticulous controlling and all helpers on the day.</p>\n<p>Will Harrison</p>",
+    "organiser": "",
+    "controller": ""
   }
 }

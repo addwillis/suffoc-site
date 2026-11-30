@@ -1,7 +1,9 @@
 {
   "title": "Chantry Park",
   "date": "2009-05-20",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Chantry Park",
   "about": "<p></p>",

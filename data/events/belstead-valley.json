@@ -2,7 +2,9 @@
   "title": "Belstead Valley",
   "date": "2012-07-11",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Belstead Brook",
   "about": "<p></p>",

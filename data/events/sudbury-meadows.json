@@ -1,7 +1,9 @@
 {
   "title": "Sudbury Meadows",
   "date": "2010-06-23",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Sudbury",
   "about": "<p></p>",

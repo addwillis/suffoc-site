@@ -2,7 +2,9 @@
   "title": "Tunstall Forest - South West",
   "date": "2014-02-23",
   "level": "Regional",
-  "series": "Yvette Baker Trophy",
+  "series": [
+    "Yvette Baker Trophy"
+  ],
   "league": false,
   "area": "Tunstall Forest",
   "about": "<p></p>",

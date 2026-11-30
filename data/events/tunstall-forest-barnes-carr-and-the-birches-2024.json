@@ -2,7 +2,9 @@
   "title": "Tunstall Forest - Barnes Carr and The Birches",
   "date": "2024-12-01",
   "level": "Regional",
-  "series": "East Anglian League",
+  "series": [
+    "East Anglian League"
+  ],
   "league": false,
   "area": "Tunstall Forest",
   "about": "<p></p>",

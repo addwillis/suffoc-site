@@ -2,7 +2,9 @@
   "title": "Christchurch Park",
   "date": "2019-06-30",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Christchurch Park",
   "about": "<p></p>",
@@ -15,5 +17,10 @@
     "results": "http://www.suffoc.co.uk/results/SummerSeries/SS19EV3/",
     "resultsLabel": "Results",
     "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#92"
+  },
+  "comments": {
+    "organiser": "<p><span style=\"font-family: trebuchet ms, geneva; font-size: small;\">A compass (the base-plate type) was left at the Christchurch Park event - please <a href=\"mailto:web_chris@suffoc.co.uk\">contact us</a> if it's yours</span></p>",
+    "planner": "",
+    "controller": ""
   }
 }

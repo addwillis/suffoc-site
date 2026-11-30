@@ -2,7 +2,9 @@
   "title": "Finborough",
   "date": "2011-07-20",
   "level": "Local",
-  "series": "Simon Peck Summer Series",
+  "series": [
+    "Simon Peck Summer Series"
+  ],
   "league": false,
   "area": "Finborough",
   "about": "<p></p>",

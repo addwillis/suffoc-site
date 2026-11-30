@@ -1,7 +1,9 @@
 {
   "title": "Brandon",
   "date": "1998-10-11",
-  "series": "EAGAL",
+  "series": [
+    "EAGAL"
+  ],
   "league": false,
   "area": "Brandon Country Park",
   "about": "<p></p>",
