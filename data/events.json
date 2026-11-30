@@ -1831,6 +1831,27 @@
       "id": "holywells-and-landseer-parks-2013"
     },
     {
+      "title": "Holywells and Landseer Parks",
+      "date": "2024-09-08",
+      "level": "Local",
+      "eventType": "AGM",
+      "league": false,
+      "area": "Holywells and Landseer Parks",
+      "location": {
+        "gridRef": "TM 17650 43250"
+      },
+      "resultLinks": {
+        "other": [
+          {
+            "label": "MapRun",
+            "url": "https://results.maprun.net/#/event_results?eventName=Holywells%2024%20PXASScoreV45"
+          }
+        ]
+      },
+      "series": [],
+      "id": "holywells-and-landseer-parks"
+    },
+    {
       "title": "Holywells and Landseer",
       "date": "2024-06-02",
       "level": "Local",
