@@ -1,5 +1,6 @@
 {
   "name": "WAOC",
   "fullName": "West Anglian Orienteering Club",
-  "eaoa": true
+  "eaoa": true,
+  "website": "https://www.waoc.org.uk/"
 }
