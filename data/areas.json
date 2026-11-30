@@ -67,6 +67,14 @@
       "id": "bury-st-edmunds"
     },
     {
+      "name": "Cedars Park",
+      "mapType": "OpenStreetMap",
+      "lat": 52.191377,
+      "lon": 1.000602,
+      "terrain": [],
+      "id": "cedars-park"
+    },
+    {
       "name": "Chantry Park",
       "town": "Ipswich",
       "mapType": "SUFFOC map",
