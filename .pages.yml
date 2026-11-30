@@ -1269,7 +1269,10 @@ content:
       view:
         primary: name
         fields: [name, group, order, email]
-        sort: order
+        sort: [order, name]
+        default:
+          sort: order
+          order: asc
       fields:
       - name: name
         label: Role Name
