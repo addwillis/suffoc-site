@@ -397,7 +397,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 215';
+const BUILD = 'build 218';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -969,6 +969,7 @@ const ICONS = {
   results:'<circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5L15 9.5M9.5 2.5h5M12 2.5v3.5M19 6l1.5-1.5"/>',
   news:'<path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h6M8 13h6"/>',
   anytime:'<path d="M20 12a8 8 0 1 1-2.5-5.8M20 3.5v3.7h-3.7"/><path stroke-width="1.2" d="M12 17s-3.2-2.7-3.2-5.3a3.2 3.2 0 0 1 6.4 0C15.2 14.3 12 17 12 17z"/><circle cx="12" cy="11.7" r=".25" stroke-width="1.7"/>',
+  clubbadge:'<path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/>',
   club:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5a5 5 0 0 1 4.5 5"/>',
   mapped:'<path d="M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z"/><path d="M9 4v14M15 6v14"/>',
   download:'<path d="M12 4v11M7.5 10.5L12 15l4.5-4.5M5 19.5h14"/>',
@@ -1119,7 +1120,7 @@ function exploreTiles(){
     ['#mapped', 'Mapped areas', subOf('mapped', 'Areas we run events in, and which have a surveyed orienteering map.'), 'mapped'],
     ['#maprun', 'MapRun', subOf('maprun', 'Virtual controls on your phone, any time.'), 'phone'],
     ['#permanent', 'Permanent Orienteering Courses', subOf('permanent', 'Courses you can follow at any time, with a map to download.'), 'post'],
-    ['#otherclubs', 'Neighbouring clubs', subOf('otherclubs', 'Clubs near us, and the events of theirs that count for our league.'), 'club']
+    ['#otherclubs', 'Neighbouring clubs', subOf('otherclubs', 'Clubs near us, and the events of theirs that count for our league.'), 'clubbadge']
   ];
   return `<section class="section"><div class="section-head"><h2>More to explore</h2></div><div class="tiles">
     ${t.map(x => `<a class="tile" href="${x[0]}"><h3>${ct(x[3], esc(x[1]))}</h3><p>${esc(x[2])}</p></a>`).join('')}
@@ -1471,10 +1472,10 @@ function otherClubsPage(){
   const isE = c => c.eaoa === true || c.eaoa === 'true';
   const tile = c => {
     const n = all.filter(i => leagueIsUp(i) && clubByName(i.club) === c).length;
-    return `<a class="tile" href="#otherclub-${esc(c.id)}"><h3>${c.badge ? `<img class="cbadge" src="${esc(imgSrc(c.badge))}" alt="" loading="lazy">` : ''}${ct('club', esc(c.name))}${isE(c) ? ' <span class="tag">EAOA</span>' : ''}</h3><p>${esc(c.fullName || '')}${n ? (c.fullName ? '. ' : '') + n + ' upcoming league event' + (n > 1 ? 's' : '') : ''}</p></a>`;
+    return `<a class="tile" href="#otherclub-${esc(c.id)}"><h3>${c.badge ? `<img class="cbadge" src="${esc(imgSrc(c.badge))}" alt="" loading="lazy">${esc(c.name)}` : ct('clubbadge', esc(c.name))}${isE(c) ? ' <span class="tag">EAOA</span>' : ''}</h3><p>${esc(c.fullName || '')}${n ? (c.fullName ? '. ' : '') + n + ' upcoming league event' + (n > 1 ? 's' : '') : ''}</p></a>`;
   };
   const tiles = CLUBS.filter(c => !/^suffoc$/i.test(String(c.name).trim())).sort((a, b) => (isE(b) - isE(a)) || String(a.name).localeCompare(String(b.name))).map(tile).join('');
-  return `${pageHead('Neighbouring clubs', 'Clubs whose events count for our league and championships.', 'club', true)}
+  return `${pageHead('Neighbouring clubs', 'Clubs whose events count for our league and championships.', 'clubbadge', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#club-league">&larr; Back to League</a>
     ${tiles ? `<div class="tiles" style="margin-top:1rem">${tiles}</div>` : '<div class="empty">Clubs will be added here.</div>'}
@@ -1488,7 +1489,7 @@ function otherClubPage(id){
   const years = [...new Set(done.map(i => i.date.slice(0, 4)))];
   const champs = CHAMPS.filter(x => clubByName(x.club) === c);
   const site = String(c.website || '').trim();
-  return `${pageHead(c.fullName || c.name, c.fullName ? c.name : 'Events this club hosts that count for our league and championships.', 'club', true)}
+  return `${pageHead(c.fullName || c.name, c.fullName ? c.name : 'Events this club hosts that count for our league and championships.', 'clubbadge', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#otherclubs">&larr; Back to clubs</a>
     ${c.badge ? `<div class="clubhead"><img src="${esc(imgSrc(c.badge))}" alt="${esc(c.name)} badge"></div>` : ''}
