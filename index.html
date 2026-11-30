@@ -397,7 +397,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 219';
+const BUILD = 'build 221';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1472,10 +1472,10 @@ function otherClubsPage(){
   const isE = c => c.eaoa === true || c.eaoa === 'true';
   const tile = c => {
     const n = all.filter(i => leagueIsUp(i) && clubByName(i.club) === c).length;
-    return `<a class="tile" href="#otherclub-${esc(c.id)}"><h3>${c.badge ? `<img class="cbadge" src="${esc(imgSrc(c.badge))}" alt="" loading="lazy">${esc(c.name)}` : ct('clubbadge', esc(c.name))}${isE(c) ? ' <span class="tag">EAOA</span>' : ''}</h3><p>${esc(c.fullName || '')}${n ? (c.fullName ? '. ' : '') + n + ' upcoming league event' + (n > 1 ? 's' : '') : ''}</p></a>`;
+    return `<a class="tile" href="#otherclub-${esc(c.id)}"><h3>${c.badge ? `<img class="cbadge" src="${esc(imgSrc(c.badge))}" alt="" loading="lazy">${esc(c.name)}` : ct('clubbadge', esc(c.name))}</h3><p>${esc(c.fullName || '')}${n ? (c.fullName ? '. ' : '') + n + ' upcoming league event' + (n > 1 ? 's' : '') : ''}</p></a>`;
   };
-  const tiles = CLUBS.filter(c => !/^suffoc$/i.test(String(c.name).trim())).sort((a, b) => (isE(b) - isE(a)) || String(a.name).localeCompare(String(b.name))).map(tile).join('');
-  return `${pageHead('Neighbouring clubs', 'Clubs whose events count for our league and championships.', 'clubbadge', true)}
+  const tiles = CLUBS.filter(c => isE(c) && !/^suffoc$/i.test(String(c.name).trim())).sort((a, b) => (isE(b) - isE(a)) || String(a.name).localeCompare(String(b.name))).map(tile).join('');
+  return `${pageHead('Neighbouring clubs', 'The clubs of the East Anglian Orienteering Association (EAOA).', 'clubbadge', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#club-league">&larr; Back to League</a>
     ${tiles ? `<div class="tiles" style="margin-top:1rem">${tiles}</div>` : '<div class="empty">Clubs will be added here.</div>'}
