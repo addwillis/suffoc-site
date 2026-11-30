@@ -4612,12 +4612,13 @@
       "id": "shrublands"
     },
     {
-      "title": "SUFFOC Mid-Week Street-O 3 Claydon",
+      "title": "Claydon",
       "date": "2027-01-12",
       "level": "Local",
       "series": [
-        "Mid-Week Street-O"
+        "SUFFOC Mid-Week Street-O"
       ],
+      "league": false,
       "area": "Claydon",
       "about": "<p></p>",
       "location": {
@@ -4646,8 +4647,8 @@
         "startsFrom": "18:00"
       },
       "officials": {
-        "organiser": "Gareth Radcliffe",
         "planner": "Gareth Radcliffe",
+        "organiser": "Gareth Radcliffe",
         "riskAssessor": "Sarah Mansel"
       },
       "id": "street-o-claydon"
