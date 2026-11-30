@@ -1,4 +1,6 @@
 {
   "name": "CHIG",
-  "fullName": "Chigwell and Epping Forest Orienteering Club"
+  "fullName": "Chigwell and Epping Forest Orienteering Club",
+  "eaoa": true,
+  "website": "https://www.chig.org.uk/"
 }
