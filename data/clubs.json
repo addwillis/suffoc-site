@@ -28,6 +28,8 @@
     {
       "name": "LOG",
       "fullName": "Lincoln Orienteering Group",
+      "eaoa": false,
+      "website": "https://www.logonline.org.uk/wp/",
       "id": "log"
     },
     {
