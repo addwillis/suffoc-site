@@ -1,4 +1,6 @@
 {
   "name": "RAFO",
-  "fullName": "Royal Air Force Orienteering"
+  "fullName": "Royal Air Force Orienteering",
+  "eaoa": false,
+  "website": "https://www.rafcf.org.uk/sports/raf-orienteering/"
 }
