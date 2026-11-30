@@ -1304,7 +1304,7 @@ content:
       filename: '{primary}.json'
       view:
         primary: name
-        fields: [badge, name, fullName, eaoa, website]
+        fields: [name, fullName, eaoa, website]
       fields:
       - name: name
         label: Short name
