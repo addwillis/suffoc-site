@@ -4742,8 +4742,9 @@
       "title": "Combs Ford",
       "date": "2026-11-10",
       "level": "Local",
+      "eventType": "MapRun",
       "series": [
-        "Mid-Week Street-O"
+        "SUFFOC Mid-Week Street-O"
       ],
       "league": false,
       "area": "Combs Ford",
