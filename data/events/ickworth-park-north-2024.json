@@ -2,7 +2,9 @@
   "title": "Ickworth Park - North",
   "date": "2024-04-21",
   "level": "Regional",
-  "series": "Yvette Baker Trophy",
+  "series": [
+    "Yvette Baker Trophy"
+  ],
   "league": false,
   "area": "Ickworth Park",
   "about": "<p></p>",
@@ -11,16 +13,18 @@
     "organiser": "Will Harrison",
     "controller": "Richard Bonnett"
   },
+  "comments": {
+    "planner": "<p></p>",
+    "organiser": "<p></p>",
+    "controller": "<p></p>"
+  },
   "resultLinks": {
     "winsplits": "http://obasen.orientering.se/winsplits/online/en/show_event.asp?id=96568",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#123",
     "other": [
       {
         "label": "Results, Split Times and YB results",
         "url": "http://www.suffoc.co.uk/results/2024/Ickworth"
-      },
-      {
-        "label": "Routegagdet",
-        "url": "https://www.suffoc.routegadget.co.uk/rg2/#123"
       }
     ]
   }
