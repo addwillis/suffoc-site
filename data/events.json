@@ -1040,6 +1040,7 @@
       "title": "Elmswell",
       "date": "2027-02-09",
       "level": "Local",
+      "eventType": "MapRun",
       "series": [
         "SUFFOC Mid-Week Street-O"
       ],
