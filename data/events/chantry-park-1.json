@@ -2,10 +2,22 @@
   "title": "Chantry Park 1",
   "date": "2023-05-14",
   "level": "Local",
-  "series": "Park-O",
+  "series": [
+    "Park-O"
+  ],
   "league": false,
   "area": "Chantry Park",
   "about": "<p></p>",
+  "officials": {
+    "planner": "Adam Willis",
+    "organiser": "Sally Wilkinson",
+    "controller": "Clive Wilkinson"
+  },
+  "comments": {
+    "planner": "<p></p>",
+    "organiser": "<p></p>",
+    "controller": "<p></p>"
+  },
   "resultLinks": {
     "results": "https://www.suffoc.co.uk/results/2023/Ipswich-O/ResultsChantryPark14May.pdf",
     "resultsLabel": "Results"
