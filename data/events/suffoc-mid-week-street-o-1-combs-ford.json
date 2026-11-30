@@ -1,15 +1,21 @@
 {
-  "title": "SUFFOC Mid-Week Street-O 1 Combs Ford",
+  "title": "Combs Ford",
   "date": "2026-11-10",
   "level": "Local",
   "series": [
     "Mid-Week Street-O"
   ],
+  "league": false,
   "area": "Combs Ford",
   "about": "<p></p>",
   "fees": {
     "chipHire": "£1",
     "siacHire": "£3"
+  },
+  "comments": {
+    "planner": "<p></p>",
+    "organiser": "<p></p>",
+    "controller": "<p></p>"
   },
   "resultLinks": {
     "other": [
@@ -18,10 +24,5 @@
         "url": "https://results.maprun.net/#/event_results?eventName=Combs%20Ford%202026%20PXAS%20ScoreV45"
       }
     ]
-  },
-  "comments": {
-    "planner": "<p></p>",
-    "organiser": "<p></p>",
-    "controller": "<p></p>"
   }
 }
