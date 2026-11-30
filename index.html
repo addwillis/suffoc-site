@@ -313,6 +313,7 @@ dl.facts dd a:hover{color:var(--sky)}
 
 /* Club hub tiles */
 .tiles{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.cbadge{width:28px;height:28px;object-fit:contain;vertical-align:-7px;margin-right:.5rem}.clubhead{display:flex;align-items:center;gap:.9rem;margin:1rem 0 0}.clubhead img{width:64px;height:64px;object-fit:contain}
 .tile{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;border-left:6px solid var(--navy)}
 .tile:hover{border-color:var(--sky);border-left-color:var(--gold)}
 .tile h3{margin-bottom:.35rem}
@@ -396,7 +397,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 213';
+const BUILD = 'build 215';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1117,7 +1118,8 @@ function exploreTiles(){
   const t = [
     ['#mapped', 'Mapped areas', subOf('mapped', 'Areas we run events in, and which have a surveyed orienteering map.'), 'mapped'],
     ['#maprun', 'MapRun', subOf('maprun', 'Virtual controls on your phone, any time.'), 'phone'],
-    ['#permanent', 'Permanent Orienteering Courses', subOf('permanent', 'Courses you can follow at any time, with a map to download.'), 'post']
+    ['#permanent', 'Permanent Orienteering Courses', subOf('permanent', 'Courses you can follow at any time, with a map to download.'), 'post'],
+    ['#otherclubs', 'Neighbouring clubs', subOf('otherclubs', 'Clubs near us, and the events of theirs that count for our league.'), 'club']
   ];
   return `<section class="section"><div class="section-head"><h2>More to explore</h2></div><div class="tiles">
     ${t.map(x => `<a class="tile" href="${x[0]}"><h3>${ct(x[3], esc(x[1]))}</h3><p>${esc(x[2])}</p></a>`).join('')}
@@ -1469,7 +1471,7 @@ function otherClubsPage(){
   const isE = c => c.eaoa === true || c.eaoa === 'true';
   const tile = c => {
     const n = all.filter(i => leagueIsUp(i) && clubByName(i.club) === c).length;
-    return `<a class="tile" href="#otherclub-${esc(c.id)}"><h3>${ct('club', esc(c.name))}${isE(c) ? ' <span class="tag">EAOA</span>' : ''}</h3><p>${esc(c.fullName || '')}${n ? (c.fullName ? '. ' : '') + n + ' upcoming league event' + (n > 1 ? 's' : '') : ''}</p></a>`;
+    return `<a class="tile" href="#otherclub-${esc(c.id)}"><h3>${c.badge ? `<img class="cbadge" src="${esc(imgSrc(c.badge))}" alt="" loading="lazy">` : ''}${ct('club', esc(c.name))}${isE(c) ? ' <span class="tag">EAOA</span>' : ''}</h3><p>${esc(c.fullName || '')}${n ? (c.fullName ? '. ' : '') + n + ' upcoming league event' + (n > 1 ? 's' : '') : ''}</p></a>`;
   };
   const tiles = CLUBS.filter(c => !/^suffoc$/i.test(String(c.name).trim())).sort((a, b) => (isE(b) - isE(a)) || String(a.name).localeCompare(String(b.name))).map(tile).join('');
   return `${pageHead('Neighbouring clubs', 'Clubs whose events count for our league and championships.', 'club', true)}
@@ -1489,6 +1491,7 @@ function otherClubPage(id){
   return `${pageHead(c.fullName || c.name, c.fullName ? c.name : 'Events this club hosts that count for our league and championships.', 'club', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#otherclubs">&larr; Back to clubs</a>
+    ${c.badge ? `<div class="clubhead"><img src="${esc(imgSrc(c.badge))}" alt="${esc(c.name)} badge"></div>` : ''}
     ${site ? `<div class="btns" style="margin:1rem 0 0"><a class="btn gold" href="${esc(site)}" ${ext}>Visit ${esc(c.name)} website</a></div>` : ''}
     ${c.notes ? `<p style="margin:1rem 0 0">${esc(c.notes)}</p>` : ''}
     <div class="section-head" style="margin-top:1.8rem"><h2>Upcoming league events</h2></div>
