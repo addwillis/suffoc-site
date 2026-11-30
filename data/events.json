@@ -4777,6 +4777,10 @@
         "chipHire": "£1",
         "siacHire": "£3"
       },
+      "officials": {
+        "planner": "Gareth Radcliffe",
+        "riskAssessor": "Sarah Mansel"
+      },
       "comments": {
         "planner": "<p></p>",
         "organiser": "<p></p>",
