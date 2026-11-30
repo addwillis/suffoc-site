@@ -397,7 +397,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 222';
+const BUILD = 'build 223';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1361,11 +1361,11 @@ function eventPage(id){
           <dl class="facts">${d.officials.map(o => `<dt>${esc(o[0])}</dt><dd>${o[2] ? `<a href="${esc(o[2])}">${esc(o[1])}</a>` : esc(o[1])}${o[3] ? ' ' + clubTag(o[3]) : ''}</dd>`).join('')}</dl></div>` : ''}
         ${docs.length ? `<div class="card"><h3>${ct('docs', 'Documents and Links')}</h3>
           <div class="links" style="margin-top:.8rem">${docs.map(x => `<a class="btn small line" href="${esc(x[1])}" ${ext}>${esc(x[0])}</a>`).join('')}</div></div>` : ''}
+        ${e.results && e.results.length ? `<section class="card"><h3>${ct('results', 'Results')}</h3><div class="links" style="margin-top:.8rem">${e.results.map(l => `<a class="btn small gold" href="${esc(l[1])}" ${linkExt(l[1])}>${esc(l[0])}</a>`).join('')}</div></section>`
+          : (isPast(e) ? `<section class="card todo"><h3>${ct('results', 'Results')}</h3><p style="margin:.6rem 0 0">Results to follow.</p></section>` : '')}
       </aside>
       <div class="stack">
         ${String(d.about || '').replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim() ? `<section class="card"><h3>${ct('about', 'Event Overview')}</h3><div class="prose" style="margin-top:.6rem">${richHTML(d.about)}</div></section>` : ''}
-        ${e.results && e.results.length ? `<section class="card"><h3>${ct('results', 'Results')}</h3><div class="links" style="margin-top:.8rem">${e.results.map(l => `<a class="btn small gold" href="${esc(l[1])}" ${linkExt(l[1])}>${esc(l[0])}</a>`).join('')}</div></section>`
-          : (isPast(e) ? `<section class="card todo"><h3>${ct('results', 'Results')}</h3><p style="margin:.6rem 0 0">Results to follow.</p></section>` : '')}
         ${(loc || areaName || d.address.length || d.postcode || d.gridRef || d.w3w) ? `<section class="card"><h3>${ct('newcomers', 'Event Location')}</h3>
           ${(d.address.length || d.postcode) ? `<p style="margin:.6rem 0">${[...d.address.map(esc), esc(d.postcode)].filter(Boolean).join('<br>')}</p>` : ''}
           <dl class="facts" style="margin-bottom:1rem">
