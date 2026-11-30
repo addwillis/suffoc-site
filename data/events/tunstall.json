@@ -2,6 +2,7 @@
   "title": "Tunstall Forest Barnes Carr and The Birches",
   "date": "2026-11-29",
   "level": "Regional",
+  "league": false,
   "area": "Tunstall Forest",
   "about": "Barnes Carr and The Birches is in the south-east portion of Tunstall Forest, in the East Suffolk Sandlings. The area has interesting terrain, with a variety of water and relief features and some nice areas of deciduous woodland.",
   "location": {
@@ -13,48 +14,6 @@
     "postcode": "IP12 2AP",
     "gridRef": "TM 39950 52750",
     "w3w": "economies.winter.windmills"
-  },
-  "courses": {
-    "white": {
-      "length": "1.9",
-      "controls": "13",
-      "climb": "15"
-    },
-    "yellow": {
-      "length": "2.2",
-      "controls": "12",
-      "climb": "20"
-    },
-    "orange": {
-      "length": "3.3",
-      "controls": "11",
-      "climb": "15"
-    },
-    "lightGreen": {
-      "length": "4.0",
-      "controls": "14",
-      "climb": "25"
-    },
-    "shortGreen": {
-      "length": "4.0",
-      "controls": "13",
-      "climb": "29"
-    },
-    "green": {
-      "length": "4.4",
-      "controls": "17",
-      "climb": "35"
-    },
-    "blue": {
-      "length": "7.1",
-      "controls": "26",
-      "climb": "45"
-    },
-    "brown": {
-      "length": "8.9",
-      "controls": "29",
-      "climb": "55"
-    }
   },
   "fees": {
     "entryUrl": "https://racesignup.co.uk/tunstall-forest-2026",
@@ -86,11 +45,21 @@
     "courseClose": "14:00"
   },
   "officials": {
-    "organiser": "Louise Walker",
     "planner": "Gareth Radcliffe",
+    "organiser": "Louise Walker",
     "controller": "Paul Beckett"
+  },
+  "comments": {
+    "planner": "<p>This morning's gloomy wet misty forest gave way to beautiful sunshine showcasing Tunstall at its finest. The slightly lower turnout also made for an uncongested forest, minimising distractions allowing competitors to remain focussed whilst hopefully enjoying the peace and quiet.&nbsp;</p><p>I started planning for this event back in February when the forest looked slightly different in terms of undergrowth and bracken compared with today. I was also of the understanding I had an area to the north of the non-crossable track, this was later reduced and was given the area to the S/W of the road instead. After some course tweaks I had my plan, now just to fire them over to Paul for his controller approval and full steam ahead to the event....&nbsp;</p><p>Not quite, Paul was incredibly patient with me and guided me in the right direction when I thought I had a good idea. My junior courses needed much refinement as they were either too hard or too easy but after some 'Planner development' we got there in the end.&nbsp;</p><p>Initial feedback remains largely positive which is pleasing, but I also welcomed the few observations that will no doubt help me with future events as a planner.&nbsp;</p><p>Finally, thank you all whether you contributed as part of the event team or supported us by competing today. I look forward to seeing you all in the forest again soon.&nbsp;</p><p>Gareth</p>",
+    "organiser": "<p>There were a number of problems thrown at us in the lead up to and on the day so a massive shout out to everyone involved in making our Tunstall event successful.&nbsp;&nbsp;</p><p><strong><em>Never in recent Oing events was so much done by so few!</em></strong></p><p>In no particular order</p><p><strong>Martin</strong> for his map updates and negotiation for access with the&nbsp; Forestry England (FE) Rangers</p><p><strong>Sally </strong>for sorting out the Permit from FE</p><p><strong>Gareth</strong> for the excellent courses and <strong>Paul B</strong> for his&nbsp; guidance as controller and 'waking up' the SI control boxes up with help from <strong>Barbara</strong></p><p><strong>Phil H</strong> for stepping in to put the finishing touches to the map after Martin was taken ill</p><p><strong>Sarah</strong> for sorting out the complicated entry system on RaceSignUp then manning the combined Download/registration/enquires with a split shift with <strong>Rod</strong></p><p>Car parkers; <strong>Bert, Rika, Phil </strong>and <strong>Robin</strong> getting drivers to park only where we were allowed to by FE</p><p>Start; <strong>David</strong>, <strong>Hannah S, Gareth, Hannah</strong> <strong>C-S</strong> and <strong>Reuben</strong></p><p>Control collectors; <strong>David L</strong>, <strong>Robin, Bert, Rika, Gareth, Alex, Hannah </strong>and<strong> Reuben.</strong></p><p>See you in the forest somewhere....</p><p>Regards,</p><p>Louise Walker</p>",
+    "controller": "<p>My controlling role was straight forward due to Louise Walker’s sound organisation which dealt well with the FE parking constraints, and to Gareth Radclilffe’s challenging courses which made good use of a surprisingly diverse area.&nbsp; Other SUFFOC helpers did their bit in helping stage an enjoyable event in the autumn sunshine.&nbsp; I notice that some runners on the Green, Blue and Brown courses struggled with control 107 (Ditch end), though many found it without trouble.&nbsp; I think it was hard but fair, and probably the hardest control on the map since it was furthest from any paths.&nbsp; It needed slow, careful consideration of the mapped ground and vegetation features and therefore a different approach to the many controls that favoured the fast runners.”&nbsp; &nbsp;&nbsp;&nbsp;</p><p>Regards</p><p>Paul</p>"
   },
   "documents": {
     "britishOrienteering": "https://www.britishorienteering.org.uk/event?&event=88040"
-  }
+  },
+  "resultLinks": {
+    "results": "http://www.suffoc.co.uk/results/2026/BarnesCarr/index.html",
+    "routegadget": "https://www.suffoc.routegadget.co.uk/rg2/#141"
+  },
+  "series": []
 }
