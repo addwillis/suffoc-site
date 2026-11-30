@@ -1723,7 +1723,7 @@ content:
             # BEGIN events
             - {"value": "suffoc-mid-week-street-o-6", "label": "2027-04-13 SUFFOC Mid-Week Street-O 6 Cedars Park"}
             - {"value": "suffoc-mid-week-street-o-5-hadleigh", "label": "2027-03-09 SUFFOC Mid-Week Street-O 5 Hadleigh"}
-            - {"value": "elmswell-street-o-4", "label": "2027-02-09 SUFFOC Mid-Week Street-O 4 Elmswell"}
+            - {"value": "elmswell-street-o-4", "label": "2027-02-09 Elmswell"}
             - {"value": "street-o-claydon", "label": "2027-01-12 Claydon"}
             - {"value": "kings-forest-west-stow", "label": "2027-01-10 Kings Forest West Stow"}
             - {"value": "hardwick-street-o-2", "label": "2026-12-08 Hardwick"}
