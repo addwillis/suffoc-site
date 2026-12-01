@@ -4,7 +4,7 @@
   "courses": [
     {
       "name": "Aldeburgh",
-      "type": "Score",
+      "type": "Score Course",
       "time": 60,
       "controls": 30,
       "mapRunRef": "UK>Suffolk>East Suffok>Aldeburgh PXAS ScoreN60",

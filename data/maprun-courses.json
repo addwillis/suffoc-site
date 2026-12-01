@@ -6,7 +6,7 @@
       "courses": [
         {
           "name": "Aldeburgh",
-          "type": "Score",
+          "type": "Score Course",
           "time": 60,
           "controls": 30,
           "mapRunRef": "UK>Suffolk>East Suffok>Aldeburgh PXAS ScoreN60",
@@ -28,7 +28,7 @@
       "courses": [
         {
           "name": "Bury St Edmunds Central",
-          "type": "Score",
+          "type": "Score Course",
           "time": 60,
           "controls": 20,
           "mapRunRef": "UK>Suffolk>West Suffolk>Bury St Edmunds>BSE Central 2022 PXAS ScoreV60 PZ1211072022",
@@ -50,7 +50,7 @@
       "courses": [
         {
           "name": "Claydon and Blakenham",
-          "type": "Score",
+          "type": "Score Course",
           "time": 60,
           "controls": 20,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Claydon & Blakenham PXAS ScoreN60",
@@ -103,7 +103,7 @@
       "courses": [
         {
           "name": "Tostock Short",
-          "type": "Score",
+          "type": "Score Course",
           "time": 45,
           "controls": 11,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Short PXAS ScoreV45",
@@ -113,7 +113,7 @@
         },
         {
           "name": "Tostock Long",
-          "type": "Score",
+          "type": "Score Course",
           "time": 60,
           "controls": 14,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Long PXAS ScoreV60",

@@ -1,0 +1,5 @@
+{
+  "name": "Run Route",
+  "order": 4,
+  "description": "<p>A fixed route, mostly on paths, that you run or walk and time yourself on. There is no real navigation involved, so it's a good way to try MapRun if you're new to it.</p>"
+}

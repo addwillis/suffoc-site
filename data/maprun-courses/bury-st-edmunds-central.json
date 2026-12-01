@@ -4,7 +4,7 @@
   "courses": [
     {
       "name": "Bury St Edmunds Central",
-      "type": "Score",
+      "type": "Score Course",
       "time": 60,
       "controls": 20,
       "mapRunRef": "UK>Suffolk>West Suffolk>Bury St Edmunds>BSE Central 2022 PXAS ScoreV60 PZ1211072022",

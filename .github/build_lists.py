@@ -12,7 +12,7 @@ def load(folder):
     return items
 
 lists = {}
-for folder in ('areas', 'members', 'events', 'news', 'levels', 'series', 'permanent', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes', 'redirects', 'maprun-courses'):
+for folder in ('areas', 'members', 'events', 'news', 'levels', 'series', 'permanent', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes', 'redirects', 'maprun-courses', 'maprun-types'):
     lists[folder] = load(folder)
     if folder in ('levels', 'terrain', 'eventtypes', 'redirects'): continue  # only used for the form dropdown, or compiled below
     with open('data/%s.json' % folder, 'w', encoding='utf-8') as out:
@@ -46,7 +46,7 @@ with open('data/redirects.json', 'w', encoding='utf-8') as out:
 
 # dropdown choices in the CMS form: between "# BEGIN x" and "# END x" markers
 yml = open('.pages.yml', encoding='utf-8').read()
-for name in ('areas', 'members', 'levels', 'series', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes'):
+for name in ('areas', 'members', 'levels', 'series', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes', 'maprun-types'):
     def key(i):
         try: o = float(i.get('order'))
         except (TypeError, ValueError): o = 1e9

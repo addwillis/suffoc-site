@@ -1187,10 +1187,13 @@ content:
           type: select
           options:
             values:
-            - Score
-            - Scatter
-            - Linear
-          description: Score and scatter courses can be done in any order. Linear courses are done in order.
+            # BEGIN maprun-types
+            - "Score Course"
+            - "Scatter Course"
+            - "Linear Course"
+            - "Run Route"
+            # END maprun-types
+          description: The kinds of course are listed under MapRun course types, where you can also add one or edit its description.
         - name: time
           label: Time limit in minutes (score courses)
           type: number
@@ -1276,6 +1279,33 @@ content:
           type: image
           options:
             path: images/pages
+    - name: maprunTypes
+      label: MapRun course types
+      type: collection
+      path: data/maprun-types
+      format: json
+      filename: '{primary}.json'
+      view:
+        primary: name
+        fields: [name, order]
+        sort: [order, name]
+        default:
+          sort: order
+          order: asc
+      fields:
+      - name: name
+        label: Name
+        type: string
+        required: true
+        description: Shown on the course pages, for example Score Course. Changing a name here means changing it on each course that uses it.
+      - name: order
+        label: Order in the Type list (optional)
+        type: number
+      - name: description
+        label: About this type of course
+        type: rich-text
+        options:
+          format: html
 - name: grp_people
   label: People and Clubs
   type: group

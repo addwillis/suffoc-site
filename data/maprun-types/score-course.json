@@ -1,0 +1,5 @@
+{
+  "name": "Score Course",
+  "order": 1,
+  "description": "<p>A score course has a time limit and a map with lots of controls on it. You choose which controls to visit, and in what order, and collect points for each one. Finish by getting back to the start before the time is up, because every minute late costs you points. Plan your route to pick up as many points as you can.</p>"
+}

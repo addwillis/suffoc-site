@@ -401,7 +401,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 248';
+const BUILD = 'build 249';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -508,6 +508,9 @@ function loadPermanent(list){
 }
 /* MapRun places: each has several courses; a course drops off the site after its expiry date, and a place with no live courses is hidden. */
 let MRC = [];
+let MRTYPES = [];
+const mrNorm = v => String(v || '').trim().toLowerCase();
+const mrTypeOf = c => { const t = mrNorm(c.type); return MRTYPES.find(x => mrNorm(x.name) === t || mrNorm(x.name) === t + ' course') || null; };
 function loadMaprunCourses(list){
   const today = new Date(); today.setHours(0, 0, 0, 0);
   MRC = list.filter(p => p && p.name).map(p => {
@@ -529,7 +532,7 @@ function mrList(){
   return `<ul class="alist mrlist">${out}</ul>`;
 }
 function mrcCourseLine(c){
-  const t = String(c.type || '').trim(), mins = c.time ? c.time + ' min' : '', len = c.length ? c.length + ' km' : '', ctl = c.controls ? c.controls + ' controls' : '';
+  const t = String(c.type || '').trim().replace(/\s+course$/i, ''), mins = c.time ? c.time + ' min' : '', len = c.length ? c.length + ' km' : '', ctl = c.controls ? c.controls + ' controls' : '';
   return [mins && t ? mins + ' ' + t.toLowerCase() : (t || mins), ctl, len].filter(Boolean).join(' · ');
 }
 function loadMembers(list){
@@ -1367,6 +1370,25 @@ function permanentPage(id){
       </div>
     </div></div>`;
 }
+function maprunTypePage(slug){
+  const t = MRTYPES.find(x => tagSlug(x.name) === slug);
+  if (!t) return VIEWS.maprun();
+  const plain = v => String(v == null ? '' : v).replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim();
+  let last = '', out = '', n = 0;
+  MRC.forEach(p => {
+    const cs = p.courses.filter(c => mrTypeOf(c) === t);
+    if (!cs.length) return;
+    const L = (p.name.trim()[0] || '#').toUpperCase();
+    if (L !== last) { out += `<li class="l">${esc(L)}</li>`; last = L; }
+    n += cs.length;
+    out += `<li class="a"><a href="#maprunplace-${esc(p.id)}"><span>${esc(p.name)}</span><span class="m mrc2">${cs.map(c => `<span>${p.courses.length > 1 && c.name ? '<b>' + esc(c.name) + '</b> ' : ''}${esc(mrcCourseLine(c))}</span>`).join('')}</span></a></li>`;
+  });
+  return `${pageHead(t.name, '', 'phone', true)}
+  <div class="wrap"><section class="section"><a class="back" href="#maprun">&larr; Back to MapRun</a>
+    ${plain(t.description) ? `<div class="prose" style="margin:1rem 0 1.4rem;max-width:46rem">${richHTML(t.description)}</div>` : ''}
+    ${n ? `<h2 style="font-size:1.2rem;margin:1rem 0 .2rem">${esc(t.name)}s on our MapRun list</h2><ul class="alist mrlist">${out}</ul>` : '<p class="empty">No courses of this type at the moment.</p>'}
+  </section></div>`;
+}
 function maprunPlacePage(id){
   const p = MRC.find(x => x.id === id);
   if (!p) return VIEWS.maprun();
@@ -1375,9 +1397,9 @@ function maprunPlacePage(id){
   const pin = isFinite(p.lat) && isFinite(p.lon), q = pin ? p.lat + ',' + p.lon : '';
   const parkPin = String(p.parkingPin || '').match(/(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)/);
   const exp = c => { if (!c.expiry) return ''; const d = parseDate(String(c.expiry).slice(0, 10)); return '<p class="exp muted">Works in the MapRun app until ' + esc(fmtLong.format(d)) + '.</p>'; };
-  const typeLbl = c => { const t = String(c.type || '').trim(); return t ? (/course$/i.test(t) ? t : t + ' Course') : ''; };
+  const typeLbl = c => { const e = mrTypeOf(c), t = String(c.type || '').trim(); return e ? e.name : (t ? (/course$/i.test(t) ? t : t + ' Course') : ''); };
   const multi = p.courses.length > 1;
-  const typeCell = c => esc(typeLbl(c));
+  const typeCell = c => { const e = mrTypeOf(c); return e ? `<a href="#maprun-type-${esc(tagSlug(e.name))}">${esc(e.name)}</a>` : esc(typeLbl(c)); };
   const anyOf = k => p.courses.some(c => has(c[k]));
   const courseRow = c => `<tr>${multi ? `<td data-label="Course"><strong>${esc(c.name || p.name)}</strong></td>` : ''}<td data-label="Type">${typeCell(c)}</td>${anyOf('time') ? `<td data-label="Time">${c.time ? esc(c.time) + ' min' : ''}</td>` : ''}${anyOf('controls') ? `<td data-label="Controls">${esc(c.controls || '')}</td>` : ''}${anyOf('length') ? `<td data-label="Length">${c.length ? esc(c.length) + ' km' : ''}</td>` : ''}</tr>`;
   const coursesTable = `<div class="cwrap"><table class="ctable mrtable"><thead><tr>${multi ? '<th>Course</th>' : ''}<th>Type</th>${anyOf('time') ? '<th>Time</th>' : ''}${anyOf('controls') ? '<th>Controls</th>' : ''}${anyOf('length') ? '<th>Length</th>' : ''}</tr></thead><tbody>${p.courses.map(courseRow).join('')}</tbody></table></div>`;
@@ -1669,7 +1691,7 @@ const view = document.getElementById('view');
 const nav = document.getElementById('nav');
 const menuBtn = document.getElementById('menuBtn');
 /* Clean URLs. Internally pages are still named like 'event-tunstall'; these turn that into /events/tunstall and back. */
-const isRoute = n => n === 'home' || !!VIEWS[n] || /^(club|person|tag|area|news|event|comments|permanent|otherclub|maprunplace)-./.test(n);
+const isRoute = n => n === 'home' || !!VIEWS[n] || /^(club|person|tag|area|news|event|comments|permanent|otherclub|maprunplace|maprun-type)-./.test(n);
 function nameToPath(n){
   let m;
   if (!n || n === 'home') return '';
@@ -1679,6 +1701,7 @@ function nameToPath(n){
   if ((m = n.match(/^otherclub-(.+)$/))) return 'clubs/' + m[1];
   if ((m = n.match(/^event-(.+)$/))) return 'events/' + m[1];
   if ((m = n.match(/^permanent-(.+)$/))) return 'permanent/' + m[1];
+  if ((m = n.match(/^maprun-type-(.+)$/))) return 'maprun/type/' + m[1];
   if ((m = n.match(/^maprunplace-(.+)$/))) return 'maprun/' + m[1];
   if ((m = n.match(/^comments-(.+)$/))) return 'events/' + m[1] + '/comments';
   if ((m = n.match(/^area-(.+)$/))) return 'areas/' + m[1];
@@ -1700,6 +1723,7 @@ function pathToName(p){
   if (s[0] === 'club' && s.length > 1) return 'club-' + rest;
   if (s[0] === 'people' && s.length > 1) return 'person-' + rest;
   if (s[0] === 'permanent' && s.length > 1) return 'permanent-' + rest;
+  if (s[0] === 'maprun' && s[1] === 'type' && s[2]) return 'maprun-type-' + s.slice(2).join('/');
   if (s[0] === 'maprun' && s[1] === 'new') return 'maprunnew';
   if (s[0] === 'maprun' && s.length > 1) return 'maprunplace-' + rest;
   if (s[0] === 'clubs') return s.length > 1 ? 'otherclub-' + rest : 'otherclubs';
@@ -1806,6 +1830,7 @@ function adminTarget(h){
   if (h.startsWith('area-')) return cmsEntry('areas', h.slice(5));
   if (h.startsWith('person-')) return cmsEntry('members', h.slice(7));
   if (h.startsWith('permanent-')) return cmsEntry('permanent', h.slice(10));
+  if (h.startsWith('maprun-type-')) { const t = MRTYPES.find(x => tagSlug(x.name) === h.slice(12)); return t && t.id ? cmsEntry('maprunTypes', t.id, 'maprun-types') : cmsList('maprunTypes'); }
   if (h.startsWith('maprunplace-')) return cmsEntry('maprunCourses', h.slice(12), 'maprun-courses');
   if (h.startsWith('otherclub-')) return cmsEntry('clubs', h.slice(10));
   if (h.startsWith('news-')) return cmsEntry('news', h.slice(5));
@@ -1836,6 +1861,7 @@ function route(){
   else if (h.startsWith('area-')) { key = 'events'; html = areaPage(h.slice(5)); }
   else if (h.startsWith('news-')) { key = 'news'; html = newsPage(h.slice(5)); }
   else if (h.startsWith('permanent-')) { key = 'anytime'; html = permanentPage(h.slice(10)); }
+  else if (h.startsWith('maprun-type-')) { key = 'anytime'; html = maprunTypePage(h.slice(12)); }
   else if (h.startsWith('maprunplace-')) { key = 'anytime'; html = maprunPlacePage(h.slice(12)); }
   else if (h.startsWith('comments-')) { key = 'results'; html = commentsPage(h.slice(9)); }
   else if (h.startsWith('event-')) { key = 'events'; html = eventPage(h.slice(6)); }
@@ -1876,8 +1902,9 @@ Promise.all([
   fetch('data/roles.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/series.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/redirects.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-  fetch('data/maprun-courses.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd, mc]) => { REDIRECTS = (rd && rd.redirects) || {}; loadMaprunCourses(asList(mc)); ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
+  fetch('data/maprun-courses.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  fetch('data/maprun-types.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd, mc, mt]) => { REDIRECTS = (rd && rd.redirects) || {}; MRTYPES = asList(mt).filter(x => x && x.name).sort((x, y) => (parseFloat(x.order) || 99) - (parseFloat(y.order) || 99) || String(x.name).localeCompare(String(y.name))); loadMaprunCourses(asList(mc)); ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
   .catch(err => { status('FAILED: ' + err.message); view.innerHTML = '<div class="wrap"><div class="empty">Could not load the event data: ' + esc(err.message) + '</div></div>'; });
 </script>
 </body>

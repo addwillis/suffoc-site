@@ -1,0 +1,28 @@
+{
+  "maprun-types": [
+    {
+      "name": "Linear Course",
+      "order": 3,
+      "description": "<p>A linear course is the traditional kind of orienteering course. Visit the controls in the order marked on the map, choosing your own route between them.</p>",
+      "id": "linear-course"
+    },
+    {
+      "name": "Run Route",
+      "order": 4,
+      "description": "<p>A fixed route, mostly on paths, that you run or walk and time yourself on. There is no real navigation involved, so it's a good way to try MapRun if you're new to it.</p>",
+      "id": "run-route"
+    },
+    {
+      "name": "Scatter Course",
+      "order": 2,
+      "description": "<p>A scatter course has a set of controls spread across the map, and you visit all of them. You choose the order, so the challenge is working out the quickest route round.</p>",
+      "id": "scatter-course"
+    },
+    {
+      "name": "Score Course",
+      "order": 1,
+      "description": "<p>A score course has a time limit and a map with lots of controls on it. You choose which controls to visit, and in what order, and collect points for each one. Finish by getting back to the start before the time is up, because every minute late costs you points. Plan your route to pick up as many points as you can.</p>",
+      "id": "score-course"
+    }
+  ]
+}

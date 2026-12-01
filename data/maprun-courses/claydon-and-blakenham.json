@@ -4,7 +4,7 @@
   "courses": [
     {
       "name": "Claydon and Blakenham",
-      "type": "Score",
+      "type": "Score Course",
       "time": 60,
       "controls": 20,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Claydon & Blakenham PXAS ScoreN60",

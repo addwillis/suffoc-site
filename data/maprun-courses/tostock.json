@@ -4,7 +4,7 @@
   "courses": [
     {
       "name": "Tostock Short",
-      "type": "Score",
+      "type": "Score Course",
       "time": 45,
       "controls": 11,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Short PXAS ScoreV45",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Tostock Long",
-      "type": "Score",
+      "type": "Score Course",
       "time": 60,
       "controls": 14,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Long PXAS ScoreV60",
