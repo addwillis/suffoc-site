@@ -401,7 +401,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 242';
+const BUILD = 'build 243';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1398,7 +1398,7 @@ function maprunPlacePage(id){
         ${(pin || p.postcode || has(p.parking)) ? `<section class="card"><h3>${ct('newcomers', 'Location')}</h3>
           ${(p.postcode || has(p.parking)) ? `<dl class="facts" style="margin:.6rem 0"><dt>Parking</dt><dd style="white-space:pre-line">${has(p.parking) ? esc(String(p.parking).trim()) : esc(p.postcode)}</dd>${has(p.parking) && p.postcode ? `<dt>Postcode</dt><dd>${esc(p.postcode)}</dd>` : ''}</dl>
           <div class="links" style="margin-bottom:1rem"><a class="btn small gold" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.postcode || String(p.parking).replace(/\s+/g, ' ').trim())}" ${ext}>Directions to parking</a></div>` : ''}
-          ${(pin || has(p.startInfo)) ? `<h4 style="margin:1rem 0 .3rem">Start location</h4><p style="margin:0 0 .8rem;white-space:pre-line">${has(p.startInfo) ? esc(String(p.startInfo).trim()) : 'The pin on the map shows the start.'}</p>` : ''}
+          ${(pin || has(p.startInfo)) ? `<h4 style="margin:1rem 0 .6rem">Start location</h4>${has(p.startInfo) ? `<p style="margin:0 0 .8rem;white-space:pre-line">${esc(String(p.startInfo).trim())}</p>` : ''}` : ''}
           ${pin ? `<div class="map"><div class="leafmap single" data-map="mr:${esc(p.id)}">${FALLBACK_NOTE}</div></div>` : ''}
         </section>` : ''}
       </div>
