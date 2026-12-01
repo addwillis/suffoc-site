@@ -24,6 +24,29 @@
       "id": "aldeburgh"
     },
     {
+      "name": "Bury St Edmunds Central",
+      "postcode": "IP33 1XP",
+      "lat": 52.245969,
+      "lon": 0.718614,
+      "courses": [
+        {
+          "name": "Bury St Edmunds Central",
+          "type": "Score",
+          "time": 60,
+          "controls": 20,
+          "mapRunRef": "BSE Central 2022 PXAS ScoreV60 PZ1211072022",
+          "dateAdded": "2022-05-05",
+          "expiry": "2028-01-01",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Central_BSE_Challenge_12JUL22.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?days=&act=fileToSplitsBrowser&eventName=ScoreResults_BSE%2520Central%25202022%2520PXAS%2520ScoreV60%2520PZ1211072022.csv"
+        }
+      ],
+      "oldUrls": [
+        "https://www.suffoc.co.uk/bury-st-edmunds-central-60-minute-score-course#"
+      ],
+      "id": "bury-st-edmunds-central"
+    },
+    {
       "name": "Tostock",
       "postcode": "IP30 9NX",
       "lat": 52.236895,
