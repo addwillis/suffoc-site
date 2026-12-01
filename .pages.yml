@@ -1141,29 +1141,25 @@ content:
         list: true
         description: "Addresses of this page on the old website, so old links still arrive here. Type just the part after suffoc.co.uk, for example content/aldeburgh-60-min-score-course. One per line."
     - name: maprunCourses
-      label: MapRun courses
+      label: MapRun places and courses
       type: collection
       path: data/maprun-courses
       format: json
       filename: '{primary}.json'
       view:
         primary: name
-        fields: [name, area, type, controls, length, expiry]
+        fields: [name, area, courses]
         search: [name, area]
-        sort: [name, dateAdded, expiry]
-        default:
-          sort: name
-          order: asc
       fields:
       - name: name
-        label: Course name
+        label: Place name
         type: string
         required: true
-        description: The name as it shows in the MapRun app, for example Aldeburgh 60 minute score.
+        description: The place, for example Tostock. One entry per place. Add every course there (45 minute, 60 minute and so on) under Courses below.
       - name: area
-        label: Place
+        label: Mapped area (optional)
         type: select
-        description: Pick from the Mapped areas list. If the place is not there yet, add it under Mapped areas first.
+        description: Pick from the Mapped areas list if the place is one of the areas the club has mapped.
         options:
           values:
           # BEGIN areas
@@ -1219,49 +1215,9 @@ content:
           - "Wattisham Airfield"
           - "West Harling Heath"
           # END areas
-      - name: type
-        label: Type of course
-        type: select
-        options:
-          values:
-          - Score
-          - Scatter
-          - Linear
-        description: Score and scatter courses can be done in any order. Linear courses are done in order.
-      - name: time
-        label: Time limit in minutes (score courses)
-        type: number
-        description: For example 60. Leave empty for linear and scatter courses with no time limit.
-      - name: controls
-        label: Number of controls
-        type: number
-      - name: length
-        label: Length in km
-        type: number
-        description: For example 4.5. Leave empty for score courses where there is no set length.
-      - name: dateAdded
-        label: Date added
-        type: date
-        options:
-          format: yyyy-MM-dd
-      - name: expiry
-        label: Expiry date on the MapRun app
-        type: date
-        options:
-          format: yyyy-MM-dd
-        description: The last day the course works in the MapRun app. Courses are hidden from the site after this date.
-      - name: mapRunRef
-        label: Reference on the MapRun app
+      - name: postcode
+        label: Start postcode (optional)
         type: string
-        description: The event name or code people search for in the MapRun app, and any folder it sits in.
-      - name: mapUrl
-        label: Map download link
-        type: string
-        description: The web address of the map PDF or image, or the page it is on.
-      - name: results
-        label: Results link (optional)
-        type: string
-        description: A link to the results for this course on the MapRun site.
       - name: lat
         label: Start latitude (optional)
         type: number
@@ -1270,20 +1226,71 @@ content:
         label: Start longitude (optional)
         type: number
         description: For example 1.1867.
-      - name: postcode
-        label: Start postcode (optional)
-        type: string
+      - name: courses
+        label: Courses at this place
+        type: object
+        list: true
+        description: One row per course. Courses that share a start, like a 45 and a 60 minute score, go in the same place.
+        fields:
+        - name: name
+          label: Course name
+          type: string
+          required: true
+          description: The name as it shows in the MapRun app, for example Tostock 60 minute score.
+        - name: type
+          label: Type
+          type: select
+          options:
+            values:
+            - Score
+            - Scatter
+            - Linear
+          description: Score and scatter courses can be done in any order. Linear courses are done in order.
+        - name: time
+          label: Time limit in minutes (score courses)
+          type: number
+          description: For example 60. Leave empty if there is no time limit.
+        - name: controls
+          label: Number of controls
+          type: number
+        - name: length
+          label: Length in km
+          type: number
+          description: For example 4.5. Leave empty for score courses with no set length.
+        - name: mapRunRef
+          label: Reference on the MapRun app
+          type: string
+          description: The event name or code people search for in the app, and any folder it sits in.
+        - name: dateAdded
+          label: Date added
+          type: date
+          options:
+            format: yyyy-MM-dd
+        - name: expiry
+          label: Expiry date on the MapRun app
+          type: date
+          options:
+            format: yyyy-MM-dd
+          description: The last day the course works in the MapRun app. It is hidden from the site after this date.
+        - name: mapUrl
+          label: Map download link (optional)
+          type: string
+          description: The web address of the map PDF or image, or the page it is on.
+        - name: results
+          label: Results link (optional)
+          type: string
+          description: A link to the results for this course on the MapRun site.
       - name: notes
         label: Notes (optional)
         type: rich-text
         options:
           format: html
-        description: Parking, terrain, anything people should know.
+        description: Parking, terrain, anything people should know about this place.
       - name: oldUrls
         label: Old web addresses (optional)
         type: string
         list: true
-        description: "Addresses of this course on the old website, so old links still arrive here. Type just the part after suffoc.co.uk, for example content/aldeburgh-60-min-score-course. One per line."
+        description: "Addresses of this place on the old website, so old links still arrive here. Type just the part after suffoc.co.uk, for example content/tostock-60-minute-score. One per line."
     - name: maprun
       label: MapRun
       type: file
