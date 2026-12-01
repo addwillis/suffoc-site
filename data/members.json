@@ -97,12 +97,6 @@
       "junior": false,
       "gender": "M",
       "yob": 1962,
-      "roles": [
-        {
-          "role": "Coach",
-          "email": "coach_clive"
-        }
-      ],
       "photo": "/images/people/Clive Wilkinson.png",
       "id": "clive-wilkinson"
     },
