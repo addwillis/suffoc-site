@@ -66,6 +66,24 @@
       "id": "claydon-and-blakenham"
     },
     {
+      "name": "Elmswell",
+      "parking": "Blackbourne Community Centre\nBlackbourne Road\nElmswell\nIP30 9UH",
+      "startPin": "52.239594,0.918795",
+      "courses": [
+        {
+          "name": "Long",
+          "type": "Linear",
+          "controls": 11,
+          "length": 5.3,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Long",
+          "dateAdded": "2021-01-01",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Long_Course.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Long%2520PXAC.csv"
+        }
+      ],
+      "id": "elmswell"
+    },
+    {
       "name": "Tostock",
       "parking": "Tostock Village Hall\nNorton Road\nTostock\nIP30 9NZ",
       "courses": [
