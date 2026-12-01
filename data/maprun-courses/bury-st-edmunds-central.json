@@ -1,6 +1,7 @@
 {
   "name": "Bury St Edmunds Central",
-  "postcode": "IP33 1XP",
+  "parking": "Rams Meadow Car Park \nCotton Lane\nBury St Edmunds",
+  "postcode": "IP33 1XT",
   "lat": 52.245969,
   "lon": 0.718614,
   "courses": [
