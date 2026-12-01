@@ -511,12 +511,7 @@
     },
     {
       "name": "Will Harrison",
-      "roles": [
-        {
-          "role": "Coach",
-          "email": "coach_will"
-        }
-      ],
+      "junior": false,
       "photo": "/images/people/will-harrison.jpg",
       "id": "will-harrison"
     },
