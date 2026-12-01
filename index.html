@@ -401,7 +401,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 237';
+const BUILD = 'build 238';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -528,7 +528,7 @@ function mrList(){
   return `<ul class="alist mrlist">${out}</ul>`;
 }
 function mrcCourseLine(c){
-  const t = String(c.type || '').trim(), mins = c.time ? c.time + ' minute' : '', len = c.length ? c.length + ' km' : '', ctl = c.controls ? c.controls + ' controls' : '';
+  const t = String(c.type || '').trim(), mins = c.time ? c.time + ' min' : '', len = c.length ? c.length + ' km' : '', ctl = c.controls ? c.controls + ' controls' : '';
   return [mins && t ? mins + ' ' + t.toLowerCase() : (t || mins), ctl, len].filter(Boolean).join(' · ');
 }
 function loadMembers(list){
