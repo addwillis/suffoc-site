@@ -211,6 +211,7 @@ dl.facts dd a:hover{color:var(--sky)}
 .lightbox{position:fixed;inset:0;z-index:1000;background:rgba(10,20,40,.88);display:flex;align-items:center;justify-content:center;padding:1.5rem;cursor:zoom-out}
 .lightbox img{max-width:100%;max-height:100%;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 @media(max-width:600px){.pageintro .introimg{float:none;width:100%;margin:0 0 1em}}
+@media(max-width:640px){.mrtable thead{display:none}.mrtable,.mrtable tbody,.mrtable tr,.mrtable td{display:block;width:100%}.mrtable tr{padding:.7rem 0;border-top:1px solid var(--line,#d8dde6)}.mrtable tr:first-child{border-top:0}.mrtable td{border:0;padding:.15rem 0}.mrtable td:empty{display:none}.mrtable td::before{content:attr(data-label)": ";color:var(--muted,#5b6472)}.mrtable td[data-label=Course]::before,.mrtable td[data-label=Map]::before{content:""}.mrtable td[data-label=Course]{font-size:1.05rem}.mrtable td[data-label=Map]{margin-top:.4rem}}
 .mrc{list-style:none;padding:0;margin:.8rem 0 0}.mrc li{padding:.9rem 0;border-top:1px solid var(--line,#d8dde6)}.mrc li:first-child{border-top:0;padding-top:0}.mrc h4{margin:0 0 .2rem;font-size:1.05rem}.mrc .meta{color:var(--muted,#5b6472)}.mrc .links{margin-top:.6rem}.mrc .ref,.mrc .exp{font-size:.9rem;margin:.4rem 0 0}
 .maprun{width:100%;height:640px;border:1px solid var(--line,#d8dde6);border-radius:12px;margin-top:1rem;background:#fff}
 .prose p{margin:0 0 1em}
@@ -398,7 +399,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 231';
+const BUILD = 'build 233';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1359,9 +1360,11 @@ function maprunPlacePage(id){
   const has = v => String(v == null ? '' : v).replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim();
   const pin = isFinite(p.lat) && isFinite(p.lon), q = pin ? p.lat + ',' + p.lon : '';
   const exp = c => { if (!c.expiry) return ''; const d = parseDate(String(c.expiry).slice(0, 10)); return '<p class="exp muted">Works in the MapRun app until ' + esc(fmtLong.format(d)) + '.</p>'; };
-  const courseRow = c => `<li><h4>${esc(c.name || p.name)}</h4><div class="meta">${esc(mrcCourseLine(c))}</div>
-      ${c.mapRunRef ? `<p class="ref">In the app: <strong>${esc(c.mapRunRef)}</strong></p>` : ''}
-      ${c.mapUrl ? `<div class="links"><a class="btn small gold" href="${esc(c.mapUrl)}" ${ext}>Download the map</a></div>` : ''}</li>`;
+  const typeLbl = c => { const t = String(c.type || '').trim(); return t ? (/course$/i.test(t) ? t : t + ' Course') : ''; };
+  const anyOf = k => p.courses.some(c => has(c[k]));
+  const multi = p.courses.length > 1;
+  const courseRow = c => `<tr>${multi ? `<td data-label="Course"><strong>${esc(c.name || p.name)}</strong></td>` : ''}<td data-label="Type">${esc(typeLbl(c))}</td>${anyOf('time') ? `<td data-label="Time">${c.time ? esc(c.time) + ' min' : ''}</td>` : ''}${anyOf('controls') ? `<td data-label="Controls">${esc(c.controls || '')}</td>` : ''}${anyOf('length') ? `<td data-label="Length">${c.length ? esc(c.length) + ' km' : ''}</td>` : ''}${anyOf('mapRunRef') ? `<td data-label="In the app">${esc(c.mapRunRef || '')}</td>` : ''}${anyOf('mapUrl') ? `<td data-label="Map">${c.mapUrl ? `<a class="btn small gold" href="${esc(c.mapUrl)}" ${ext}>Download the map</a>` : ''}</td>` : ''}</tr>`;
+  const coursesTable = `<div class="cwrap"><table class="ctable mrtable"><thead><tr>${multi ? '<th>Course</th>' : ''}<th>Type</th>${anyOf('time') ? '<th>Time</th>' : ''}${anyOf('controls') ? '<th>Controls</th>' : ''}${anyOf('length') ? '<th>Length</th>' : ''}${anyOf('mapRunRef') ? '<th>In the app</th>' : ''}${anyOf('mapUrl') ? '<th>Map</th>' : ''}</tr></thead><tbody>${p.courses.map(courseRow).join('')}</tbody></table></div>`;
   const withRes = p.courses.filter(c => c.results);
   return `<section class="pagehead"><div class="wrap">
       <a class="back" href="#maprun">&larr; Back to MapRun</a>
@@ -1373,7 +1376,7 @@ function maprunPlacePage(id){
         ${withRes.length ? `<section class="card"><h3>${ct('results', 'Results')}</h3><div class="links" style="margin-top:.8rem">${withRes.map(c => `<a class="btn small gold" href="${esc(c.results)}" ${ext}>${esc(withRes.length > 1 ? (c.name || p.name) : 'View results')}</a>`).join('')}</div></section>` : ''}
       </aside>
       <div class="stack">
-        <section class="card"><h3>${ct('courses', p.courses.length > 1 ? 'Courses' : 'Course')}</h3><ul class="mrc">${p.courses.map(courseRow).join('')}</ul></section>
+        <section class="card"><h3>${ct('courses', p.courses.length > 1 ? 'Courses' : 'Course')}</h3>${coursesTable}</section>
         ${has(p.notes) ? `<section class="card"><h3>${ct('docs', 'Getting There and Notes')}</h3><div class="prose" style="margin-top:.6rem">${richHTML(p.notes)}</div></section>` : ''}
         ${(pin || p.postcode) ? `<section class="card"><h3>${ct('newcomers', 'Location')}</h3>
           ${p.postcode ? `<p style="margin:.6rem 0">${esc(p.postcode)}</p>` : ''}
