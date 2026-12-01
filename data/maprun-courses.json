@@ -132,24 +132,27 @@
     {
       "name": "Tostock",
       "parking": "Tostock Village Hall\nNorton Road\nTostock\nIP30 9NZ",
+      "startPin": "52.236895, 0.860682",
       "courses": [
         {
-          "name": "Tostock Short",
+          "name": "Short",
           "type": "Score Course",
           "time": 45,
           "controls": 11,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Short PXAS ScoreV45",
           "dateAdded": "2021-01-17",
+          "expiry": "2026-12-01",
           "mapUrl": "https://www.suffoc.co.uk/MapRun/Tostock_Short_45_Minute_Score.pdf",
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=ScoreResults_Tostock%2520Short%2520PXAS%2520ScoreV45.csv"
         },
         {
-          "name": "Tostock Long",
+          "name": "Long",
           "type": "Score Course",
           "time": 60,
           "controls": 14,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Long PXAS ScoreV60",
           "dateAdded": "2021-01-17",
+          "expiry": "2026-12-01",
           "mapUrl": "https://www.suffoc.co.uk/MapRun/Tostock_Long_60_Minute_Score.pdf",
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?days=&act=fileToSplitsBrowser&eventName=ScoreResults_Tostock%2520Long%2520PXAS%2520ScoreV60.csv"
         }
@@ -158,7 +161,6 @@
         "https://www.suffoc.co.uk/content/tostock-45-minute-score-course",
         "https://www.suffoc.co.uk/content/tostock-60-minute-score-course"
       ],
-      "startPin": "52.236895, 0.860682",
       "id": "tostock"
     }
   ]
