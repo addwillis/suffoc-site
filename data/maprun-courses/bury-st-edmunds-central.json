@@ -1,8 +1,6 @@
 {
   "name": "Bury St Edmunds Central",
   "parking": "Rams Meadow Car Park \nCotton Lane\nBury St Edmunds\nIP33 1XT",
-  "lat": 52.245969,
-  "lon": 0.718614,
   "courses": [
     {
       "name": "Bury St Edmunds Central",
@@ -18,5 +16,6 @@
   ],
   "oldUrls": [
     "https://www.suffoc.co.uk/bury-st-edmunds-central-60-minute-score-course#"
-  ]
+  ],
+  "startPin": "52.245969, 0.718614"
 }

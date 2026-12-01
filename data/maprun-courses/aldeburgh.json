@@ -1,8 +1,6 @@
 {
   "name": "Aldeburgh",
   "parking": "King's Field Car Park \nVictoria Road\nAldeburgh\nIP15 5HY",
-  "lat": 52.155482,
-  "lon": 1.592084,
   "courses": [
     {
       "name": "Aldeburgh",
@@ -18,5 +16,6 @@
   ],
   "oldUrls": [
     "https://www.suffoc.co.uk/content/aldeburgh-60-minute-score-course#"
-  ]
+  ],
+  "startPin": "52.155482, 1.592084"
 }

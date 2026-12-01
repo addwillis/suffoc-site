@@ -1,8 +1,6 @@
 {
   "name": "Claydon and Blakenham",
   "parking": "Great Blakenham Village Hall\nMill Lane\nGreat Blakenham\nIP60NJ",
-  "lat": 52.114474,
-  "lon": 1.094631,
   "courses": [
     {
       "name": "Claydon and Blakenham",
@@ -17,5 +15,6 @@
   ],
   "oldUrls": [
     "https://www.suffoc.co.uk/content/claydon-blakenham-60-minute-score-course#"
-  ]
+  ],
+  "startPin": "52.114474, 1.094631"
 }

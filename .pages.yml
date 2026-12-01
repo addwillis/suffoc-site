@@ -1159,22 +1159,18 @@ content:
         label: Parking address (optional)
         type: text
         description: Full address of the parking including the postcode, for example "Layby on Church Road, Tostock, IP30 9NX". The Directions button uses this unless you add a parking pin below.
-      - name: startInfo
-        label: Start location (optional)
-        type: string
-        description: One or two lines on where the start is, for example "Kings Field, at the Start/Finish control south of the tree". Shown above the map.
       - name: parkingPin
         label: Parking pin (optional)
         type: string
         description: For an exact spot. In Google Maps press and hold on the parking, tap the coordinates at the top to copy, and paste here, for example 52.2105, 0.9061. The Directions button then goes to this exact spot.
-      - name: lat
-        label: Start latitude (optional)
-        type: number
-        description: Used for the pin on the MapRun map, for example 52.0221.
-      - name: lon
-        label: Start longitude (optional)
-        type: number
-        description: For example 1.1867.
+      - name: startInfo
+        label: Start location (optional)
+        type: string
+        description: One or two lines on where the start is, for example "Kings Field, at the Start/Finish control south of the tree". Shown above the map.
+      - name: startPin
+        label: Start pin (optional)
+        type: string
+        description: The exact start. In Google Maps press and hold on the start, tap the coordinates at the top to copy, and paste here, for example 52.2369, 0.8607. This puts the pin on the map.
       - name: courses
         label: Courses at this place
         type: object

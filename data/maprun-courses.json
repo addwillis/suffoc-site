@@ -3,8 +3,6 @@
     {
       "name": "Aldeburgh",
       "parking": "King's Field Car Park \nVictoria Road\nAldeburgh\nIP15 5HY",
-      "lat": 52.155482,
-      "lon": 1.592084,
       "courses": [
         {
           "name": "Aldeburgh",
@@ -21,13 +19,12 @@
       "oldUrls": [
         "https://www.suffoc.co.uk/content/aldeburgh-60-minute-score-course#"
       ],
+      "startPin": "52.155482, 1.592084",
       "id": "aldeburgh"
     },
     {
       "name": "Bury St Edmunds Central",
       "parking": "Rams Meadow Car Park \nCotton Lane\nBury St Edmunds\nIP33 1XT",
-      "lat": 52.245969,
-      "lon": 0.718614,
       "courses": [
         {
           "name": "Bury St Edmunds Central",
@@ -44,13 +41,12 @@
       "oldUrls": [
         "https://www.suffoc.co.uk/bury-st-edmunds-central-60-minute-score-course#"
       ],
+      "startPin": "52.245969, 0.718614",
       "id": "bury-st-edmunds-central"
     },
     {
       "name": "Claydon and Blakenham",
       "parking": "Great Blakenham Village Hall\nMill Lane\nGreat Blakenham\nIP60NJ",
-      "lat": 52.114474,
-      "lon": 1.094631,
       "courses": [
         {
           "name": "Claydon and Blakenham",
@@ -66,13 +62,12 @@
       "oldUrls": [
         "https://www.suffoc.co.uk/content/claydon-blakenham-60-minute-score-course#"
       ],
+      "startPin": "52.114474, 1.094631",
       "id": "claydon-and-blakenham"
     },
     {
       "name": "Tostock",
       "parking": "Tostock Village Hall\nNorton Road\nTostock\nIP30 9NZ",
-      "lat": 52.236895,
-      "lon": 0.860682,
       "courses": [
         {
           "name": "Tostock Short",
@@ -99,6 +94,7 @@
         "https://www.suffoc.co.uk/content/tostock-45-minute-score-course",
         "https://www.suffoc.co.uk/content/tostock-60-minute-score-course"
       ],
+      "startPin": "52.236895, 0.860682",
       "id": "tostock"
     }
   ]
