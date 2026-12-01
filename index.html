@@ -401,7 +401,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 249';
+const BUILD = 'build 250';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -857,17 +857,33 @@ function initPermMaps(){
       map.attributionControl.setPrefix(false);
       L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom:19,
         attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' }).addTo(map);
-      const pts = [];
+      const pts = [], chips = [];
       items.forEach(p => {
         if (!isFinite(p.lat) || !isFinite(p.lon)) return;
-        const icon = L.divIcon({ className:'', html:'<div class="ctl"><span class="ring"></span></div>', iconSize:[30,30], iconAnchor:[15,15], popupAnchor:[0,-16] });
-        const pop = all ? '<a href="' + hrefp + esc(p.id) + '"><strong>' + esc(p.name) + '</strong></a>' : '<strong>' + esc(p.name) + '</strong>';
-        L.marker([p.lat, p.lon], { icon:icon, title:p.name }).addTo(map).bindPopup(pop);
+        const lines = mr ? p.courses.map(c => (p.courses.length > 1 && c.name ? '<b>' + esc(c.name) + '</b> ' : '') + esc(mrcCourseLine(c))).join('<br>') : '';
+        const see = '<a href="' + hrefp + esc(p.id) + '">See course details</a>';
+        const full = all ? '<a href="' + hrefp + esc(p.id) + '"><strong>' + esc(p.name) + '</strong></a>' + (lines ? '<br>' + lines : '') : '<strong>' + esc(p.name) + '</strong>';
+        const icon = mr
+          ? L.divIcon({ className:'', html:'<span class="lpin"></span>', iconSize:[22,22], iconAnchor:[11,11], popupAnchor:[0,-12] })
+          : L.divIcon({ className:'', html:'<div class="ctl"><span class="ring"></span></div>', iconSize:[30,30], iconAnchor:[15,15], popupAnchor:[0,-16] });
+        const mk = L.marker([p.lat, p.lon], { icon:icon, title:p.name }).addTo(map).bindPopup(full);
+        if (mr && all) chips.push({ mk:mk, a:p, n:p.courses.length, full:full, short:(lines ? lines + '<br>' : '') + see });
         pts.push([p.lat, p.lon]);
       });
+      /* MapRun map: same name labels as the Mapped areas map; labels that would overlap turn into dots until you zoom in. */
+      const layoutChips = () => {
+        const placed = [];
+        chips.slice().sort((x, y) => y.n - x.n || String(x.a.name).localeCompare(String(y.a.name))).forEach(c => {
+          const p = map.latLngToContainerPoint([c.a.lat, c.a.lon]), w = Math.round(String(c.a.name).length * 7.4 + 28), r = { x1:p.x - w / 2 - 4, x2:p.x + w / 2 + 4, y1:p.y - 38, y2:p.y + 2 };
+          const hit = placed.some(q => r.x1 < q.x2 && r.x2 > q.x1 && r.y1 < q.y2 && r.y2 > q.y1);
+          if (!hit) { placed.push(r); c.mk.setIcon(L.divIcon({ className:'', html:'<div class="achip" style="width:' + w + 'px">' + esc(c.a.name) + '</div>', iconSize:[w, 38], iconAnchor:[w / 2, 38], popupAnchor:[0, -38] })); c.mk.setZIndexOffset(500); c.mk.setPopupContent(c.short); }
+          else { c.mk.setIcon(L.divIcon({ className:'', html:'<span class="adot"></span>', iconSize:[16, 16], iconAnchor:[8, 8], popupAnchor:[0, -9] })); c.mk.setZIndexOffset(0); c.mk.setPopupContent(c.full); }
+        });
+      };
       if (all && pts.length > 1) map.fitBounds(pts, { padding:[40,40], maxZoom:12 });
       else if (pts.length) map.setView(pts[0], all ? 11 : 16);
       else map.setView([52.2, 1.0], 9);
+      if (chips.length) { layoutChips(); map.on('zoomend', layoutChips); }
       LMAPS.push(map);
     } catch (err) { el.innerHTML = fallback; }
   });
