@@ -77,9 +77,23 @@
           "length": 5.3,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Long",
           "dateAdded": "2021-01-01",
+          "expiry": "2026-12-01",
           "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Long_Course.pdf",
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Long%2520PXAC.csv"
+        },
+        {
+          "name": "Short",
+          "type": "Linear",
+          "controls": 9,
+          "length": 3.8,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Short",
+          "dateAdded": "2021-01-01",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Short_Course.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Short%2520PXAC%2520.csv"
         }
+      ],
+      "oldUrls": [
+        "https://www.suffoc.co.uk/content/elmswell-2021-short-course"
       ],
       "id": "elmswell"
     },
