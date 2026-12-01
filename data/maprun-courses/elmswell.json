@@ -29,9 +29,10 @@
       "name": "5k",
       "type": "Run Route",
       "controls": 16,
-      "length": 4,
+      "length": 5,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 5km run PXASV",
       "dateAdded": "2020-10-10",
+      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_5km_Route.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25205km%2520run%2520PXASV.csv"
     }
