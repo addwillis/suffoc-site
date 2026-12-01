@@ -130,6 +130,27 @@
       "id": "elmswell"
     },
     {
+      "name": "Great Cornard",
+      "parking": "The Stevenson Centre\nStevenson Approach\nGreat Cornard\nCO10 0WD",
+      "startPin": "52.029603,0.747746",
+      "courses": [
+        {
+          "name": "Score",
+          "type": "Score Course",
+          "time": 60,
+          "controls": 18,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Great Cornar start anywhere PXAS ScoreV60",
+          "dateAdded": "2021-01-01",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Gt_Cornard_2021_Score_Course.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?days=&act=fileToSplitsBrowser&eventName=ScoreResults_Great%2520Cornard%2520start%2520anywhere%2520PXAS%2520ScoreV60.csv"
+        }
+      ],
+      "oldUrls": [
+        "https://www.suffoc.co.uk/content/great-cornard-60-minute-score-course#"
+      ],
+      "id": "great-cornard"
+    },
+    {
       "name": "Tostock",
       "parking": "Tostock Village Hall\nNorton Road\nTostock\nIP30 9NZ",
       "startPin": "52.236895, 0.860682",
