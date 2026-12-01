@@ -211,6 +211,7 @@ dl.facts dd a:hover{color:var(--sky)}
 .lightbox{position:fixed;inset:0;z-index:1000;background:rgba(10,20,40,.88);display:flex;align-items:center;justify-content:center;padding:1.5rem;cursor:zoom-out}
 .lightbox img{max-width:100%;max-height:100%;border-radius:8px;box-shadow:0 10px 40px rgba(0,0,0,.5)}
 @media(max-width:600px){.pageintro .introimg{float:none;width:100%;margin:0 0 1em}}
+.mrc{list-style:none;padding:0;margin:.8rem 0 0}.mrc li{padding:.9rem 0;border-top:1px solid var(--line,#d8dde6)}.mrc li:first-child{border-top:0;padding-top:0}.mrc h4{margin:0 0 .2rem;font-size:1.05rem}.mrc .meta{color:var(--muted,#5b6472)}.mrc .links{margin-top:.6rem}.mrc .ref,.mrc .exp{font-size:.9rem;margin:.4rem 0 0}
 .maprun{width:100%;height:640px;border:1px solid var(--line,#d8dde6);border-radius:12px;margin-top:1rem;background:#fff}
 .prose p{margin:0 0 1em}
 .prose table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:0 0 1.2em;font-size:.95rem}
@@ -397,7 +398,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 227';
+const BUILD = 'build 228';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -501,6 +502,20 @@ function loadPermanent(list){
     if (!isFinite(lat) || !isFinite(lon)) { const g = gridToLatLon(p.gridRef); lat = g ? g.lat : NaN; lon = g ? g.lon : NaN; }
     return Object.assign({}, p, { id: p.id || tagSlug(p.name), lat: lat, lon: lon, courses: Array.isArray(p.courses) ? p.courses : [] });
   }).sort((a, b) => String(a.name).localeCompare(String(b.name)));
+}
+/* MapRun places: each has several courses; a course drops off the site after its expiry date, and a place with no live courses is hidden. */
+let MRC = [];
+function loadMaprunCourses(list){
+  const today = new Date(); today.setHours(0, 0, 0, 0);
+  MRC = list.filter(p => p && p.name).map(p => {
+    const all = Array.isArray(p.courses) ? p.courses.filter(c => c && (c.name || c.mapRunRef)) : [];
+    const live = all.filter(c => !c.expiry || parseDate(String(c.expiry).slice(0, 10)) >= today);
+    return Object.assign({}, p, { id: p.id || tagSlug(p.name), lat: parseFloat(p.lat), lon: parseFloat(p.lon), courses: live });
+  }).filter(p => p.courses.length).sort((a, b) => String(a.name).localeCompare(String(b.name)));
+}
+function mrcCourseLine(c){
+  const t = String(c.type || '').trim(), mins = c.time ? c.time + ' minute' : '', len = c.length ? c.length + ' km' : '', ctl = c.controls ? c.controls + ' controls' : '';
+  return [mins && t ? mins + ' ' + t.toLowerCase() : (t || mins), ctl, len].filter(Boolean).join(' · ');
 }
 function loadMembers(list){
   MEMBERS = {};
@@ -814,11 +829,11 @@ let LMAPS = [];
 /* Maps for the permanent orienteering courses: one with every course, or a single pin on a course's own page. */
 function initPermMaps(){
   if (!window.L) return;
-  document.querySelectorAll('.leafmap[data-map^="perm"]').forEach(el => {
+  document.querySelectorAll('.leafmap[data-map^="perm"], .leafmap[data-map^="mr"]').forEach(el => {
     const fallback = el.innerHTML;
     try {
-      const key = el.dataset.map, all = key === 'perm-all';
-      const items = all ? PERM : PERM.filter(p => p.id === key.slice(5));
+      const key = el.dataset.map, mr = key.indexOf('mr') === 0, all = /-all$/.test(key), src = mr ? MRC : PERM, hrefp = mr ? '#maprunplace-' : '#permanent-';
+      const items = all ? src : src.filter(p => p.id === key.slice(mr ? 3 : 5));
       el.innerHTML = '';
       const map = L.map(el, { scrollWheelZoom:true });
       map.attributionControl.setPrefix(false);
@@ -828,7 +843,7 @@ function initPermMaps(){
       items.forEach(p => {
         if (!isFinite(p.lat) || !isFinite(p.lon)) return;
         const icon = L.divIcon({ className:'', html:'<div class="ctl"><span class="ring"></span></div>', iconSize:[30,30], iconAnchor:[15,15], popupAnchor:[0,-16] });
-        const pop = all ? '<a href="#permanent-' + esc(p.id) + '"><strong>' + esc(p.name) + '</strong></a>' : '<strong>' + esc(p.name) + '</strong>';
+        const pop = all ? '<a href="' + hrefp + esc(p.id) + '"><strong>' + esc(p.name) + '</strong></a>' : '<strong>' + esc(p.name) + '</strong>';
         L.marker([p.lat, p.lon], { icon:icon, title:p.name }).addTo(map).bindPopup(pop);
         pts.push([p.lat, p.lon]);
       });
@@ -888,7 +903,7 @@ function initMaps(){
   if (!window.L) return;
   const up = new Set(upcoming().map(e => e.area));
   document.querySelectorAll('.leafmap').forEach(el => {
-    if (/^perm/.test(el.dataset.map || '')) return;  /* permanent courses are drawn by initPermMaps */
+    if (/^(perm|mr)/.test(el.dataset.map || '')) return;  /* permanent courses are drawn by initPermMaps */
     const fallback = el.innerHTML;
     try {
       const key = el.dataset.map;
@@ -1067,9 +1082,11 @@ const VIEWS = {
     <div class="wrap"><section class="section">
       <a class="back" href="#anytime">&larr; Back to Anytime O</a>
       <div class="grid" style="margin-top:1rem"><a class="tile" href="#maprunnew"><h3>${ct('about', 'New to MapRun?')}</h3><p>${esc(subOf('maprunnew', 'Everything you need for your first course.'))}</p></a></div>
-      <h2 style="margin-top:1.8rem;font-size:1.3rem">${ct('mapped', 'Course Locations')}</h2>
+      ${MRC.length ? `<h2 style="margin-top:1.8rem;font-size:1.3rem">${ct('mapped', 'Course Locations')}</h2>
+        ${MRC.some(p => isFinite(p.lat) && isFinite(p.lon)) ? `<div class="map" style="margin-top:.8rem"><div class="leafmap" data-map="mr-all">${FALLBACK_NOTE}</div></div>` : ''}
+        <div class="grid" style="margin-top:1.2rem">${MRC.map(p => `<a class="tile" href="#maprunplace-${esc(p.id)}"><h3>${esc(p.name)}</h3>${p.courses.map(c => `<p>${esc(c.name && p.courses.length > 1 ? c.name + ': ' : '')}${esc(mrcCourseLine(c))}</p>`).join('')}</a>`).join('')}</div>` : `<h2 style="margin-top:1.8rem;font-size:1.3rem">${ct('mapped', 'Course Locations')}</h2>
       <iframe class="maprun" title="MapRun.uk events for SUFFOC" src="https://maprun.uk/?club=suffoc&embed=y" loading="lazy"></iframe>
-      <p class="muted" style="margin-top:.8rem">Courses from <a href="https://maprun.uk/?club=suffoc" target="_blank" rel="noopener">MapRun.uk</a>. Not showing? Open it there directly.</p>
+      <p class="muted" style="margin-top:.8rem">Courses from <a href="https://maprun.uk/?club=suffoc" target="_blank" rel="noopener">MapRun.uk</a>. Not showing? Open it there directly.</p>`}
     </section></div>`;
   },
   maprunnew(){
@@ -1337,6 +1354,37 @@ function permanentPage(id){
       </div>
     </div></div>`;
 }
+function maprunPlacePage(id){
+  const p = MRC.find(x => x.id === id);
+  if (!p) return VIEWS.maprun();
+  const ak = areaKey(p.area), an = ak ? AREAS[ak].name : (p.area || '');
+  const has = v => String(v == null ? '' : v).replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim();
+  const pin = isFinite(p.lat) && isFinite(p.lon), q = pin ? p.lat + ',' + p.lon : '';
+  const exp = c => { if (!c.expiry) return ''; const d = parseDate(String(c.expiry).slice(0, 10)); return '<p class="exp muted">Works in the MapRun app until ' + esc(fmtLong.format(d)) + '.</p>'; };
+  const courseRow = c => `<li><h4>${esc(c.name || p.name)}</h4><div class="meta">${esc(mrcCourseLine(c))}</div>
+      ${c.mapRunRef ? `<p class="ref">In the app: <strong>${esc(c.mapRunRef)}</strong></p>` : ''}
+      ${(c.mapUrl || c.results) ? `<div class="links">${c.mapUrl ? `<a class="btn small gold" href="${esc(c.mapUrl)}" ${ext}>Download the map</a>` : ''}${c.results ? `<a class="btn small line" href="${esc(c.results)}" ${ext}>Results</a>` : ''}</div>` : ''}
+      ${exp(c)}</li>`;
+  return `<section class="pagehead"><div class="wrap">
+      <a class="back" href="#maprun">&larr; Back to MapRun</a>
+      <h1 class="event-title">${esc(p.name)}</h1>
+      ${an ? `<p class="lead">${ak && !AREAS[ak].auto ? `<a href="#area-${esc(ak)}">${esc(an)}</a>` : esc(an)}</p>` : ''}
+    </div></section>
+    <div class="wrap"><div class="detail-grid">
+      <aside class="stack">
+        <section class="card"><h3>${ct('courses', p.courses.length > 1 ? 'Courses' : 'Course')}</h3><ul class="mrc">${p.courses.map(courseRow).join('')}</ul></section>
+      </aside>
+      <div class="stack">
+        ${has(p.notes) ? `<section class="card"><h3>${ct('docs', 'Getting There and Notes')}</h3><div class="prose" style="margin-top:.6rem">${richHTML(p.notes)}</div></section>` : ''}
+        ${(pin || p.postcode) ? `<section class="card"><h3>${ct('newcomers', 'Location')}</h3>
+          ${p.postcode ? `<p style="margin:.6rem 0">${esc(p.postcode)}</p>` : ''}
+          ${pin ? `<div class="links" style="margin-bottom:1rem"><a class="btn small gold" href="https://www.google.com/maps/search/?api=1&query=${q}" ${ext}>Open in Google Maps</a>
+            <a class="btn small line" href="https://www.openstreetmap.org/?mlat=${p.lat}&mlon=${p.lon}#map=16/${p.lat}/${p.lon}" ${ext}>OpenStreetMap</a></div>
+            <div class="map"><div class="leafmap single" data-map="mr:${esc(p.id)}">${FALLBACK_NOTE}</div></div>` : ''}
+        </section>` : ''}
+      </div>
+    </div></div>`;
+}
 function eventPage(id){
   const e = EVENTS.find(x => x.id === id && x.detail);
   if (!e) return VIEWS.events();
@@ -1601,7 +1649,7 @@ const view = document.getElementById('view');
 const nav = document.getElementById('nav');
 const menuBtn = document.getElementById('menuBtn');
 /* Clean URLs. Internally pages are still named like 'event-tunstall'; these turn that into /events/tunstall and back. */
-const isRoute = n => n === 'home' || !!VIEWS[n] || /^(club|person|tag|area|news|event|comments|permanent|otherclub)-./.test(n);
+const isRoute = n => n === 'home' || !!VIEWS[n] || /^(club|person|tag|area|news|event|comments|permanent|otherclub|maprunplace)-./.test(n);
 function nameToPath(n){
   let m;
   if (!n || n === 'home') return '';
@@ -1611,6 +1659,7 @@ function nameToPath(n){
   if ((m = n.match(/^otherclub-(.+)$/))) return 'clubs/' + m[1];
   if ((m = n.match(/^event-(.+)$/))) return 'events/' + m[1];
   if ((m = n.match(/^permanent-(.+)$/))) return 'permanent/' + m[1];
+  if ((m = n.match(/^maprunplace-(.+)$/))) return 'maprun/' + m[1];
   if ((m = n.match(/^comments-(.+)$/))) return 'events/' + m[1] + '/comments';
   if ((m = n.match(/^area-(.+)$/))) return 'areas/' + m[1];
   if ((m = n.match(/^news-(.+)$/))) return 'news/' + m[1];
@@ -1632,6 +1681,7 @@ function pathToName(p){
   if (s[0] === 'people' && s.length > 1) return 'person-' + rest;
   if (s[0] === 'permanent' && s.length > 1) return 'permanent-' + rest;
   if (s[0] === 'maprun' && s[1] === 'new') return 'maprunnew';
+  if (s[0] === 'maprun' && s.length > 1) return 'maprunplace-' + rest;
   if (s[0] === 'clubs') return s.length > 1 ? 'otherclub-' + rest : 'otherclubs';
   return s[0];
 }
@@ -1765,6 +1815,7 @@ function route(){
   else if (h.startsWith('area-')) { key = 'events'; html = areaPage(h.slice(5)); }
   else if (h.startsWith('news-')) { key = 'news'; html = newsPage(h.slice(5)); }
   else if (h.startsWith('permanent-')) { key = 'anytime'; html = permanentPage(h.slice(10)); }
+  else if (h.startsWith('maprunplace-')) { key = 'anytime'; html = maprunPlacePage(h.slice(12)); }
   else if (h.startsWith('comments-')) { key = 'results'; html = commentsPage(h.slice(9)); }
   else if (h.startsWith('event-')) { key = 'events'; html = eventPage(h.slice(6)); }
   else if (VIEWS[h]) { key = h === 'otherclubs' ? 'club' : h === 'mapped' ? 'events' : ((h === 'permanent' || h === 'maprun' || h === 'maprunnew') ? 'anytime' : h); html = introText(h, VIEWS[h]()); }
@@ -1803,8 +1854,9 @@ Promise.all([
   fetch('data/privacy.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/roles.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/series.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-  fetch('data/redirects.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd]) => { REDIRECTS = (rd && rd.redirects) || {}; ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
+  fetch('data/redirects.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  fetch('data/maprun-courses.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd, mc]) => { REDIRECTS = (rd && rd.redirects) || {}; loadMaprunCourses(asList(mc)); ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
   .catch(err => { status('FAILED: ' + err.message); view.innerHTML = '<div class="wrap"><div class="empty">Could not load the event data: ' + esc(err.message) + '</div></div>'; });
 </script>
 </body>

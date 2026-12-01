@@ -1,3 +1,6 @@
 {
-  "redirects": {}
+  "redirects": {
+    "content/tostock-45-minute-score-course": "maprun/tostock",
+    "content/tostock-60-minute-score-course": "maprun/tostock"
+  }
 }

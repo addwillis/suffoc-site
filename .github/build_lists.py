@@ -26,7 +26,7 @@ def norm_old(u):
     u = re.split(r'[?#]', u)[0]
     return u.strip('/').lower()
 redirects = {}
-for kind, folder in (('events', 'events'), ('news', 'news'), ('areas', 'areas'), ('permanent', 'permanent')):
+for kind, folder in (('events', 'events'), ('news', 'news'), ('areas', 'areas'), ('permanent', 'permanent'), ('maprun', 'maprun-courses')):
     for it in lists[folder]:
         olds = it.get('oldUrls') or []
         if isinstance(olds, str): olds = [olds]
