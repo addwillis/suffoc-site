@@ -51,8 +51,9 @@ content:
       - name: eventType
         label: Event type (optional)
         type: select
-        description: What kind of event this is, for example MapRun or AGM. To change the list, use Event types in the menu.
+        description: What kind of event this is, for example MapRun or AGM. You can pick more than one. To change the list, use Event types in the menu.
         options:
+          multiple: true
           values:
           # BEGIN eventtypes
           - "MapRun"
@@ -756,6 +757,11 @@ content:
           - name: url
             label: Web address
             type: string
+      - name: oldUrls
+        label: Old web addresses (optional)
+        type: string
+        list: true
+        description: "Addresses of this page on the old website, so old links still arrive here. Type just the part after suffoc.co.uk, for example content/aldeburgh-60-min-score-course. One per line."
     - name: levels
       label: Event Levels
       type: collection
@@ -864,6 +870,11 @@ content:
         label: Longitude (optional)
         type: number
         description: Only needed if there is no grid reference.
+      - name: oldUrls
+        label: Old web addresses (optional)
+        type: string
+        list: true
+        description: "Addresses of this page on the old website, so old links still arrive here. Type just the part after suffoc.co.uk, for example content/aldeburgh-60-min-score-course. One per line."
     - name: towns
       label: Towns and Regions
       type: collection
@@ -965,6 +976,11 @@ content:
         label: Link to old news page (optional)
         type: string
         description: Only if the article also exists on the old website.
+      - name: oldUrls
+        label: Old web addresses (optional)
+        type: string
+        list: true
+        description: "Addresses of this page on the old website, so old links still arrive here. Type just the part after suffoc.co.uk, for example content/aldeburgh-60-min-score-course. One per line."
 - name: grp_anytime
   label: Anytime O
   type: group
@@ -1119,6 +1135,11 @@ content:
         options:
           format: html
         description: Parking, access, dogs, anything people should know.
+      - name: oldUrls
+        label: Old web addresses (optional)
+        type: string
+        list: true
+        description: "Addresses of this page on the old website, so old links still arrive here. Type just the part after suffoc.co.uk, for example content/aldeburgh-60-min-score-course. One per line."
     - name: maprun
       label: MapRun
       type: file
@@ -2374,3 +2395,29 @@ content:
           options:
             path: images/pages
           description: Optional picture shown in the top right next to the text. On a phone it goes above the text.
+    - name: redirects
+      label: Redirects from the old website
+      type: collection
+      path: data/redirects
+      format: json
+      filename: '{primary}.json'
+      view:
+        primary: label
+        fields: [label, from, to]
+      fields:
+      - name: label
+        label: What is it
+        type: string
+        required: true
+        description: A name so you can find it again, for example Aldeburgh 60 minute score course.
+      - name: from
+        label: Old web addresses
+        type: string
+        list: true
+        required: true
+        description: "The part after suffoc.co.uk, for example content/aldeburgh-60-min-score-course. A full address also works. One per line."
+      - name: to
+        label: Goes to
+        type: string
+        required: true
+        description: "The page on this site, for example events/tunstall, news/some-story, maprun or club/membership. Use the address as it shows in the browser, after suffoc.co.uk."

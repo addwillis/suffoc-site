@@ -2,7 +2,9 @@
   "title": "Combs Ford",
   "date": "2026-11-10",
   "level": "Local",
-  "eventType": "MapRun",
+  "eventType": [
+    "MapRun"
+  ],
   "series": [
     "SUFFOC Mid-Week Street-O"
   ],

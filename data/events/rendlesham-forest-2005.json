@@ -1,7 +1,9 @@
 {
   "title": "Rendlesham Forest",
   "date": "2005-10-30",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "league": false,
   "area": "Rendlesham Forest",
   "about": "<p></p>",

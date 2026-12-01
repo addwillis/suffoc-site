@@ -2,7 +2,9 @@
   "title": "Hardwick Heath",
   "date": "2016-06-05",
   "level": "Local",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "series": [
     "Simon Peck Summer Series"
   ],

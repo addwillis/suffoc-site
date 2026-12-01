@@ -2,7 +2,9 @@
   "title": "Chantry Park",
   "date": "2012-08-18",
   "level": "Local",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "series": [
     "Suffolk Summer of Sport"
   ],

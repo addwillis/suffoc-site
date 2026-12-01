@@ -2,7 +2,9 @@
   "title": "Knettishall Heath",
   "date": "2012-01-29",
   "level": "Local",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "league": false,
   "area": "Knettishall Heath",
   "about": "<p></p>",

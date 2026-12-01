@@ -2,7 +2,9 @@
   "title": "Haughley Park",
   "date": "2015-09-05",
   "level": "Local",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "league": false,
   "area": "Haughley Park",
   "about": "<p></p>",

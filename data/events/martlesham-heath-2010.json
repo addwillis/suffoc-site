@@ -1,7 +1,9 @@
 {
   "title": "Martlesham Heath",
   "date": "2010-09-25",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "league": false,
   "area": "Martlesham Heath",
   "about": "<p></p>",

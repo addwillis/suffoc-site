@@ -24,5 +24,7 @@
       }
     ]
   },
-  "eventType": "AGM"
+  "eventType": [
+    "AGM"
+  ]
 }

@@ -2,7 +2,9 @@
   "title": "Cedars Park",
   "date": "2027-04-13",
   "level": "Local",
-  "eventType": "MapRun",
+  "eventType": [
+    "MapRun"
+  ],
   "series": [
     "SUFFOC Mid-Week Street-O"
   ],

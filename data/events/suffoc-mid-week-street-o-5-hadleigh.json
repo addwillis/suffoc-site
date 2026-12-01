@@ -2,7 +2,9 @@
   "title": "Hadleigh",
   "date": "2027-03-09",
   "level": "Local",
-  "eventType": "MapRun",
+  "eventType": [
+    "MapRun"
+  ],
   "series": [
     "SUFFOC Mid-Week Street-O"
   ],

@@ -12,12 +12,37 @@ def load(folder):
     return items
 
 lists = {}
-for folder in ('areas', 'members', 'events', 'news', 'levels', 'series', 'permanent', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes'):
+for folder in ('areas', 'members', 'events', 'news', 'levels', 'series', 'permanent', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes', 'redirects'):
     lists[folder] = load(folder)
-    if folder in ('levels', 'terrain', 'eventtypes'): continue  # only used for the form dropdown
+    if folder in ('levels', 'terrain', 'eventtypes', 'redirects'): continue  # only used for the form dropdown, or compiled below
     with open('data/%s.json' % folder, 'w', encoding='utf-8') as out:
         json.dump({folder: lists[folder]}, out, indent=2, ensure_ascii=False)
         out.write('\n')
+
+# old web addresses -> new page, so old links still arrive in the right place (data/redirects.json)
+def norm_old(u):
+    u = str(u or '').strip()
+    u = re.sub(r'^[a-z]+://[^/]+', '', u, flags=re.I)
+    u = re.split(r'[?#]', u)[0]
+    return u.strip('/').lower()
+redirects = {}
+for kind, folder in (('events', 'events'), ('news', 'news'), ('areas', 'areas'), ('permanent', 'permanent')):
+    for it in lists[folder]:
+        olds = it.get('oldUrls') or []
+        if isinstance(olds, str): olds = [olds]
+        for o in olds:
+            k = norm_old(o)
+            if k: redirects[k] = '%s/%s' % (kind, it['id'])
+for it in lists['redirects']:
+    olds = it.get('from') or []
+    if isinstance(olds, str): olds = [olds]
+    to = norm_old(it.get('to'))
+    for o in olds:
+        k = norm_old(o)
+        if k and to: redirects[k] = to
+with open('data/redirects.json', 'w', encoding='utf-8') as out:
+    json.dump({'redirects': redirects}, out, indent=2, ensure_ascii=False, sort_keys=True)
+    out.write('\n')
 
 # dropdown choices in the CMS form: between "# BEGIN x" and "# END x" markers
 yml = open('.pages.yml', encoding='utf-8').read()

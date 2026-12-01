@@ -112,7 +112,9 @@
     {
       "title": "Belstead Brook",
       "date": "2008-09-14",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Belstead Brook",
       "about": "<p></p>",
@@ -217,7 +219,9 @@
     {
       "title": "Brandon",
       "date": "2008-10-05",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Brandon Country Park",
       "about": "<p></p>",
@@ -284,7 +288,9 @@
           }
         ]
       },
-      "eventType": "AGM",
+      "eventType": [
+        "AGM"
+      ],
       "id": "brdige-wood"
     },
     {
@@ -588,7 +594,9 @@
       "title": "Chantry Park",
       "date": "2012-08-18",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "series": [
         "Suffolk Summer of Sport"
       ],
@@ -795,7 +803,9 @@
       "title": "Christchurch Park",
       "date": "2019-10-20",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -865,7 +875,9 @@
           }
         ]
       },
-      "eventType": "AGM",
+      "eventType": [
+        "AGM"
+      ],
       "id": "christchurch-park"
     },
     {
@@ -1026,7 +1038,9 @@
       "title": "East Hill, Walberswick",
       "date": "2012-09-29",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Walberswick",
       "about": "<p></p>",
@@ -1040,7 +1054,9 @@
       "title": "Elmswell",
       "date": "2027-02-09",
       "level": "Local",
-      "eventType": "MapRun",
+      "eventType": [
+        "MapRun"
+      ],
       "series": [
         "SUFFOC Mid-Week Street-O"
       ],
@@ -1356,7 +1372,9 @@
       "title": "Hardwick Heath",
       "date": "2016-06-05",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "series": [
         "Simon Peck Summer Series"
       ],
@@ -1418,7 +1436,9 @@
       "title": "Hardwick",
       "date": "2026-12-08",
       "level": "Local",
-      "eventType": "MapRun",
+      "eventType": [
+        "MapRun"
+      ],
       "series": [
         "SUFFOC Mid-Week Street-O"
       ],
@@ -1610,7 +1630,9 @@
       "title": "Haughley Park",
       "date": "2015-09-05",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Haughley Park",
       "about": "<p></p>",
@@ -1627,7 +1649,9 @@
       "title": "Haughley Park",
       "date": "2017-09-23",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "series": [
         "Simon Peck Summer Series"
       ],
@@ -1834,7 +1858,9 @@
       "title": "Holywells and Landseer Parks",
       "date": "2024-09-08",
       "level": "Local",
-      "eventType": "AGM",
+      "eventType": [
+        "AGM"
+      ],
       "league": false,
       "area": "Holywells and Landseer Parks",
       "location": {
@@ -2379,7 +2405,9 @@
       "title": "Kesgrave - Grange Farm Estate",
       "date": "2013-10-12",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Kesgrave",
       "about": "<p></p>",
@@ -2937,7 +2965,9 @@
       "title": "Knettishall Heath",
       "date": "2012-01-29",
       "level": "Local",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Knettishall Heath",
       "about": "<p></p>",
@@ -3136,7 +3166,9 @@
     {
       "title": "Martlesham Heath",
       "date": "2010-09-25",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Martlesham Heath",
       "about": "<p></p>",
@@ -3738,7 +3770,9 @@
     {
       "title": "Orwell Country Park - Bridge Wood",
       "date": "2001-09-30",
-      "eventType": "AGM",
+      "eventType": [
+        "AGM"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -3751,7 +3785,9 @@
     {
       "title": "Orwell Country Park - Bridge Wood",
       "date": "2005-04-23",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -3782,7 +3818,9 @@
     {
       "title": "Orwell Country Park - Bridge Wood",
       "date": "2007-09-30",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -3818,7 +3856,9 @@
     {
       "title": "Orwell Country Park - Bridge Wood",
       "date": "2009-09-27",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Orwell Country Park",
       "about": "<p></p>",
@@ -4078,7 +4118,9 @@
     {
       "title": "Rendlesham Forest",
       "date": "2005-10-30",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -4122,7 +4164,9 @@
     {
       "title": "Rendlesham Forest - Daisy's Wood",
       "date": "2006-10-29",
-      "eventType": "Score Course",
+      "eventType": [
+        "Score Course"
+      ],
       "league": false,
       "area": "Rendlesham Forest",
       "about": "<p></p>",
@@ -4638,7 +4682,9 @@
       "title": "Claydon",
       "date": "2027-01-12",
       "level": "Local",
-      "eventType": "MapRun",
+      "eventType": [
+        "MapRun"
+      ],
       "series": [
         "SUFFOC Mid-Week Street-O"
       ],
@@ -4766,7 +4812,9 @@
       "title": "Combs Ford",
       "date": "2026-11-10",
       "level": "Local",
-      "eventType": "MapRun",
+      "eventType": [
+        "MapRun"
+      ],
       "series": [
         "SUFFOC Mid-Week Street-O"
       ],
@@ -4800,7 +4848,9 @@
       "title": "Hadleigh",
       "date": "2027-03-09",
       "level": "Local",
-      "eventType": "MapRun",
+      "eventType": [
+        "MapRun"
+      ],
       "series": [
         "SUFFOC Mid-Week Street-O"
       ],
@@ -4861,7 +4911,9 @@
       "title": "Cedars Park",
       "date": "2027-04-13",
       "level": "Local",
-      "eventType": "MapRun",
+      "eventType": [
+        "MapRun"
+      ],
       "series": [
         "SUFFOC Mid-Week Street-O"
       ],

@@ -1,7 +1,9 @@
 {
   "title": "Belstead Brook",
   "date": "2008-09-14",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "league": false,
   "area": "Belstead Brook",
   "about": "<p></p>",

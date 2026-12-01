@@ -1,7 +1,9 @@
 {
   "title": "Orwell Country Park - Bridge Wood",
   "date": "2001-09-30",
-  "eventType": "AGM",
+  "eventType": [
+    "AGM"
+  ],
   "league": false,
   "area": "Orwell Country Park",
   "about": "<p></p>",

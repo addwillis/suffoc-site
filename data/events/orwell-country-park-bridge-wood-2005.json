@@ -1,7 +1,9 @@
 {
   "title": "Orwell Country Park - Bridge Wood",
   "date": "2005-04-23",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "league": false,
   "area": "Orwell Country Park",
   "about": "<p></p>",

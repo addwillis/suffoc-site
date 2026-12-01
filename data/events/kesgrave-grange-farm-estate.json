@@ -2,7 +2,9 @@
   "title": "Kesgrave - Grange Farm Estate",
   "date": "2013-10-12",
   "level": "Local",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "league": false,
   "area": "Kesgrave",
   "about": "<p></p>",

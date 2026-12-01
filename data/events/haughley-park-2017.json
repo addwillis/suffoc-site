@@ -2,7 +2,9 @@
   "title": "Haughley Park",
   "date": "2017-09-23",
   "level": "Local",
-  "eventType": "Score Course",
+  "eventType": [
+    "Score Course"
+  ],
   "series": [
     "Simon Peck Summer Series"
   ],

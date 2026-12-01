@@ -397,7 +397,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 223';
+const BUILD = 'build 225';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -426,7 +426,8 @@ const tagSlug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace
 const tagPill = (kind, v, label) => `<a class="pill" href="#tag-${kind}-${tagSlug(v)}" title="See all ${esc(v)} events">${esc(label || v)}</a>`;
 const seriesByName = s => { const k = String(s || '').trim().toLowerCase(); return k ? SERIES.find(x => String(x.name || '').trim().toLowerCase() === k || String(x.abbreviation || '').trim().toLowerCase() === k) : null; };
 const serList = e => (Array.isArray(e.series) ? e.series : [e.series]).map(s => { s = String(s || '').trim(); const x = seriesByName(s); return x ? String(x.name).trim() : s; }).filter(Boolean);
-const pills = (e, showLocal) => (e.level && (showLocal || e.level !== 'Local') ? tagPill('level', e.level) + ' ' : '') + (e.eventType ? tagPill('type', e.eventType) + ' ' : '') + serList(e).map(s => { const x = seriesByName(s); return tagPill('series', s, x && x.abbreviation ? String(x.abbreviation).trim() : ''); }).join(' ');
+const typeList = e => (Array.isArray(e.eventType) ? e.eventType : (e.eventType ? [e.eventType] : [])).map(x => String(x).trim()).filter(Boolean);
+const pills = (e, showLocal) => (e.level && (showLocal || e.level !== 'Local') ? tagPill('level', e.level) + ' ' : '') + typeList(e).map(t => tagPill('type', t) + ' ').join('') + serList(e).map(s => { const x = seriesByName(s); return tagPill('series', s, x && x.abbreviation ? String(x.abbreviation).trim() : ''); }).join(' ');
 function upgradeEvent(e){
   const o = Object.assign({}, e);
   if (!o.level && o.type) o.level = o.type;  /* older entries used a single Event type */
@@ -1132,7 +1133,7 @@ function pastText(e){
   const d = e.detail || {}, off = [d.planner, d.organiser, d.controller, d.riskAssessor].concat((d.officials || []).map(x => x[1]));
   const nm = v => { const id = v && memberId(v); return id && MEMBERS[id] ? MEMBERS[id].name : (v || ''); };
   const ar = AREAS[e.area] ? AREAS[e.area].name : (e.area || '');
-  return [e.title, e.date, ar, e.level, e.eventType].concat(serList(e), off.map(nm)).filter(Boolean).join(' ').toLowerCase();
+  return [e.title, e.date, ar, e.level].concat(typeList(e), serList(e), off.map(nm)).filter(Boolean).join(' ').toLowerCase();
 }
 function pastYears(list, q){
   const words = String(q || '').toLowerCase().split(/\s+/).filter(Boolean);
@@ -1203,7 +1204,7 @@ function commentsPage(id){
 /* A tag page: every event of one level or series, upcoming and previous. */
 function tagPage(kind, slug){
   const key = kind === 'series' ? 'series' : kind === 'type' ? 'type' : 'level';
-  const vals = e => key === 'series' ? serList(e) : key === 'type' ? (e.eventType ? [String(e.eventType).trim()] : []) : (e.level ? [e.level] : []);
+  const vals = e => key === 'series' ? serList(e) : key === 'type' ? typeList(e) : (e.level ? [e.level] : []);
   const here = EVENTS.filter(e => vals(e).some(v => tagSlug(v) === slug));
   if (!here.length) return VIEWS.events();
   const name = vals(here[0]).find(v => tagSlug(v) === slug);
@@ -1634,11 +1635,16 @@ function pathToName(p){
   if (s[0] === 'clubs') return s.length > 1 ? 'otherclub-' + rest : 'otherclubs';
   return s[0];
 }
+/* Old website addresses (set in Pages CMS) that should land on a page of this site. */
+let REDIRECTS = {};
 function currentName(){
   if (location.hash.length > 1 && isRoute(location.hash.slice(1))) { /* an older #address: move to the clean one */
     history.replaceState(null, '', BASE + nameToPath(location.hash.slice(1)));
   }
-  const raw = decodeURIComponent(location.pathname.slice(BASE.length)), nm = pathToName(raw);
+  let raw = decodeURIComponent(location.pathname.slice(BASE.length));
+  const oldKey = raw.replace(/^\/+|\/+$/g, '').toLowerCase();
+  if (REDIRECTS[oldKey]) { raw = REDIRECTS[oldKey]; history.replaceState(null, '', BASE + raw + location.search + location.hash); }
+  const nm = pathToName(raw);
   if (/^mapped(\/|$)/.test(raw)) history.replaceState(null, '', BASE + nameToPath(nm) + location.search + location.hash);  /* old /mapped addresses move to /areas */
   return nm;
 }
@@ -1796,8 +1802,9 @@ Promise.all([
   fetch('data/maprun.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/privacy.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/roles.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
-  fetch('data/series.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr]) => { ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
+  fetch('data/series.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  fetch('data/redirects.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
+]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd]) => { REDIRECTS = (rd && rd.redirects) || {}; ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
   .catch(err => { status('FAILED: ' + err.message); view.innerHTML = '<div class="wrap"><div class="empty">Could not load the event data: ' + esc(err.message) + '</div></div>'; });
 </script>
 </body>

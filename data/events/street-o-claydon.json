@@ -2,7 +2,9 @@
   "title": "Claydon",
   "date": "2027-01-12",
   "level": "Local",
-  "eventType": "MapRun",
+  "eventType": [
+    "MapRun"
+  ],
   "series": [
     "SUFFOC Mid-Week Street-O"
   ],
