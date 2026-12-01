@@ -12,7 +12,6 @@
       "controls": 11,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Short PXAS ScoreV45",
       "dateAdded": "2021-01-17",
-      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Tostock_Short_45_Minute_Score.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=ScoreResults_Tostock%2520Short%2520PXAS%2520ScoreV45.csv"
     },
@@ -21,9 +20,8 @@
       "type": "Score",
       "time": 60,
       "controls": 14,
-      "mapRunRef": "Tostock Long PXAS ScoreV60",
+      "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Long PXAS ScoreV60",
       "dateAdded": "2021-01-17",
-      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Tostock_Long_60_Minute_Score.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?days=&act=fileToSplitsBrowser&eventName=ScoreResults_Tostock%2520Long%2520PXAS%2520ScoreV60.csv"
     }
