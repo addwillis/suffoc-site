@@ -1147,85 +1147,26 @@ content:
       filename: '{primary}.json'
       view:
         primary: name
-        fields: [name, area, courses]
-        search: [name, area]
+        fields: [name, courses]
+        search: [name]
       fields:
       - name: name
         label: Place name
         type: string
         required: true
         description: The place, for example Tostock. One entry per place. Add every course there (45 minute, 60 minute and so on) under Courses below.
-      - name: area
-        label: Mapped area (optional)
-        type: select
-        description: Pick from the Mapped areas list if the place is one of the areas the club has mapped.
-        options:
-          values:
-          # BEGIN areas
-          - "Abbey Gardens"
-          - "Alton Water"
-          - "Barnham Cross Common"
-          - "Beccles Common"
-          - "Belstead Brook"
-          - "Bourne Park"
-          - "Bramford"
-          - "Brandon Country Park"
-          - "Broom Hill and The Dales"
-          - "Bury St Edmunds"
-          - "Cedars Park"
-          - "Chantry Park"
-          - "Christchurch Park"
-          - "Clare"
-          - "Claydon"
-          - "Combs Ford"
-          - "Culford School"
-          - "Elmswell"
-          - "Eye"
-          - "Finborough"
-          - "Foxhall Woods"
-          - "Gunton Denes and Dip Farm"
-          - "Hadleigh"
-          - "Hardwick Heath"
-          - "Haughley Park"
-          - "Haverhill"
-          - "Holywells and Landseer Parks"
-          - "Ickworth Park"
-          - "Ipswich High School"
-          - "Kesgrave"
-          - "King's Forest"
-          - "Knettishall Heath"
-          - "Martlesham Heath"
-          - "Moreton Hall"
-          - "Needham Market"
-          - "Nowton Park"
-          - "Orwell Country Park"
-          - "RAF Honington"
-          - "Ravenswood and Brazier Wood"
-          - "Rendlesham Forest"
-          - "Royal Hospital School"
-          - "Rushmere Country Park"
-          - "Sandringham"
-          - "Shouldham"
-          - "Shrubland Park"
-          - "Sudbury"
-          - "Sutton Common"
-          - "Tunstall Forest"
-          - "Walberswick"
-          - "Wattisham Airfield"
-          - "West Harling Heath"
-          # END areas
       - name: parking
-        label: Where to park (optional)
+        label: Parking address (optional)
         type: text
-        description: Address or short directions to the parking, for example "Layby on Church Road, Tostock". The map pin below is the start, not the parking.
+        description: Full address of the parking including the postcode, for example "Layby on Church Road, Tostock, IP30 9NX". The Directions button uses this unless you add a parking pin below.
       - name: startInfo
         label: Start location (optional)
-        type: text
-        description: Describe the start, for example "Kings Field, at the Start/Finish control on the south side of a tree". Shown above the map. The map pin should be the start.
-      - name: postcode
-        label: Parking postcode (optional)
         type: string
-        description: For satnav, to get people to the parking.
+        description: One or two lines on where the start is, for example "Kings Field, at the Start/Finish control south of the tree". Shown above the map.
+      - name: parkingPin
+        label: Parking pin (optional)
+        type: string
+        description: For an exact spot. In Google Maps press and hold on the parking, tap the coordinates at the top to copy, and paste here, for example 52.2105, 0.9061. The Directions button then goes to this exact spot.
       - name: lat
         label: Start latitude (optional)
         type: number

@@ -1,7 +1,6 @@
 {
   "name": "Tostock",
-  "parking": "Tostock Village Hall\nNorton Road\nTostock\n",
-  "postcode": "IP30 9NZ",
+  "parking": "Tostock Village Hall\nNorton Road\nTostock\nIP30 9NZ",
   "lat": 52.236895,
   "lon": 0.860682,
   "courses": [

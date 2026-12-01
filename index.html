@@ -401,7 +401,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 244';
+const BUILD = 'build 246';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1372,6 +1372,7 @@ function maprunPlacePage(id){
   const ak = areaKey(p.area), an = ak ? AREAS[ak].name : (p.area || '');
   const has = v => String(v == null ? '' : v).replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim();
   const pin = isFinite(p.lat) && isFinite(p.lon), q = pin ? p.lat + ',' + p.lon : '';
+  const parkPin = String(p.parkingPin || '').match(/(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)/);
   const exp = c => { if (!c.expiry) return ''; const d = parseDate(String(c.expiry).slice(0, 10)); return '<p class="exp muted">Works in the MapRun app until ' + esc(fmtLong.format(d)) + '.</p>'; };
   const typeLbl = c => { const t = String(c.type || '').trim(); return t ? (/course$/i.test(t) ? t : t + ' Course') : ''; };
   const multi = p.courses.length > 1;
@@ -1395,9 +1396,9 @@ function maprunPlacePage(id){
         <section class="card"><h3>${ct('courses', 'Course Details')}</h3>${coursesTable}</section>
         ${appCard}
         ${has(p.notes) ? `<section class="card"><h3>${ct('docs', 'Getting There and Notes')}</h3><div class="prose" style="margin-top:.6rem">${richHTML(p.notes)}</div></section>` : ''}
-        ${(pin || p.postcode || has(p.parking)) ? `<section class="card"><h3>${ct('newcomers', 'Location')}</h3>
-          ${(p.postcode || has(p.parking)) ? `<dl class="facts" style="margin:.6rem 0"><dt>Parking</dt><dd style="white-space:pre-line">${has(p.parking) ? esc(String(p.parking).trim()) : esc(p.postcode)}</dd>${has(p.parking) && p.postcode ? `<dt>Postcode</dt><dd>${esc(p.postcode)}</dd>` : ''}</dl>
-          <div class="links" style="margin-bottom:1rem"><a class="btn small gold" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p.postcode || String(p.parking).replace(/\s+/g, ' ').trim())}" ${ext}>Directions to parking</a></div>` : ''}
+        ${(pin || has(p.parking) || parkPin) ? `<section class="card"><h3>${ct('newcomers', 'Location')}</h3>
+          ${has(p.parking) ? `<dl class="facts" style="margin:.6rem 0"><dt>Parking</dt><dd style="white-space:pre-line">${esc(String(p.parking).trim())}</dd></dl>` : ''}
+          ${(parkPin || has(p.parking)) ? `<div class="links" style="margin-bottom:1rem"><a class="btn small gold" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(parkPin ? parkPin[1] + ',' + parkPin[2] : String(p.parking).replace(/\s+/g, ' ').trim())}" ${ext}>Directions to parking</a></div>` : ''}
           ${(pin || has(p.startInfo)) ? `<h4 style="margin:1rem 0 .6rem">Start location</h4>${has(p.startInfo) ? `<p style="margin:0 0 .8rem;white-space:pre-line">${esc(String(p.startInfo).trim())}</p>` : ''}` : ''}
           ${pin ? `<div class="map"><div class="leafmap single" data-map="mr:${esc(p.id)}">${FALLBACK_NOTE}</div></div>` : ''}
         </section>` : ''}
