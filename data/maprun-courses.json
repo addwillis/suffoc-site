@@ -197,8 +197,19 @@
           "controls": 17,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Woolpit and Drinkstone Green Long PXAS ScoreV60",
           "dateAdded": "2021-01-11",
+          "expiry": "2026-12-01",
           "mapUrl": "https://www.suffoc.co.uk/MapRun/Woolpit_Drinkstone_60_Minute_Score.pdf",
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?days=&act=fileToSplitsBrowser&eventName=ScoreResults_Woolpit%2520and%2520Drinkstone%2520Green%2520Long%2520PXAS%2520ScoreV60.csv"
+        },
+        {
+          "name": "5k",
+          "type": "Run Route",
+          "controls": 11,
+          "length": 5,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Woolpit 5km run PXASV",
+          "dateAdded": "2020-12-06",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Woolpit_5km_Route.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Woolpit%25205km%2520run%2520PXASV.csv"
         }
       ],
       "oldUrls": [
