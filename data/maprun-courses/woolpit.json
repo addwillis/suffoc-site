@@ -10,8 +10,19 @@
       "controls": 15,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Woolpit Score start anywhere PXAS ScoreV40",
       "dateAdded": "2020-05-27",
+      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Woolpit_Score.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=ScoreResults_Woolpit%2520Score%2520start%2520anywhere%2520PXAS%2520ScoreV40.csv"
+    },
+    {
+      "name": "Woolpit and Drinkstone 40 min Score",
+      "type": "Score Course",
+      "time": 40,
+      "controls": 12,
+      "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Woolpit and Drinkstone Green Short PXAS ScoreV40",
+      "dateAdded": "2021-01-11",
+      "mapUrl": "https://www.suffoc.co.uk/MapRun/Woolpit_Drinkstone_40_Minute_Score.pdf",
+      "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=ScoreResults_Woolpit%2520and%2520Drinkstone%2520Green%2520Short%2520PXAS%2520ScoreV40.csv"
     }
   ],
   "oldUrls": [
