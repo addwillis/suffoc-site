@@ -72,7 +72,7 @@
       "courses": [
         {
           "name": "Long",
-          "type": "Linear",
+          "type": "Linear Course",
           "controls": 11,
           "length": 5.3,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Long",
@@ -83,13 +83,24 @@
         },
         {
           "name": "Short",
-          "type": "Linear",
+          "type": "Linear Course",
           "controls": 9,
           "length": 3.8,
           "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Short",
           "dateAdded": "2021-01-01",
+          "expiry": "2026-12-01",
           "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Short_Course.pdf",
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Short%2520PXAC%2520.csv"
+        },
+        {
+          "name": "5k",
+          "type": "Run Route",
+          "controls": 16,
+          "length": 4,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 5km run PXASV",
+          "dateAdded": "2020-10-10",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_5km_Route.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25205km%2520run%2520PXASV.csv"
         }
       ],
       "oldUrls": [
