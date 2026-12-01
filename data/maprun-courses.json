@@ -162,6 +162,30 @@
         "https://www.suffoc.co.uk/content/tostock-60-minute-score-course"
       ],
       "id": "tostock"
+    },
+    {
+      "name": "Woolpit",
+      "parking": "Woolpit Village Hall\nMill Lane\nWoolpit\nIP30 9QX",
+      "startPin": "52.22379,0.890394",
+      "courses": [
+        {
+          "name": "Woolpit 40 min Score",
+          "type": "Score Course",
+          "time": 40,
+          "controls": 15,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Woolpit Score start anywhere PXAS ScoreV40",
+          "dateAdded": "2020-05-27",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Woolpit_Score.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=ScoreResults_Woolpit%2520Score%2520start%2520anywhere%2520PXAS%2520ScoreV40.csv"
+        }
+      ],
+      "oldUrls": [
+        "https://www.suffoc.co.uk/content/woolpit-40-minute-score-course",
+        "https://www.suffoc.co.uk/content/woolpit-drinkstone-green-40-minute-score-course",
+        "https://www.suffoc.co.uk/content/woolpit-drinkstone-green-60-minute-score-course",
+        "https://www.suffoc.co.uk/content/woolpit-drinkstone-green-60-minute-score-course"
+      ],
+      "id": "woolpit"
     }
   ]
 }
