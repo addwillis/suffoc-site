@@ -469,12 +469,12 @@
       "yob": 1956,
       "roles": [
         {
-          "role": "Coach",
-          "email": "coach_simon"
-        },
-        {
           "role": "Welfare Officer",
           "email": "safeguarding"
+        },
+        {
+          "role": "Coach",
+          "email": "coach_simon"
         }
       ],
       "photo": "/images/people/simon-hooton.jpg",
