@@ -1,6 +1,7 @@
 {
   "name": "Tostock",
-  "postcode": "IP30 9NX",
+  "parking": "Tostock Village Hall\nNorton Road\nTostock\n",
+  "postcode": "IP30 9NZ",
   "lat": 52.236895,
   "lon": 0.860682,
   "courses": [
@@ -9,7 +10,7 @@
       "type": "Score",
       "time": 45,
       "controls": 11,
-      "mapRunRef": "Tostock Short PXAS ScoreV45",
+      "mapRunRef": "UK > Suffolk > Central Suffolk > Tostock Short PXAS ScoreV45",
       "dateAdded": "2021-01-17",
       "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Tostock_Short_45_Minute_Score.pdf",
