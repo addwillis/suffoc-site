@@ -1,0 +1,22 @@
+{
+  "name": "Aldeburgh",
+  "postcode": "IP15 5HY",
+  "lat": 52.155482,
+  "lon": 1.592084,
+  "courses": [
+    {
+      "name": "Aldeburgh",
+      "type": "Score",
+      "time": 60,
+      "controls": 30,
+      "mapRunRef": "Aldeborough PXAS ScoreN60",
+      "dateAdded": "2020-12-14",
+      "expiry": "2026-12-01",
+      "mapUrl": "https://www.suffoc.co.uk/MapRun/Aldeburgh_60_Minute_Score_Course.pdf",
+      "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=ScoreResults_Aldeburgh%2520PXAS%2520ScoreN60.csv"
+    }
+  ],
+  "oldUrls": [
+    "https://www.suffoc.co.uk/content/aldeburgh-60-minute-score-course#"
+  ]
+}
