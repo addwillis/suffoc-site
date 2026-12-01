@@ -94,8 +94,7 @@ content:
       - name: area
         label: Area
         type: select
-        required: true
-        description: Pick from the Mapped areas list. If the place isn't there yet, add it under Mapped areas first. For a map we don't hold, add it there with map type Other club's map.
+        description: Optional. Pick from the Mapped areas list. If the place isn't there yet, add it under Mapped areas first. For a map we don't hold, add it there with map type Other club's map.
         options:
           values:
           # BEGIN areas
