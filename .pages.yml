@@ -1218,6 +1218,10 @@ content:
         label: Where to park (optional)
         type: text
         description: Address or short directions to the parking, for example "Layby on Church Road, Tostock". The map pin below is the start, not the parking.
+      - name: startInfo
+        label: Start location (optional)
+        type: text
+        description: Describe the start, for example "Kings Field, at the Start/Finish control on the south side of a tree". Shown above the map. The map pin should be the start.
       - name: postcode
         label: Parking postcode (optional)
         type: string
