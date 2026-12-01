@@ -1215,9 +1215,14 @@ content:
           - "Wattisham Airfield"
           - "West Harling Heath"
           # END areas
+      - name: parking
+        label: Where to park (optional)
+        type: text
+        description: Address or short directions to the parking, for example "Layby on Church Road, Tostock". The map pin below is the start, not the parking.
       - name: postcode
-        label: Start postcode (optional)
+        label: Parking postcode (optional)
         type: string
+        description: For satnav, to get people to the parking.
       - name: lat
         label: Start latitude (optional)
         type: number
