@@ -12,7 +12,7 @@ def load(folder):
     return items
 
 lists = {}
-for folder in ('areas', 'members', 'events', 'news', 'levels', 'series', 'permanent', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes', 'redirects'):
+for folder in ('areas', 'members', 'events', 'news', 'levels', 'series', 'permanent', 'clubs', 'towns', 'terrain', 'roles', 'eventtypes', 'redirects', 'maprun-courses'):
     lists[folder] = load(folder)
     if folder in ('levels', 'terrain', 'eventtypes', 'redirects'): continue  # only used for the form dropdown, or compiled below
     with open('data/%s.json' % folder, 'w', encoding='utf-8') as out:
