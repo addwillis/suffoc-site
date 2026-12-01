@@ -8,8 +8,9 @@
       "type": "Score Course",
       "time": 60,
       "controls": 18,
-      "mapRunRef": "UK > Suffolk > Central Suffolk > Great Cornar start anywhere PXAS ScoreV60",
+      "mapRunRef": "UK > Suffolk > Central Suffolk > Great Cornard start anywhere PXAS ScoreV60",
       "dateAdded": "2021-01-01",
+      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Gt_Cornard_2021_Score_Course.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?days=&act=fileToSplitsBrowser&eventName=ScoreResults_Great%2520Cornard%2520start%2520anywhere%2520PXAS%2520ScoreV60.csv"
     }
