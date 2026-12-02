@@ -1209,6 +1209,10 @@ content:
           label: Reference on the MapRun app
           type: string
           description: The event name or code people search for in the app, and any folder it sits in.
+        - name: mapRunLink
+          label: MapRun link (optional)
+          type: string
+          description: "From the MapRun console: Events, then Display MapRunLink. It looks like https://p.fne.com.au/openevent/?id=1234&auth=567890. On a phone it opens the course straight in the app."
         - name: dateAdded
           label: Date added
           type: date
