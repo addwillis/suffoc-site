@@ -10,7 +10,6 @@
       "length": 5.3,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Long",
       "dateAdded": "2021-01-01",
-      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Long_Course.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Long%2520PXAC.csv"
     },
@@ -21,7 +20,6 @@
       "length": 3.8,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Short",
       "dateAdded": "2021-01-01",
-      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Short_Course.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Short%2520PXAC%2520.csv"
     },
@@ -32,7 +30,6 @@
       "length": 5,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 5km run PXASV",
       "dateAdded": "2020-10-10",
-      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_5km_Route.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25205km%2520run%2520PXASV.csv"
     },
@@ -42,7 +39,6 @@
       "controls": 15,
       "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell Central Start Anywhere Scatter PXAS",
       "dateAdded": "2020-05-21",
-      "expiry": "2026-12-01",
       "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Central.pdf",
       "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%2520Central%2520Start%2520Anywhere%2520Scatter%2520PXAS.csv"
     },

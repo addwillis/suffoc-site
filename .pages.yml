@@ -1215,11 +1215,9 @@ content:
           options:
             format: yyyy-MM-dd
         - name: expiry
-          label: Expiry date on the MapRun app
-          type: date
-          options:
-            format: yyyy-MM-dd
-          description: The last day the course works in the MapRun app. It is hidden from the site after this date.
+          label: Expiry date on the MapRun app (optional)
+          type: string
+          description: "Leave blank if it has no expiry. Otherwise type the last day it works in the MapRun app as year-month-day, for example 2027-03-31. The course is hidden from the site after this date."
         - name: mapUrl
           label: Map download link (optional)
           type: string
