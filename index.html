@@ -245,9 +245,9 @@ dl.facts dd a:hover{color:var(--sky)}
 .lpin{display:block;width:22px;height:22px;border-radius:50%;background:#fff;border:4px solid var(--navy);box-sizing:border-box;box-shadow:0 1px 5px rgba(0,0,0,.45)}
 .lpin.up{background:var(--gold)}
 .lpin.osm{border-color:#7b8aa0;background:#dde4ef}
-.achip{position:relative;height:26px;line-height:22px;padding:0 6px;box-sizing:border-box;text-align:center;white-space:nowrap;background:var(--navy);color:#fff;font:700 13px var(--body);border:2px solid #fff;border-radius:13px;box-shadow:0 1px 5px rgba(0,0,0,.4)}
+.achip{position:relative;height:28px;padding:0 8px;box-sizing:border-box;text-align:center;white-space:nowrap;background:var(--navy);color:#fff;font:700 13px/28px var(--body);border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.35)}
 .achip::after{content:'';position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-top-color:var(--navy)}
-.awrap{display:flex;flex-direction:column;align-items:center;gap:4px}.achip.wd::after{display:none}
+.awrap{display:flex;flex-direction:column;align-items:center;gap:9px}
 .achip.osm{background:#7b8aa0}
 .achip.osm::after{border-top-color:#7b8aa0}
 .adot{display:block;width:16px;height:16px;border-radius:50%;background:var(--navy);border:3px solid #fff;box-sizing:border-box;box-shadow:0 1px 4px rgba(0,0,0,.45)}
@@ -402,7 +402,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 255';
+const BUILD = 'build 256';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -877,9 +877,9 @@ function initPermMaps(){
       const layoutChips = () => {
         const placed = [];
         chips.slice().sort((x, y) => y.n - x.n || String(x.a.name).localeCompare(String(y.a.name))).forEach(c => {
-          const p = map.latLngToContainerPoint([c.a.lat, c.a.lon]), w = Math.round(String(c.a.name).length * 7.4 + 28), r = { x1:p.x - w / 2 - 4, x2:p.x + w / 2 + 4, y1:p.y - 40, y2:p.y + 10 };
+          const p = map.latLngToContainerPoint([c.a.lat, c.a.lon]), w = Math.round(String(c.a.name).length * 7.4 + 28), r = { x1:p.x - w / 2 - 4, x2:p.x + w / 2 + 4, y1:p.y - 48, y2:p.y + 10 };
           const hit = c.mk === openMk || placed.some(q => r.x1 < q.x2 && r.x2 > q.x1 && r.y1 < q.y2 && r.y2 > q.y1);
-          if (!hit) { placed.push(r); c.mk.setIcon(L.divIcon({ className:'', html:'<div class="awrap" style="width:' + w + 'px"><div class="achip wd" style="width:' + w + 'px">' + esc(c.a.name) + '</div><span class="adot"></span></div>', iconSize:[w, 46], iconAnchor:[w / 2, 38], popupAnchor:[0, -10] })); c.mk.setZIndexOffset(500); c.mk.setPopupContent(c.short); }
+          if (!hit) { placed.push(r); c.mk.setIcon(L.divIcon({ className:'', html:'<div class="awrap" style="width:' + w + 'px"><div class="achip wd" style="width:' + w + 'px">' + esc(c.a.name) + '</div><span class="adot"></span></div>', iconSize:[w, 53], iconAnchor:[w / 2, 45], popupAnchor:[0, -10] })); c.mk.setZIndexOffset(500); c.mk.setPopupContent(c.short); }
           else { c.mk.setIcon(L.divIcon({ className:'', html:'<span class="adot"></span>', iconSize:[16, 16], iconAnchor:[8, 8], popupAnchor:[0, -10] })); c.mk.setZIndexOffset(0); c.mk.setPopupContent(c.full); }
         });
       };
@@ -993,10 +993,10 @@ function initMaps(){
       const layoutChips = () => {
         const placed = [];
         chips.slice().sort((x, y) => y.n - x.n || String(x.a.name).localeCompare(String(y.a.name))).forEach(c => {
-          const p = map.latLngToContainerPoint([c.a.lat, c.a.lon]), w = Math.round(String(c.a.name).length * 7.4 + 28), r = { x1:p.x - w / 2 - 4, x2:p.x + w / 2 + 4, y1:p.y - 40, y2:p.y + 10 };
+          const p = map.latLngToContainerPoint([c.a.lat, c.a.lon]), w = Math.round(String(c.a.name).length * 7.4 + 28), r = { x1:p.x - w / 2 - 4, x2:p.x + w / 2 + 4, y1:p.y - 48, y2:p.y + 10 };
           const hit = c.mk === openMk || placed.some(q => r.x1 < q.x2 && r.x2 > q.x1 && r.y1 < q.y2 && r.y2 > q.y1);
           const cls = c.a.osm ? ' osm' : '';
-          if (!hit) { placed.push(r); c.mk.setIcon(L.divIcon({ className:'', html:'<div class="awrap" style="width:' + w + 'px"><div class="achip wd' + cls + '" style="width:' + w + 'px">' + esc(c.a.name) + '</div><span class="adot' + cls + '"></span></div>', iconSize:[w, 46], iconAnchor:[w / 2, 38], popupAnchor:[0, -10] })); c.mk.setZIndexOffset(500); c.mk.setPopupContent(c.short); }
+          if (!hit) { placed.push(r); c.mk.setIcon(L.divIcon({ className:'', html:'<div class="awrap" style="width:' + w + 'px"><div class="achip wd' + cls + '" style="width:' + w + 'px">' + esc(c.a.name) + '</div><span class="adot' + cls + '"></span></div>', iconSize:[w, 53], iconAnchor:[w / 2, 45], popupAnchor:[0, -10] })); c.mk.setZIndexOffset(500); c.mk.setPopupContent(c.short); }
           else { c.mk.setIcon(L.divIcon({ className:'', html:'<span class="adot' + cls + '"></span>', iconSize:[16, 16], iconAnchor:[8, 8], popupAnchor:[0, -10] })); c.mk.setZIndexOffset(0); c.mk.setPopupContent(c.full); }
         });
       };
