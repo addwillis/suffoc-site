@@ -71,16 +71,6 @@
       "startPin": "52.239594,0.918795",
       "courses": [
         {
-          "name": "Long",
-          "type": "Linear Course",
-          "controls": 11,
-          "length": 5.3,
-          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Long",
-          "dateAdded": "2021-01-01",
-          "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Long_Course.pdf",
-          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Long%2520PXAC.csv"
-        },
-        {
           "name": "Short",
           "type": "Linear Course",
           "controls": 9,
@@ -89,6 +79,16 @@
           "dateAdded": "2021-01-01",
           "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Short_Course.pdf",
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Short%2520PXAC%2520.csv"
+        },
+        {
+          "name": "Long",
+          "type": "Linear Course",
+          "controls": 11,
+          "length": 5.3,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell 2021 Long",
+          "dateAdded": "2021-01-01",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Long_Course.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25202021%2520Long%2520PXAC.csv"
         },
         {
           "name": "5k",
@@ -101,15 +101,6 @@
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%25205km%2520run%2520PXASV.csv"
         },
         {
-          "name": "Scatter",
-          "type": "Scatter Course",
-          "controls": 15,
-          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell Central Start Anywhere Scatter PXAS",
-          "dateAdded": "2020-05-21",
-          "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Central.pdf",
-          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%2520Central%2520Start%2520Anywhere%2520Scatter%2520PXAS.csv"
-        },
-        {
           "name": "Score",
           "type": "Score Course",
           "time": 60,
@@ -118,6 +109,15 @@
           "dateAdded": "2020-05-27",
           "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_60_Minute_Score_Course.pdf",
           "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=ScoreResults_Elmswell%2520Score%2520start%2520anywhere%2520PXAS%2520ScoreV60.csv"
+        },
+        {
+          "name": "Scatter",
+          "type": "Scatter Course",
+          "controls": 15,
+          "mapRunRef": "UK > Suffolk > Central Suffolk > Elmswell and Woolpit > Elmswell Central Start Anywhere Scatter PXAS",
+          "dateAdded": "2020-05-21",
+          "mapUrl": "https://www.suffoc.co.uk/MapRun/Elmswell_Central.pdf",
+          "results": "https://www.p.fne.com.au/rg/cgi-bin/SelectResultFileForSplitsBrowserFiltered.cgi?act=fileToSplitsBrowser&eventName=CombinedResults_Elmswell%2520Central%2520Start%2520Anywhere%2520Scatter%2520PXAS.csv"
         }
       ],
       "oldUrls": [
