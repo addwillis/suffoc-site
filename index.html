@@ -401,7 +401,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 252';
+const BUILD = 'build 253';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -864,7 +864,8 @@ function initPermMaps(){
         const see = '<a href="' + hrefp + esc(p.id) + '">See course details</a>';
         const full = all ? '<a href="' + hrefp + esc(p.id) + '"><strong>' + esc(p.name) + '</strong></a>' + (lines ? '<br>' + lines : '') : '<strong>' + esc(p.name) + '</strong>';
         const icon = mr
-          ? L.divIcon({ className:'', html:'<span class="lpin"></span>', iconSize:[22,22], iconAnchor:[11,11], popupAnchor:[0,-12] })
+          ? (all ? L.divIcon({ className:'', html:'<span class="lpin"></span>', iconSize:[22,22], iconAnchor:[11,11], popupAnchor:[0,-12] })
+            : L.divIcon({ className:'', html:'<svg class="startpin" viewBox="0 0 34 34" width="34" height="34"><path d="M17 4L30 28H4z" fill="none" stroke="var(--course)" stroke-width="3.5" stroke-linejoin="miter"/></svg>', iconSize:[34,34], iconAnchor:[17,19], popupAnchor:[0,-18] }))
           : L.divIcon({ className:'', html:'<div class="ctl"><span class="ring"></span></div>', iconSize:[30,30], iconAnchor:[15,15], popupAnchor:[0,-16] });
         const mk = L.marker([p.lat, p.lon], { icon:icon, title:p.name }).addTo(map).bindPopup(full);
         if (mr && all) chips.push({ mk:mk, a:p, n:p.courses.length, full:full, short:(lines ? lines + '<br>' : '') + see });
