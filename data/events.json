@@ -3404,6 +3404,9 @@
       "title": "Needham Market",
       "date": "2025-07-16",
       "level": "Local",
+      "eventType": [
+        "MapRun"
+      ],
       "league": false,
       "area": "Needham Market",
       "about": "<p></p>",
@@ -3424,6 +3427,7 @@
           }
         ]
       },
+      "series": [],
       "id": "needham-market"
     },
     {
