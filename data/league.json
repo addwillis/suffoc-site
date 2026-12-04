@@ -31,39 +31,57 @@
     },
     {
       "year": "2017",
-      "resultsFile": "/documents/clubleague/2017 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2017 League Final.pdf",
+      "winner": "Will Harrison",
+      "juniorWinner": "Tim Harrison"
     },
     {
       "year": "2016",
-      "resultsFile": "/documents/clubleague/2016 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2016 League Final.pdf",
+      "winner": "Will Harrison",
+      "juniorWinner": "Tim Harrison"
     },
     {
       "year": "2015",
-      "resultsFile": "/documents/clubleague/2015 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2015 League Final.pdf",
+      "winner": "Martin Hore",
+      "juniorWinner": "Matt Clarke"
     },
     {
       "year": "2014",
-      "resultsFile": "/documents/clubleague/2014 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2014 League Final.pdf",
+      "winner": "Sarah Mansel",
+      "juniorWinner": "Tim Harrison"
     },
     {
       "year": "2013",
-      "resultsFile": "/documents/clubleague/2013 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2013 League Final.pdf",
+      "winner": "Martin Hore",
+      "juniorWinner": "Bryn Wilkinson"
     },
     {
       "year": "2012",
-      "resultsFile": "/documents/clubleague/2012 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2012 League Final.pdf",
+      "winner": "Louise Walker",
+      "juniorWinner": "Bryn Wilkinson"
     },
     {
       "year": "2011",
-      "resultsFile": "/documents/clubleague/2011 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2011 League Final.pdf",
+      "winner": "Louise Walker",
+      "juniorWinner": "Matt Clarke"
     },
     {
       "year": "2010",
-      "resultsFile": "/documents/clubleague/2010 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2010 League Final.pdf",
+      "winner": "Martin Hore",
+      "juniorWinner": "Bryn Wilkinson"
     },
     {
       "year": "2009",
-      "resultsFile": "/documents/clubleague/2009 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2009 League Final.pdf",
+      "winner": "Clive Wilkinson",
+      "juniorWinner": "Bryn Wilkinson"
     }
   ],
   "events": [
