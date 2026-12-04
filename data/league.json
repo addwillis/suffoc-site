@@ -1,4 +1,62 @@
 {
+  "results": [
+    {
+      "year": "2025",
+      "resultsFile": "/documents/clubleague/2025 League Final.pdf"
+    },
+    {
+      "year": "2024",
+      "resultsFile": "/documents/clubleague/2024 League Final.pdf"
+    },
+    {
+      "year": "2021",
+      "resultsFile": "/documents/clubleague/2021 League Final.pdf"
+    },
+    {
+      "year": "2020",
+      "resultsFile": "/documents/clubleague/2020 League Final.pdf"
+    },
+    {
+      "year": "2018",
+      "resultsFile": "/documents/clubleague/2018 League Final.pdf"
+    },
+    {
+      "year": "2017",
+      "resultsFile": "/documents/clubleague/2017 League Final.pdf"
+    },
+    {
+      "year": "2016",
+      "resultsFile": "/documents/clubleague/2016 League Final.pdf"
+    },
+    {
+      "year": "2015",
+      "resultsFile": "/documents/clubleague/2015 League Final.pdf"
+    },
+    {
+      "year": "2014",
+      "resultsFile": "/documents/clubleague/2014 League Final.pdf"
+    },
+    {
+      "year": "2013",
+      "resultsFile": "/documents/clubleague/2013 League Final.pdf"
+    },
+    {
+      "year": "2012",
+      "resultsFile": "/documents/clubleague/2012 League Final.pdf"
+    },
+    {
+      "year": "2011",
+      "resultsFile": "/documents/clubleague/2011 League Final.pdf"
+    },
+    {
+      "year": "2010",
+      "resultsFile": "/documents/clubleague/2010 League Final.pdf"
+    },
+    {
+      "year": "2009",
+      "resultsFile": "/documents/clubleague/2009 League Final.pdf"
+    }
+  ],
   "events": [
     {
       "date": "2026-12-06",

@@ -1541,11 +1541,17 @@ content:
           type: file
           options:
             media: documents
-          description: Upload the final results (PDF or HTML), if there is no online link.
+          description: Upload the final results (PDF or HTML), if there is no online link. For a year with a separate adult and junior file, put the adult one here.
         - name: resultsLink
           label: Results link (optional)
           type: string
           description: The full web address of the results, for example a Google Sheets link. An uploaded file above is used first.
+        - name: juniorResultsFile
+          label: Junior results file (optional)
+          type: file
+          options:
+            media: documents
+          description: Only if the junior results are in a separate file. Shows as a second button.
         - name: winner
           label: Senior winner
           type: select
