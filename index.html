@@ -220,7 +220,7 @@ dl.facts dd a:hover{color:var(--sky)}
 .prose table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:0 0 1.2em;font-size:.95rem}
 .prose th,.prose td{border:1px solid #d3d9e3;padding:.4rem .7rem;text-align:left;white-space:nowrap}
 .prose th{background:#eef2f8;color:var(--navy)}
-.champgrid{display:grid;gap:14px;margin-top:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.champgrid .card{margin:0;display:flex;flex-direction:column}.champgrid .card .links{margin-top:auto!important;padding-top:.9rem}.champwin>span.many{display:flex;flex-direction:column;gap:.15rem}
+.champgrid{display:grid;gap:14px;margin-top:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.champgrid .card{margin:0;display:flex;flex-direction:column}.champgrid .card .links{margin-top:auto!important;padding-top:.9rem}.champwin>span.many{display:flex;flex-direction:column;gap:.15rem}
 .tcols{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;align-items:start}.tcol{min-width:0}@media(max-width:800px){.tcols{grid-template-columns:1fr}}
 @media(max-width:640px){.prose th,.prose td{white-space:normal;padding:.4rem .45rem;font-size:.9rem}}
 .prose img{max-width:100%;height:auto;border-radius:10px;margin:.4em 0 1em;display:block}
@@ -406,7 +406,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 274';
+const BUILD = 'build 275';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1658,7 +1658,7 @@ function championshipsPage(){
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
     ${rules ? `<div class="tiles" style="margin-top:1.2rem"><a class="tile" href="#club-championships-rules"><h3>${ct('champ', 'Championship rules')}</h3><p>${esc(CHAMPRULESSUB || 'How the results are worked out, with the age class and course tables.')}</p></a></div>` : ''}
-    ${cards ? `<div class="champgrid">${cards}</div>` : (PAGETEXT.championships || PAGETEXT.championships_image ? '' : '<div class="empty">Championship results will be added here.</div>')}
+    ${cards ? `<div class="section-head" style="margin-top:1.8rem"><h2>Past club championships</h2></div><div class="champgrid">${cards}</div>` : (PAGETEXT.championships || PAGETEXT.championships_image ? '' : '<div class="empty">Championship results will be added here.</div>')}
   </section></div>`;
 }
 function agmPage(){
