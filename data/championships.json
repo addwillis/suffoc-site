@@ -31,28 +31,36 @@
     {
       "year": "2021",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2021-12-12",
+      "venue": "Lynford",
+      "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps2021.htm",
       "winner": "Martin Hore"
     },
     {
       "year": "2019",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2019-12-15",
+      "venue": "Shouldham Warrern",
+      "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps2019.htm",
       "winner": "Chloe Cracknell"
     },
     {
       "year": "2018",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2018-11-25",
+      "venue": "Rowney Warren",
+      "club": "WAOC",
       "resultsFile": "/documents/clubchamps/clubchamps2018.htm",
       "winner": "Lizzie Rosewell"
     },
     {
       "year": "2017",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2017-10-29",
+      "venue": "Brandon",
+      "club": "WAOC",
       "resultsFile": "/documents/clubchamps/clubchamps2017.htm",
       "winner": "Will Harrison"
     },
@@ -60,13 +68,16 @@
       "year": "2016",
       "event": "Club Championships",
       "date": "2026-12-04",
+      "venue": "Mildenhall North",
+      "club": "WAOC",
       "resultsFile": "/documents/clubchamps/clubchamps2016.htm",
       "winner": "Martin Hore"
     },
     {
       "year": "2015",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2015-12-13",
+      "venue": "Lynford",
       "resultsFile": "/documents/clubchamps/clubchamps2015.htm",
       "winner": "Ben Clarke",
       "winner2": "Barney Steventon Barnes"
@@ -74,7 +85,10 @@
     {
       "year": "2014",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2014-11-02",
+      "venue": "Mildenhall North",
+      "club": "WAOC",
+      "resultsLink": "https://www.waoc.org.uk/results/2014/2014-11-02/",
       "resultsFile": "/documents/clubchamps/clubchamps2014.htm",
       "winner": "Tim Harrison",
       "winner2": "Ben Clarke"
