@@ -53,13 +53,15 @@
       "year": "2017",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2017.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2017.htm",
+      "winner": "Will Harrison"
     },
     {
       "year": "2016",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2016.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2016.htm",
+      "winner": "Martin Hore"
     },
     {
       "year": "2015",
