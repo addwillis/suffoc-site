@@ -2,23 +2,32 @@
   "results": [
     {
       "year": "2025",
-      "resultsFile": "/documents/clubleague/2025 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2025 League Final.pdf",
+      "winner": "Sally Wilkinson",
+      "juniorWinner": "Ethan Radcliffe"
     },
     {
       "year": "2024",
-      "resultsFile": "/documents/clubleague/2024 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2024 League Final.pdf",
+      "winner": "Sally Wilkinson",
+      "juniorWinner": "Ethan Radcliffe"
     },
     {
       "year": "2021",
-      "resultsFile": "/documents/clubleague/2021 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2021 League Final.pdf",
+      "winner": "Sally Wilkinson"
     },
     {
       "year": "2020",
-      "resultsFile": "/documents/clubleague/2020 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2020 League Final.pdf",
+      "winner": "Sarah Mansel",
+      "juniorWinner": "Chloe Cracknell"
     },
     {
       "year": "2018",
-      "resultsFile": "/documents/clubleague/2018 League Final.pdf"
+      "resultsFile": "/documents/clubleague/2018 League Final.pdf",
+      "winner": "Clive Wilkinson",
+      "juniorWinner": "Tim Harrison"
     },
     {
       "year": "2017",
