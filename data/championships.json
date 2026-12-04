@@ -7,7 +7,7 @@
       "date": "2025-11-30",
       "venue": "Mildenhall North",
       "club": "WAOC",
-      "resultsFile": "/documents/2025_Club_Championships-2.pdf",
+      "resultsFile": "/documents/clubchamps/clubchamps2025.pdf",
       "winners": [
         {
           "member": "David Hodkinson"
@@ -20,7 +20,7 @@
       "date": "2024-11-10",
       "venue": "Hockham",
       "club": "NOR",
-      "resultsFile": "/documents/SUFFOC_Club_Championships_2024.pdf",
+      "resultsFile": "/documents/clubchamps/clubchamps2024.pdf",
       "winners": [
         {
           "member": "David Hodkinson"
@@ -33,12 +33,117 @@
       "date": "2023-10-01",
       "venue": "Epping Forest",
       "club": "HAVOC",
-      "resultsFile": "/documents/SUFFOC_Champs_2023_Results.pdf",
+      "resultsFile": "/documents/clubchamps/clubchamps2023.pdf",
       "winners": [
         {
           "member": "Louise Walker"
         }
       ]
+    },
+    {
+      "year": "2021",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2021.htm"
+    },
+    {
+      "year": "2019",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2019.htm"
+    },
+    {
+      "year": "2018",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2018.htm"
+    },
+    {
+      "year": "2017",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2017.htm"
+    },
+    {
+      "year": "2016",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2016.htm"
+    },
+    {
+      "year": "2015",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2015.htm"
+    },
+    {
+      "year": "2014",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2014.htm"
+    },
+    {
+      "year": "2013",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2013.htm"
+    },
+    {
+      "year": "2012",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2012.htm"
+    },
+    {
+      "year": "2011",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2011.htm"
+    },
+    {
+      "year": "2010",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2010.htm"
+    },
+    {
+      "year": "2009",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2009.htm"
+    },
+    {
+      "year": "2008",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2008.htm"
+    },
+    {
+      "year": "2007",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2007.htm"
+    },
+    {
+      "year": "2006",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2006.htm"
+    },
+    {
+      "year": "2005",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2005.htm"
+    },
+    {
+      "year": "2004",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2004.htm"
+    },
+    {
+      "year": "2003",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2003.htm"
+    },
+    {
+      "year": "2001",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2001.htm"
+    },
+    {
+      "year": "2000",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps2000.html"
+    },
+    {
+      "year": "1999",
+      "event": "Club Championships",
+      "resultsFile": "/documents/clubchamps/clubchamps1999.html"
     }
   ]
 }

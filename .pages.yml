@@ -5,7 +5,7 @@ media:
 - name: documents
   input: documents
   output: /documents
-  extensions: [pdf, doc, docx]
+  extensions: [pdf, doc, docx, htm, html]
 content:
 - name: grp_events
   label: Events
@@ -1633,7 +1633,7 @@ content:
           type: file
           options:
             media: documents
-          description: Upload the results as a PDF, if there is no online link.
+          description: Upload the results (PDF or HTML), if there is no online link.
         - name: note
           label: Note (optional)
           type: string
