@@ -404,7 +404,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 269';
+const BUILD = 'build 270';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -556,6 +556,7 @@ function memberId(v){
 
 const CLUB = [
   { id:'privacy',       title:'Data Privacy Policy', desc:'How we look after your personal data.', icon:'lock', hidden:true },
+  { id:'championships-rules', title:'Club Championship Rules', desc:'How the Club Championships are decided.', icon:'champ', hidden:true },
   { id:'about',         title:'About Us',          desc:'Who we are, where we run, and our club history.', icon:'clubabout' },
   { id:'committee',     title:'Committee',         desc:'Who does what on the committee.', icon:'committee' },
   { id:'league',        title:'League',            desc:'Club league events, rules and standings.', icon:'league' },
@@ -1622,6 +1623,14 @@ function otherClubPage(id){
 /* Club championships: one entry per year, winners picked from the members list. */
 const champWinnersOf = c => (c.winner || c.winner2) ? [c.winner, c.winner2].filter(Boolean).map(m => ({ member:m })) : asList(c.winners).filter(w => w);
 const champWinner = w => { const mid = w.member ? memberId(w.member) : null; return { mid:mid, name:mid ? MEMBERS[mid].name : String(w.otherName || w.member || '').trim() }; };
+function championshipRulesPage(){
+  const rules = String(CHAMPRULES || '').replace(/<[^>]*>/g, '').trim() ? richHTML(CHAMPRULES) : '';
+  return `${pageHead('Club Championship Rules', 'How the Club Championships are decided.', 'champ', true)}
+  <div class="wrap"><section class="section">
+    <a class="back" href="#club-championships">&larr; Back to Club Championships</a>
+    ${rules ? `<div class="prose" style="margin-top:1rem">${rules}</div>` : '<div class="empty">The rules will be added here.</div>'}
+  </section></div>`;
+}
 function championshipsPage(){
   const url = f => /^https?:\/\//i.test(f) ? f : (window.BASE || '/').replace(/\/$/, '') + '/' + String(f).replace(/^\/+/, '');
   const cards = CHAMPS.map(c => {
@@ -1641,7 +1650,7 @@ function championshipsPage(){
   return `${pageHead('Club Championships', 'Annual championship results and awards.', 'champ', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
-    ${rules ? `<details class="year" id="champ-rules" style="margin-top:1.2rem"><summary>Championship rules</summary><div class="prose" style="margin-top:.8rem">${rules}</div></details>` : ''}
+    ${rules ? `<div class="btns" style="margin:1.2rem 0 0"><a class="btn gold" href="#club-championships-rules">${ct('champ', 'Championship rules')}</a></div>` : ''}
     ${cards || (PAGETEXT.championships || PAGETEXT.championships_image ? '' : '<div class="empty">Championship results will be added here.</div>')}
   </section></div>`;
 }
@@ -1693,6 +1702,7 @@ function clubPage(id){
   if (id === 'agm') return agmPage();
   if (id === 'league') return leaguePage();
   if (id === 'championships') return championshipsPage();
+  if (id === 'championships-rules') return championshipRulesPage();
   const c = CLUB.find(x => x.id === id) || (id === 'contact' ? { title:'Contact', desc:'', icon:'contact' } : null);
   if (!c) return VIEWS.club();
   if (id === 'safeguarding') {
@@ -1840,13 +1850,6 @@ document.addEventListener('click', e => {
   document.addEventListener('keydown', esc2);
   document.body.appendChild(lb);
 });
-/* A link to #champ-rules in the Club Championships text opens the rules box on the page and scrolls to it. */
-document.addEventListener('click', e => {
-  const a = e.target.closest && e.target.closest('a[href="#champ-rules"]');
-  if (!a) return;
-  const d = document.getElementById('champ-rules'); if (!d) return;
-  e.preventDefault(); e.stopPropagation(); d.open = true; d.scrollIntoView({ behavior:'smooth', block:'start' });
-}, true);
 /* Admin mode: open the site once with ?admin to show an Edit button on every page (?admin=off hides it). It only links to Pages CMS, which asks for the GitHub login. */
 (function(){
   try {
@@ -1876,7 +1879,7 @@ function adminTarget(h){
   if (h.startsWith('tag-level-')) return cmsList('levels');
   if (h.startsWith('tag-type-')) return cmsList('eventtypes');
   const m = { events:cmsList('events'), mapped:cmsList('areas'), anytime:cmsList('permanent'), permanent:cmsList('permanent'), maprun:cmsFile('maprun'), otherclubs:cmsList('clubs'),
-    'club-committee':cmsList('roles'), 'club-league':cmsFile('league'), 'club-championships':cmsFile('championships'), 'club-agm':cmsFile('agm'), 'club-privacy':cmsFile('privacy') };
+    'club-committee':cmsList('roles'), 'club-league':cmsFile('league'), 'club-championships':cmsFile('championships'), 'club-championships-rules':cmsFile('championships'), 'club-agm':cmsFile('agm'), 'club-privacy':cmsFile('privacy') };
   return m[h] || cmsFile('pagetext');
 }
 function adminBar(h){
