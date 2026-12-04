@@ -103,7 +103,7 @@ p{margin:0 0 1rem;max-width:65ch}
 .btn.line{color:var(--navy);border-color:var(--navy)}
 .btn:hover{filter:brightness(1.08)}
 .btn.big{font-size:1.3rem;padding:1rem 2.2rem;border-radius:10px;box-shadow:0 2px 0 rgba(0,0,0,.15)}
-.champsub{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.champsub .pill{margin:0}.champwin{margin:.2rem 0 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.champwin .ci{width:1.15em;height:1.15em;fill:none;stroke:var(--gold,#c9a227);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em;margin-right:.1em}.champwin>span{font-weight:600}.champwin{font-weight:600}
+.champsub{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.champsub .pill{margin:0}.champwin{margin:.2rem 0 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.champwin .ci{width:1.15em;height:1.15em;fill:none;stroke:var(--gold,#c9a227);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em;margin-right:.1em}.champwin>span{font-weight:600}.tile .champwin{margin-top:.6rem}.champwin{font-weight:600}
 .facts dd.code a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
 .entrycard{background:var(--tint);border-color:#bcd7ec;text-align:center}
 .btn .ei{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;margin-right:.5rem}
@@ -406,7 +406,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 275';
+const BUILD = 'build 277';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1614,17 +1614,21 @@ function otherClubPage(id){
     <div class="section-head" style="margin-top:1.8rem"><h2>Upcoming league events</h2></div>
     ${up.length ? `<div class="events">${up.map(i => leagueCard(i, false)).join('')}</div>` : '<div class="empty">No league events from this club are listed at the moment.</div>'}
     ${years.map((y, n) => `<details class="year"${n === 0 ? ' open' : ''}><summary>${y}</summary><div class="events" style="margin-top:.8rem">${done.filter(i => i.date.slice(0, 4) === y).map(i => leagueCard(i, true)).join('')}</div></details>`).join('')}
-    ${champs.length ? `<div class="section-head" style="margin-top:1.8rem"><h2>Past club championships</h2></div><div class="tiles">${champs.map(x => {
+    ${champs.length ? `<div class="section-head" style="margin-top:1.8rem"><h2>Past club championships</h2></div><div class="champgrid">${champs.map(x => {
       const dd = x.date && /^\d{4}-\d{2}-\d{2}$/.test(String(x.date).trim()) ? fmtShort.format(parseDate(String(x.date).trim())) : '';
       const rf = x.resultsFile ? (window.BASE || '/').replace(/\/$/, '') + '/' + String(x.resultsFile).replace(/^\/+/, '') : String(x.resultsLink || '').trim();
       const line = [x.venue, dd].filter(Boolean).map(esc).join(' &middot; ');
-      return `<div class="tile"><h3>${esc(x.year)}${x.event ? ' ' + esc(x.event) : ''}</h3>${line ? `<p>${line}</p>` : ''}<p style="margin-top:.7rem"><a class="btn small line" href="${rf ? esc(rf) : '#club-championships'}" ${rf ? ext : ''}>${rf ? ct('results', 'Results') : 'Club Championships page'}</a></p></div>`;
+      return `<div class="tile"><h3>${esc(x.year)}${x.event ? ' ' + esc(x.event) : ''}</h3>${line ? `<p>${line}</p>` : ''}${champWinHTML(x)}<p class="links" style="margin-top:.7rem"><a class="btn small line" href="${rf ? esc(rf) : '#club-championships'}" ${rf ? ext : ''}>${rf ? ct('results', 'Results') : 'Club Championships page'}</a></p></div>`;
     }).join('')}</div>` : ''}
   </section></div>`;
 }
 /* Club championships: one entry per year, winners picked from the members list. */
 const champWinnersOf = c => (c.winner || c.winner2) ? [c.winner, c.winner2].filter(Boolean).map(m => ({ member:m })) : asList(c.winners).filter(w => w);
 const champWinner = w => { const mid = w.member ? memberId(w.member) : null; return { mid:mid, name:mid ? MEMBERS[mid].name : String(w.otherName || w.member || '').trim() }; };
+const champWinHTML = c => {
+  const winners = champWinnersOf(c).map(w => champWinner(w)).filter(w => w.name);
+  return winners.length ? `<p class="champwin">${ct('champ', winners.length > 1 ? 'Joint winners' : 'Winner')}<span class="${winners.length > 1 ? 'many' : ''}">${winners.map(w => w.mid ? `<a href="#person-${esc(w.mid)}">${esc(w.name)}</a>` : esc(w.name)).join('')}</span></p>` : '';
+};
 function championshipRulesPage(){
   let rules = String(CHAMPRULES || '').replace(/<[^>]*>/g, '').trim() ? richHTML(CHAMPRULES) : '';
   if (rules) {  /* headings followed by a table (Men, Women) sit side by side on wide screens */
@@ -1643,8 +1647,7 @@ function championshipsPage(){
   const cards = CHAMPS.map(c => {
     const d = c.date && /^\d{4}-\d{2}-\d{2}$/.test(String(c.date).trim()) ? fmtShort.format(parseDate(String(c.date).trim())) : '';
     const res = c.resultsFile ? url(c.resultsFile) : String(c.resultsLink || '').trim();
-    const winners = champWinnersOf(c).map(w => ({ cls:String(w.class || '').trim(), w:champWinner(w) })).filter(x => x.w.name);
-    const winLine = winners.length ? `<p class="champwin">${ct('champ', winners.length > 1 ? 'Joint winners' : 'Winner')}<span class="${winners.length > 1 ? 'many' : ''}">${winners.map(x => x.w.mid ? `<a href="#person-${esc(x.w.mid)}">${esc(x.w.name)}</a>` : esc(x.w.name)).join(winners.length > 1 ? '' : '')}</span></p>` : '';
+    const winLine = champWinHTML(c);
     const sub = [c.venue ? esc(c.venue) : '', d ? esc(d) : ''].filter(Boolean).join(' &middot; ');
     return `<article class="card"><h3>${esc(c.year)}${c.event ? ' ' + (c.eventLink ? `<a class="title-link" href="${esc(c.eventLink)}" ${ext}>${esc(c.event)}</a>` : esc(c.event)) : ''}</h3>
       ${c.club || sub ? `<p class="meta champsub">${c.club ? clubTag(c.club) : ''}${sub}</p>` : ''}
