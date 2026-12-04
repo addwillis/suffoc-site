@@ -2213,7 +2213,7 @@ content:
             - "Yvonne McLean"
             # END members
         - name: event
-          label: Event on the same day
+          label: Venue (the event held on the same day)
           type: select
           description: Optional. Pick the event that took place on the day of the AGM so the two link together.
           options:
@@ -2833,7 +2833,7 @@ content:
             path: images/pages
           description: Optional picture shown in the top right next to the text. On a phone it goes above the text.
       - name: league
-        label: LEAGUE PAGE
+        label: CLUB LEAGUE PAGE
         type: object
         fields:
         - name: sub
