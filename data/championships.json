@@ -124,56 +124,72 @@
     {
       "year": "2007",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2007-09-23",
+      "venue": "Hatfield Forest",
+      "club": "SOS",
       "resultsFile": "/documents/clubchamps/clubchamps2007.htm",
       "winner": "Anne Elvidge"
     },
     {
       "year": "2006",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2006-10-08",
+      "venue": "Hockham",
+      "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps2006.htm",
       "winner": "Bryn Wilkinson"
     },
     {
       "year": "2005",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2005-11-27",
+      "venue": "Brandon Park",
+      "club": "SOS",
       "resultsFile": "/documents/clubchamps/clubchamps2005.htm",
       "winner": "Goff Hill"
     },
     {
       "year": "2004",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2004-09-26",
+      "venue": "Hatfield Forest",
+      "club": "SOS",
       "resultsFile": "/documents/clubchamps/clubchamps2004.htm",
       "winner": "Andrew Breakwell"
     },
     {
       "year": "2003",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2003-10-26",
+      "venue": "Mildenhall",
+      "club": "WAOC",
       "resultsFile": "/documents/clubchamps/clubchamps2003.htm",
       "winner": "John Webb"
     },
     {
       "year": "2001",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2001-12-02",
+      "venue": "Lynford",
+      "club": "RAFO",
       "resultsFile": "/documents/clubchamps/clubchamps2001.htm",
       "winner": "John Webb"
     },
     {
       "year": "2000",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2000-11-12",
+      "venue": "Broaks Wood",
+      "club": "SOS",
       "resultsFile": "/documents/clubchamps/clubchamps2000.html",
       "winner": "Brendan Anglim"
     },
     {
       "year": "1999",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "1999-04-18",
+      "venue": "Cockley Cley",
+      "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps1999.html",
       "winner": "Goff Hill"
     }
