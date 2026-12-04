@@ -1794,6 +1794,21 @@
       "id": "haverhill"
     },
     {
+      "title": "Holbrook",
+      "date": "2022-09-10",
+      "level": "Local",
+      "eventType": [
+        "AGM",
+        "MapRun"
+      ],
+      "league": false,
+      "resultLinks": {
+        "results": "https://results.maprun.net/#/event_results?eventName=Holbrook%202022%20PXAS%20ScoreN45%20PZ0810092022"
+      },
+      "series": [],
+      "id": "holbrook"
+    },
+    {
       "title": "Holywells and Landseer Parks",
       "date": "2009-07-22",
       "series": [
