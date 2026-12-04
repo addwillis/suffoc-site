@@ -406,7 +406,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 289';
+const BUILD = 'build 290';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1685,7 +1685,7 @@ function agmPage(){
     const cid = x.chair ? memberId(x.chair) : '', ev = x.event ? EVENTS.find(e => e.id === String(x.event).trim()) : null;
     const lines = [(ok ? fmtShort.format(d) : '') + (x.note ? (ok ? '. ' : '') + esc(x.note) : ''),
       x.chair ? 'Chair: ' + (cid ? '<a href="#person-' + esc(cid) + '">' + esc(MEMBERS[cid].name) + '</a>' : esc(x.chair)) : '',
-      ev ? 'Venue: <a href="#event-' + esc(ev.id) + '">' + esc(ev.title) + '</a>' : ''].filter(Boolean);
+      ev ? 'Venue: <a href="#event-' + esc(ev.id) + '">' + esc(ev.title) + '</a>' : (String(x.venue || '').trim() ? 'Venue: ' + esc(String(x.venue).trim()) : '')].filter(Boolean);
     return `<div class="tile"><h3>${ct('agm', esc(title))}</h3>${lines.map(l => '<p>' + l + '</p>').join('')}<p style="margin-top:.7rem"><a class="btn small line" href="${esc(url(x.file))}" target="_blank" rel="noopener">${ct('download', 'Download PDF')}</a></p></div>`;
   }).join('');
   return `${pageHead('AGM Minutes', 'Minutes from past AGMs.', 'agm', true)}

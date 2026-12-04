@@ -2442,6 +2442,10 @@ content:
             - {"value": "brandon-1998", "label": "1998-10-11 Brandon"}
             - {"value": "shrubland", "label": "1998-09-20 Shrubland"}
             # END events
+        - name: venue
+          label: Venue (if there was no event)
+          type: string
+          description: Only if the AGM wasn't held at an event, for example Online. Shows as the venue. Leave empty if you picked an event above.
         - name: file
           label: Minutes file
           type: file
