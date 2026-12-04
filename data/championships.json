@@ -146,19 +146,22 @@
       "year": "2004",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2004.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2004.htm",
+      "winner": "Andrew Breakwell"
     },
     {
       "year": "2003",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2003.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2003.htm",
+      "winner": "John Webb"
     },
     {
       "year": "2001",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2001.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2001.htm",
+      "winner": "John Webb"
     },
     {
       "year": "2000",
@@ -170,7 +173,8 @@
       "year": "1999",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps1999.html"
+      "resultsFile": "/documents/clubchamps/clubchamps1999.html",
+      "winner": "Goff Hill"
     }
   ]
 }
