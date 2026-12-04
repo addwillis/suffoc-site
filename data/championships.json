@@ -67,7 +67,7 @@
     {
       "year": "2016",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2016-11-06",
       "venue": "Mildenhall North",
       "club": "WAOC",
       "resultsFile": "/documents/clubchamps/clubchamps2016.htm",
@@ -78,6 +78,7 @@
       "event": "Club Championships",
       "date": "2015-12-13",
       "venue": "Lynford",
+      "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps2015.htm",
       "winner": "Ben Clarke",
       "winner2": "Barney Steventon Barnes"
