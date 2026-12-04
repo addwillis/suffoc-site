@@ -70,6 +70,12 @@
     },
     {
       "name": "Chloe Cracknell",
+      "junior": false,
+      "gender": "W",
+      "id": "chloe-cracknell-1"
+    },
+    {
+      "name": "Chloe Cracknell",
       "id": "chloe-cracknell"
     },
     {
