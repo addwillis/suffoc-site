@@ -406,7 +406,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 287';
+const BUILD = 'build 288';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -561,7 +561,7 @@ const CLUB = [
   { id:'championships-rules', title:'Club Championship Rules', desc:'How the Club Championships are decided.', icon:'champ', hidden:true },
   { id:'about',         title:'About Us',          desc:'Who we are, where we run, and our club history.', icon:'clubabout' },
   { id:'committee',     title:'Committee',         desc:'Who does what on the committee.', icon:'committee' },
-  { id:'league',        title:'League',            desc:'Club league events, rules and standings.', icon:'league' },
+  { id:'league',        title:'Club League',       desc:'Club league events, rules and standings.', icon:'league' },
   { id:'championships', title:'Club Championships',desc:'Annual championship results and awards.', icon:'champ' },
   { id:'juniors',       title:'Juniors',           desc:'Junior orienteering and who to contact.', icon:'juniors' },
   { id:'kit',           title:'Club Kit',          desc:'Club clothing and how to get it.', icon:'kit' },
@@ -1076,7 +1076,7 @@ const VIEWS = {
         <div class="section-head"><h2>Upcoming events</h2><a class="more" href="#events">All events &rarr;</a></div>
         ${eventsList(upcoming().slice(0,3))}
       </section>
-      ${(() => { const n = leagueUpcoming()[0]; return n ? `<section class="section"><div class="section-head"><h2>Next club league event</h2><a class="more" href="#club-league">League &rarr;</a></div><div class="events">${leagueCard(n, false)}</div></section>` : ''; })()}
+      ${(() => { const n = leagueUpcoming()[0]; return n ? `<section class="section"><div class="section-head"><h2>Next club league event</h2><a class="more" href="#club-league">Club League &rarr;</a></div><div class="events">${leagueCard(n, false)}</div></section>` : ''; })()}
       <div class="two-col">
         <section class="section">
           <div class="section-head"><h2>Club news</h2><a class="more" href="#news">More news &rarr;</a></div>
@@ -1575,7 +1575,7 @@ function leaguePage(){
   const done = all.filter(i => !leagueIsUp(i)).sort((a, b) => parseDate(b.date) - parseDate(a.date));
   const years = [...new Set(done.map(i => i.date.slice(0, 4)))];
   const lresults = asList(LEAGUE.results).filter(r => r && r.year).sort((p, q) => String(q.year).localeCompare(String(p.year)));
-  return `${pageHead('League', 'Club league events, rules and standings.', 'league', true)}
+  return `${pageHead('Club League', 'Club league events, rules and standings.', 'league', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
     ${CLUBS.some(c => !/^suffoc$/i.test(String(c.name).trim())) ? '<p class="meta" style="margin:.8rem 0 0">Hosted by other clubs? See <a href="#otherclubs">neighbouring clubs</a>.</p>' : ''}
@@ -1602,7 +1602,7 @@ function otherClubsPage(){
   const tiles = CLUBS.filter(c => isE(c) && !/^suffoc$/i.test(String(c.name).trim())).sort((a, b) => (isE(b) - isE(a)) || String(a.name).localeCompare(String(b.name))).map(tile).join('');
   return `${pageHead('Neighbouring clubs', 'The clubs of the East Anglian Orienteering Association (EAOA).', 'clubbadge', true)}
   <div class="wrap"><section class="section">
-    <a class="back" href="#club-league">&larr; Back to League</a>
+    <a class="back" href="#club-league">&larr; Back to Club League</a>
     ${tiles ? `<div class="tiles" style="margin-top:1rem">${tiles}</div>` : '<div class="empty">Clubs will be added here.</div>'}
   </section></div>`;
 }
