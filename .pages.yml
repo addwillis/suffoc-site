@@ -1597,7 +1597,11 @@ content:
         type: rich-text
         options:
           format: html
-        description: Shown on the Club Championships page under Championship rules. Tables are supported.
+        description: Shown on the Club Championship Rules page, which the Championship rules box on the Club Championships page leads to. Tables are supported.
+      - name: rulesSub
+        label: Rules subtitle
+        type: string
+        description: The line under the title on the Club Championship Rules page. It is also shown in the Championship rules box on the Club Championships page.
       - name: championships
         label: Club championships
         type: object

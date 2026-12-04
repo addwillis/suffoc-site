@@ -405,7 +405,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 271';
+const BUILD = 'build 272';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -493,7 +493,7 @@ function loadData(areas, events){
   });
 }
 let CURKEY = '';
-let LEAGUE = {}, CHAMPS = [], CHAMPRULES = '', CLUBS = [], COMMITTEE = {}, ROLES = [], SERIES = [];
+let LEAGUE = {}, CHAMPS = [], CHAMPRULES = '', CHAMPRULESSUB = '', CLUBS = [], COMMITTEE = {}, ROLES = [], SERIES = [];
 const MAILDOMAIN = 'suffoc.co.uk';
 const fullEmail = e => { e = String(e || '').trim(); return e && e.indexOf('@') < 0 ? e + '@' + MAILDOMAIN : e; };  /* just the first part is enough: chair becomes chair@suffoc.co.uk */
 const roleByName = n => ROLES.find(x => String(x.name).trim().toLowerCase() === String(n).trim().toLowerCase());
@@ -1631,7 +1631,7 @@ function championshipRulesPage(){
     const hs = [...t.querySelectorAll('h3')].filter(h => h.nextElementSibling && h.nextElementSibling.tagName === 'TABLE');
     if (hs.length > 1) { const g = document.createElement('div'); g.className = 'tcols'; hs[0].before(g); hs.forEach(h => { const c = document.createElement('div'); c.className = 'tcol'; c.append(h, h.nextElementSibling); g.append(c); }); rules = t.innerHTML; }
   }
-  return `${pageHead('Club Championship Rules', 'How the Club Championships are decided.', 'champ', true)}
+  return `${pageHead('Club Championship Rules', esc(CHAMPRULESSUB || 'How the results are worked out, with the age class and course tables.'), 'champ', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#club-championships">&larr; Back to Club Championships</a>
     ${rules ? `<div class="prose" style="margin-top:1rem">${rules}</div>` : '<div class="empty">The rules will be added here.</div>'}
@@ -1656,7 +1656,7 @@ function championshipsPage(){
   return `${pageHead('Club Championships', 'Annual championship results and awards.', 'champ', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
-    ${rules ? `<div class="tiles" style="margin-top:1.2rem"><a class="tile" href="#club-championships-rules"><h3>${ct('champ', 'Championship rules')}</h3><p>How the results are worked out, with the age class and course tables.</p></a></div>` : ''}
+    ${rules ? `<div class="tiles" style="margin-top:1.2rem"><a class="tile" href="#club-championships-rules"><h3>${ct('champ', 'Championship rules')}</h3><p>${esc(CHAMPRULESSUB || 'How the results are worked out, with the age class and course tables.')}</p></a></div>` : ''}
     ${cards || (PAGETEXT.championships || PAGETEXT.championships_image ? '' : '<div class="empty">Championship results will be added here.</div>')}
   </section></div>`;
 }
@@ -1950,7 +1950,7 @@ Promise.all([
   fetch('data/redirects.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/maprun-courses.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/maprun-types.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd, mc, mt]) => { REDIRECTS = (rd && rd.redirects) || {}; MRTYPES = asList(mt).filter(x => x && x.name).sort((x, y) => (parseFloat(x.order) || 99) - (parseFloat(y.order) || 99) || String(x.name).localeCompare(String(y.name))); loadMaprunCourses(asList(mc)); ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
+]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd, mc, mt]) => { REDIRECTS = (rd && rd.redirects) || {}; MRTYPES = asList(mt).filter(x => x && x.name).sort((x, y) => (parseFloat(x.order) || 99) - (parseFloat(y.order) || 99) || String(x.name).localeCompare(String(y.name))); loadMaprunCourses(asList(mc)); ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPRULESSUB = String((ch && ch.rulesSub) || '').trim(); CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
   .catch(err => { status('FAILED: ' + err.message); view.innerHTML = '<div class="wrap"><div class="empty">Could not load the event data: ' + esc(err.message) + '</div></div>'; });
 </script>
 </body>
