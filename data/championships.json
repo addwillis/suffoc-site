@@ -39,13 +39,15 @@
       "year": "2019",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2019.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2019.htm",
+      "winner": "Chloe Cracknell"
     },
     {
       "year": "2018",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2018.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2018.htm",
+      "winner": "Lizzie Rosewell"
     },
     {
       "year": "2017",
