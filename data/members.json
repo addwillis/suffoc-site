@@ -252,6 +252,12 @@
       "id": "lenka-anstead"
     },
     {
+      "name": "Lizzie Rosewell",
+      "junior": false,
+      "gender": "W",
+      "id": "lizzie-rosewell"
+    },
+    {
       "name": "Louise Walker",
       "roles": [
         {
