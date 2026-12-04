@@ -1524,6 +1524,228 @@ content:
         label: League table link
         type: string
         description: The web address of the current league table, for example a Google Sheets link. Shows as a League table button.
+      - name: results
+        label: Final league results
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{year}'
+        fields:
+        - name: year
+          label: Year
+          type: string
+          description: For example 2025.
+        - name: resultsFile
+          label: Results file (optional)
+          type: file
+          options:
+            media: documents
+          description: Upload the final results (PDF or HTML), if there is no online link.
+        - name: resultsLink
+          label: Results link (optional)
+          type: string
+          description: The full web address of the results, for example a Google Sheets link. An uploaded file above is used first.
+        - name: winner
+          label: Senior winner
+          type: select
+          description: Pick the winner from People.
+          options:
+            values:
+            # BEGIN members
+            - "Adam Willis"
+            - "Alan Anstead"
+            - "Alan Bedder"
+            - "Andrew Breakwell"
+            - "Andrew Cordle"
+            - "Andrew Elliott"
+            - "Anne Elvidge"
+            - "Barney Steventon Barnes"
+            - "Ben Clarke"
+            - "Bert Park"
+            - "Bill McLean"
+            - "Bob Hill"
+            - "Brendan Anglim"
+            - "Bruce Marshall"
+            - "Bryn Wilkinson"
+            - "Chloe Cracknell"
+            - "Chris Davies"
+            - "Chris Gay"
+            - "Clarissa Napier"
+            - "Clive Coles"
+            - "Clive Tant"
+            - "Clive Wilkinson"
+            - "Colin Butler"
+            - "Colin West"
+            - "David Butler"
+            - "David Hodkinson"
+            - "Eddie Banks"
+            - "Emily Vallow"
+            - "Ethan Radcliffe"
+            - "Freya Askham"
+            - "Gareth Radcliffe"
+            - "Goff Hill"
+            - "Graham Louth"
+            - "Hannah Constable-Simmonds"
+            - "Jeanette Downing"
+            - "Jeff Baker"
+            - "John Clarke"
+            - "John Collyer"
+            - "John Liston"
+            - "John Webb"
+            - "Jon Housego"
+            - "Jonathan Creak"
+            - "Julian Dean"
+            - "Kevin Machin"
+            - "Kim Eden"
+            - "Lenka Anstead"
+            - "Lizzie Rosewell"
+            - "Louise Walker"
+            - "Martin Hore"
+            - "Martin Sellens"
+            - "Matt Clarke"
+            - "Michael Chopping"
+            - "Mike Bickle"
+            - "Mike Capper"
+            - "Mike Edwards"
+            - "Mike Sherwen"
+            - "Neil Carter"
+            - "Norman King"
+            - "Oliver Hague"
+            - "Pat Martin"
+            - "Paul Beckett"
+            - "Paul Butt"
+            - "Paul Lowe"
+            - "Perry Mole"
+            - "Pete Gay"
+            - "Peter Duthie"
+            - "Peter Haynes"
+            - "Peter Warland"
+            - "Peter Woods"
+            - "Phil Halford"
+            - "Richard Bonnett"
+            - "Richard Johnson"
+            - "Rob Coulter"
+            - "Robin Thomas"
+            - "Rod Mansel"
+            - "Roderick Mansel"
+            - "Roger Orpin"
+            - "Sally Wilkinson"
+            - "Sammy Gibbs"
+            - "Sarah Mansel"
+            - "Simon Hooton"
+            - "Simon Peck"
+            - "Stephen Borrill"
+            - "Steve Bones"
+            - "Steve Nobbs"
+            - "Steve Robertson"
+            - "Steve Scoffin"
+            - "Tim Eden"
+            - "Tim Harrison"
+            - "Will Harrison"
+            - "Wilson McLean"
+            - "Yvonne McLean"
+            # END members
+        - name: juniorWinner
+          label: Junior winner (optional)
+          type: select
+          description: Only if there was a separate junior winner that year.
+          options:
+            values:
+            # BEGIN members
+            - "Adam Willis"
+            - "Alan Anstead"
+            - "Alan Bedder"
+            - "Andrew Breakwell"
+            - "Andrew Cordle"
+            - "Andrew Elliott"
+            - "Anne Elvidge"
+            - "Barney Steventon Barnes"
+            - "Ben Clarke"
+            - "Bert Park"
+            - "Bill McLean"
+            - "Bob Hill"
+            - "Brendan Anglim"
+            - "Bruce Marshall"
+            - "Bryn Wilkinson"
+            - "Chloe Cracknell"
+            - "Chris Davies"
+            - "Chris Gay"
+            - "Clarissa Napier"
+            - "Clive Coles"
+            - "Clive Tant"
+            - "Clive Wilkinson"
+            - "Colin Butler"
+            - "Colin West"
+            - "David Butler"
+            - "David Hodkinson"
+            - "Eddie Banks"
+            - "Emily Vallow"
+            - "Ethan Radcliffe"
+            - "Freya Askham"
+            - "Gareth Radcliffe"
+            - "Goff Hill"
+            - "Graham Louth"
+            - "Hannah Constable-Simmonds"
+            - "Jeanette Downing"
+            - "Jeff Baker"
+            - "John Clarke"
+            - "John Collyer"
+            - "John Liston"
+            - "John Webb"
+            - "Jon Housego"
+            - "Jonathan Creak"
+            - "Julian Dean"
+            - "Kevin Machin"
+            - "Kim Eden"
+            - "Lenka Anstead"
+            - "Lizzie Rosewell"
+            - "Louise Walker"
+            - "Martin Hore"
+            - "Martin Sellens"
+            - "Matt Clarke"
+            - "Michael Chopping"
+            - "Mike Bickle"
+            - "Mike Capper"
+            - "Mike Edwards"
+            - "Mike Sherwen"
+            - "Neil Carter"
+            - "Norman King"
+            - "Oliver Hague"
+            - "Pat Martin"
+            - "Paul Beckett"
+            - "Paul Butt"
+            - "Paul Lowe"
+            - "Perry Mole"
+            - "Pete Gay"
+            - "Peter Duthie"
+            - "Peter Haynes"
+            - "Peter Warland"
+            - "Peter Woods"
+            - "Phil Halford"
+            - "Richard Bonnett"
+            - "Richard Johnson"
+            - "Rob Coulter"
+            - "Robin Thomas"
+            - "Rod Mansel"
+            - "Roderick Mansel"
+            - "Roger Orpin"
+            - "Sally Wilkinson"
+            - "Sammy Gibbs"
+            - "Sarah Mansel"
+            - "Simon Hooton"
+            - "Simon Peck"
+            - "Stephen Borrill"
+            - "Steve Bones"
+            - "Steve Nobbs"
+            - "Steve Robertson"
+            - "Steve Scoffin"
+            - "Tim Eden"
+            - "Tim Harrison"
+            - "Will Harrison"
+            - "Wilson McLean"
+            - "Yvonne McLean"
+            # END members
       - name: events
         label: Other clubs' league events
         type: object

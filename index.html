@@ -406,7 +406,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 278';
+const BUILD = 'build 279';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1572,6 +1572,7 @@ function leaguePage(){
   const all = leagueItems(), up = all.filter(leagueIsUp);
   const done = all.filter(i => !leagueIsUp(i)).sort((a, b) => parseDate(b.date) - parseDate(a.date));
   const years = [...new Set(done.map(i => i.date.slice(0, 4)))];
+  const lresults = asList(LEAGUE.results).filter(r => r && r.year).sort((p, q) => String(q.year).localeCompare(String(p.year)));
   return `${pageHead('League', 'Club league events, rules and standings.', 'league', true)}
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
@@ -1579,6 +1580,11 @@ function leaguePage(){
     ${rules || table ? `<div class="btns" style="margin:1rem 0 0">${table ? `<a class="btn gold" href="${esc(table)}" ${ext}>League table</a>` : ''}${rules ? `<a class="btn ${table ? 'line' : 'gold'}" href="${esc(rules)}" ${ext}>League rules</a>` : ''}</div>` : ''}
     <div class="section-head" style="margin-top:1.8rem"><h2>Upcoming league events</h2></div>
     ${up.length ? `<div class="events">${up.map(i => leagueCard(i, false)).join('')}</div>` : '<div class="empty">No league events are listed yet. Check back soon.</div>'}
+    ${lresults.length ? `<div class="section-head" style="margin-top:1.8rem"><h2>Past league results</h2></div><div class="champgrid">${lresults.map(r => {
+      const rf = r.resultsFile ? url(r.resultsFile) : String(r.resultsLink || '').trim();
+      const jr = String(r.juniorWinner || '').trim();
+      return `<article class="card"><h3>${esc(r.year)} League</h3>${winRowHTML(jr ? 'Senior winner' : 'Winner', [r.winner])}${jr ? winRowHTML('Junior winner', [jr]) : ''}${rf ? `<div class="links" style="margin-top:.9rem"><a class="btn small line" href="${esc(rf)}" ${ext}>${ct('results', 'Results')}</a></div>` : ''}</article>`;
+    }).join('')}</div>` : ''}
     ${years.map((y, n) => `<details class="year"${n === 0 ? ' open' : ''}><summary>${y}</summary><div class="events" style="margin-top:.8rem">${done.filter(i => i.date.slice(0, 4) === y).map(i => leagueCard(i, true)).join('')}</div></details>`).join('')}
   </section></div>`;
 }
@@ -1625,6 +1631,10 @@ function otherClubPage(id){
 /* Club championships: one entry per year, winners picked from the members list. */
 const champWinnersOf = c => (c.winner || c.winner2) ? [c.winner, c.winner2].filter(Boolean).map(m => ({ member:m })) : asList(c.winners).filter(w => w);
 const champWinner = w => { const mid = w.member ? memberId(w.member) : null; return { mid:mid, name:mid ? MEMBERS[mid].name : String(w.otherName || w.member || '').trim() }; };
+const winRowHTML = (label, names) => {
+  const w = names.map(n => champWinner({ member:n })).filter(x => x.name);
+  return w.length ? `<p class="champwin">${ct('champ', label)}<span>${w.map(x => x.mid ? `<a href="#person-${esc(x.mid)}">${esc(x.name)}</a>` : esc(x.name)).join('')}</span></p>` : '';
+};
 const champWinHTML = c => {
   const winners = champWinnersOf(c).map(w => champWinner(w)).filter(w => w.name);
   return winners.length ? `<p class="champwin">${ct('champ', winners.length > 1 ? 'Joint winners' : 'Winner')}<span class="${winners.length > 1 ? 'many' : ''}">${winners.map(w => w.mid ? `<a href="#person-${esc(w.mid)}">${esc(w.name)}</a>` : esc(w.name)).join('')}</span></p>` : '';
