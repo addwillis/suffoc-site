@@ -82,42 +82,57 @@
     {
       "year": "2013",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2013-10-27",
+      "venue": "Brandon",
+      "club": "WAOC",
+      "resultsLink": "https://www.waoc.org.uk/results/2013/2013-10-27/",
       "resultsFile": "/documents/clubchamps/clubchamps2013.htm",
       "winner": "Bryn Wilkinson"
     },
     {
       "year": "2012",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2012-10-21",
+      "venue": "Mildenhall North",
+      "club": "WAOC",
+      "resultsLink": "https://www.waoc.org.uk/results/2012/2012-10-21/",
       "resultsFile": "/documents/clubchamps/clubchamps2012.htm",
       "winner": "Martin Hore"
     },
     {
       "year": "2011",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2011-11-06",
+      "venue": "Sandringham",
+      "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps2011.htm",
       "winner": "Bryn Wilkinson"
     },
     {
       "year": "2010",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2010-11-14",
+      "venue": "Swaffham Heath",
+      "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps2010.htm",
       "winner": "Martin Hore"
     },
     {
       "year": "2009",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2009-10-25",
+      "venue": "Mildenhall",
+      "club": "WAOC",
+      "resultsLink": "https://www.waoc.org.uk/results/2009/2009-10-25/20091025.htm",
       "resultsFile": "/documents/clubchamps/clubchamps2009.htm",
       "winner": "Anne Elvidge"
     },
     {
       "year": "2008",
       "event": "Club Championships",
-      "date": "2026-12-04",
+      "date": "2008-11-09",
+      "venue": "Baddow Ridge",
+      "club": "SOS",
       "resultsFile": "/documents/clubchamps/clubchamps2008.htm",
       "winner": "Martin Hore"
     },
