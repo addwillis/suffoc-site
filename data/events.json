@@ -1803,7 +1803,8 @@
       ],
       "league": false,
       "resultLinks": {
-        "results": "https://results.maprun.net/#/event_results?eventName=Holbrook%202022%20PXAS%20ScoreN45%20PZ0810092022"
+        "results": "https://results.maprun.net/#/event_results?eventName=Holbrook%202022%20PXAS%20ScoreN45%20PZ0810092022",
+        "resultsLabel": "Results"
       },
       "series": [],
       "id": "holbrook"
