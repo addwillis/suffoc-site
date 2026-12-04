@@ -68,67 +68,79 @@
       "event": "Club Championships",
       "date": "2026-12-04",
       "resultsFile": "/documents/clubchamps/clubchamps2015.htm",
-      "winner": "Ben Clarke"
+      "winner": "Ben Clarke",
+      "winner2": "Barney Steventon Barnes"
     },
     {
       "year": "2014",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2014.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2014.htm",
+      "winner": "Tim Harrison",
+      "winner2": "Ben Clarke"
     },
     {
       "year": "2013",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2013.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2013.htm",
+      "winner": "Bryn Wilkinson"
     },
     {
       "year": "2012",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2012.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2012.htm",
+      "winner": "Martin Hore"
     },
     {
       "year": "2011",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2011.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2011.htm",
+      "winner": "Bryn Wilkinson"
     },
     {
       "year": "2010",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2010.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2010.htm",
+      "winner": "Martin Hore"
     },
     {
       "year": "2009",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2009.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2009.htm",
+      "winner": "Anne Elvidge"
     },
     {
       "year": "2008",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2008.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2008.htm",
+      "winner": "Martin Hore"
     },
     {
       "year": "2007",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2007.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2007.htm",
+      "winner": "Anne Elvidge"
     },
     {
       "year": "2006",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2006.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2006.htm",
+      "winner": "Bryn Wilkinson"
     },
     {
       "year": "2005",
       "event": "Club Championships",
       "date": "2026-12-04",
-      "resultsFile": "/documents/clubchamps/clubchamps2005.htm"
+      "resultsFile": "/documents/clubchamps/clubchamps2005.htm",
+      "winner": "Goff Hill"
     },
     {
       "year": "2004",
