@@ -1760,6 +1760,8 @@ content:
             - "Andrew Cordle"
             - "Andrew Elliott"
             - "Anne Elvidge"
+            - "Barney Steventon Barnes"
+            - "Ben Clarke"
             - "Bert Park"
             - "Bill McLean"
             - "Bob Hill"
@@ -1796,6 +1798,7 @@ content:
             - "Kevin Machin"
             - "Kim Eden"
             - "Lenka Anstead"
+            - "Lizzie Rosewell"
             - "Louise Walker"
             - "Martin Hore"
             - "Martin Sellens"
@@ -1841,7 +1844,6 @@ content:
             - "Will Harrison"
             - "Wilson McLean"
             - "Yvonne McLean"
-            # END members
             # END members
     - name: agm
       label: AGM Minutes
