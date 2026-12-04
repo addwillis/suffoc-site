@@ -402,7 +402,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 257';
+const BUILD = 'build 258';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1613,7 +1613,7 @@ function otherClubPage(id){
   </section></div>`;
 }
 /* Club championships: one entry per year, winners picked from the members list. */
-const champWinnersOf = c => c.winner ? [{ member:c.winner }] : asList(c.winners).filter(w => w);
+const champWinnersOf = c => (c.winner || c.winner2) ? [c.winner, c.winner2].filter(Boolean).map(m => ({ member:m })) : asList(c.winners).filter(w => w);
 const champWinner = w => { const mid = w.member ? memberId(w.member) : null; return { mid:mid, name:mid ? MEMBERS[mid].name : String(w.otherName || w.member || '').trim() }; };
 function championshipsPage(){
   const url = f => /^https?:\/\//i.test(f) ? f : (window.BASE || '/').replace(/\/$/, '') + '/' + String(f).replace(/^\/+/, '');
