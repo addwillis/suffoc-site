@@ -403,7 +403,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 265';
+const BUILD = 'build 267';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1610,7 +1610,12 @@ function otherClubPage(id){
     <div class="section-head" style="margin-top:1.8rem"><h2>Upcoming league events</h2></div>
     ${up.length ? `<div class="events">${up.map(i => leagueCard(i, false)).join('')}</div>` : '<div class="empty">No league events from this club are listed at the moment.</div>'}
     ${years.map((y, n) => `<details class="year"${n === 0 ? ' open' : ''}><summary>${y}</summary><div class="events" style="margin-top:.8rem">${done.filter(i => i.date.slice(0, 4) === y).map(i => leagueCard(i, true)).join('')}</div></details>`).join('')}
-    ${champs.length ? `<div class="section-head" style="margin-top:1.8rem"><h2>Club championships held here</h2></div><div class="tiles">${champs.map(x => `<a class="tile" href="#club-championships"><h3>${esc(x.year)}${x.event ? ' &middot; ' + esc(x.event) : ''}</h3><p>${esc(x.venue || '')}</p></a>`).join('')}</div>` : ''}
+    ${champs.length ? `<div class="section-head" style="margin-top:1.8rem"><h2>Past club championships</h2></div><div class="tiles">${champs.map(x => {
+      const dd = x.date && /^\d{4}-\d{2}-\d{2}$/.test(String(x.date).trim()) ? fmtShort.format(parseDate(String(x.date).trim())) : '';
+      const rf = x.resultsFile ? (window.BASE || '/').replace(/\/$/, '') + '/' + String(x.resultsFile).replace(/^\/+/, '') : String(x.resultsLink || '').trim();
+      const line = [x.venue, dd].filter(Boolean).map(esc).join(' &middot; ');
+      return `<div class="tile"><h3>${esc(x.year)}${x.event ? ' ' + esc(x.event) : ''}</h3>${line ? `<p>${line}</p>` : ''}<p style="margin-top:.7rem"><a class="btn small line" href="${rf ? esc(rf) : '#club-championships'}" ${rf ? ext : ''}>${rf ? ct('results', 'Results') : 'Club Championships page'}</a></p></div>`;
+    }).join('')}</div>` : ''}
   </section></div>`;
 }
 /* Club championships: one entry per year, winners picked from the members list. */
