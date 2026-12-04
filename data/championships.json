@@ -8,11 +8,7 @@
       "venue": "Mildenhall North",
       "club": "WAOC",
       "resultsFile": "/documents/clubchamps/clubchamps2025.pdf",
-      "winners": [
-        {
-          "member": "David Hodkinson"
-        }
-      ]
+      "winner": "David Hodkinson"
     },
     {
       "year": "2024",
@@ -21,11 +17,7 @@
       "venue": "Hockham",
       "club": "NOR",
       "resultsFile": "/documents/clubchamps/clubchamps2024.pdf",
-      "winners": [
-        {
-          "member": "David Hodkinson"
-        }
-      ]
+      "winner": "David Hodkinson"
     },
     {
       "year": "2023",
@@ -34,11 +26,7 @@
       "venue": "Epping Forest",
       "club": "HAVOC",
       "resultsFile": "/documents/clubchamps/clubchamps2023.pdf",
-      "winners": [
-        {
-          "member": "Louise Walker"
-        }
-      ]
+      "winner": "Louise Walker"
     },
     {
       "year": "2021",

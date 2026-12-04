@@ -402,7 +402,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 256';
+const BUILD = 'build 257';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1306,7 +1306,7 @@ function personPage(id){
     <div class="wrap">
       ${m.roles.length ? `<section class="section"><div class="section-head"><h2>Club Roles</h2></div>
         <div class="card"><dl class="facts" style="margin:0">${m.roles.map(r => `<dt>${esc(r.role)}</dt><dd>${r.email ? `<a href="mailto:${esc(r.email)}">${esc(r.email)}</a>` : ''}</dd>`).join('')}${m.phone ? `<dt>Phone</dt><dd><a href="tel:${esc(String(m.phone).replace(/\s+/g, ''))}">${esc(m.phone)}</a></dd>` : ''}</dl></div></section>` : ''}
-      ${(() => { const wins = []; CHAMPS.forEach(c => asList(c.winners).forEach(w => { if (w && w.member && memberId(w.member) === id) wins.push({ y:c.year, cls:String(w.class || '').trim(), ev:c.event }); })); return wins.length ? `<section class="section"><div class="section-head"><h2>Club Championship Wins</h2></div><div class="card"><dl class="facts" style="margin:0">${wins.map(x => `<dt>${esc(x.y)}</dt><dd>${esc([x.cls, x.ev].filter(Boolean).join(' \u00b7 '))}</dd>`).join('')}</dl></div></section>` : ''; })()}
+      ${(() => { const wins = []; CHAMPS.forEach(c => champWinnersOf(c).forEach(w => { if (w && w.member && memberId(w.member) === id) wins.push({ y:c.year, cls:'', ev:c.event }); })); return wins.length ? `<section class="section"><div class="section-head"><h2>Club Championship Wins</h2></div><div class="card"><dl class="facts" style="margin:0">${wins.map(x => `<dt>${esc(x.y)}</dt><dd>${esc([x.cls, x.ev].filter(Boolean).join(' \u00b7 '))}</dd>`).join('')}</dl></div></section>` : ''; })()}
       <section class="section"><div class="section-head"><h2>Event Official History</h2></div>
         ${(() => { const rc = {}; mine.forEach(x => x.r.forEach(r => { rc[r] = (rc[r] || 0) + 1; })); const ks = Object.keys(rc).sort((a, b) => rc[b] - rc[a]); return ks.length > 1 ? `<div class="rolefilter" role="group" aria-label="Filter by role"><button type="button" class="on" data-role="">All <span>${mine.length}</span></button>${ks.map(k => `<button type="button" data-role="${esc(k)}">${esc(k)} <span>${rc[k]}</span></button>`).join('')}</div>` : ''; })()}
         ${mine.length ? [...new Set(mine.map(x => x.ev.date.slice(0, 4)))].map(y => { const xs = mine.filter(x => x.ev.date.slice(0, 4) === y); return `<section class="yearblock"><h3 class="yearhead">${y} <span class="count">${xs.length} event${xs.length === 1 ? '' : 's'}</span></h3><div class="rlist">${xs.map(row).join('')}</div></section>`; }).join('') : '<div class="empty">No events are listed for this person yet.</div>'}</section>
@@ -1613,13 +1613,14 @@ function otherClubPage(id){
   </section></div>`;
 }
 /* Club championships: one entry per year, winners picked from the members list. */
+const champWinnersOf = c => c.winner ? [{ member:c.winner }] : asList(c.winners).filter(w => w);
 const champWinner = w => { const mid = w.member ? memberId(w.member) : null; return { mid:mid, name:mid ? MEMBERS[mid].name : String(w.otherName || w.member || '').trim() }; };
 function championshipsPage(){
   const url = f => /^https?:\/\//i.test(f) ? f : (window.BASE || '/').replace(/\/$/, '') + '/' + String(f).replace(/^\/+/, '');
   const cards = CHAMPS.map(c => {
     const d = c.date && /^\d{4}-\d{2}-\d{2}$/.test(String(c.date).trim()) ? fmtShort.format(parseDate(String(c.date).trim())) : '';
     const res = c.resultsFile ? url(c.resultsFile) : String(c.resultsLink || '').trim();
-    const winners = asList(c.winners).filter(w => w).map(w => ({ cls:String(w.class || '').trim(), w:champWinner(w) })).filter(x => x.w.name);
+    const winners = champWinnersOf(c).map(w => ({ cls:String(w.class || '').trim(), w:champWinner(w) })).filter(x => x.w.name);
     return `<article class="card" style="margin-top:1rem"><h3>${esc(c.year)}${c.event ? ' &middot; ' + (c.eventLink ? `<a class="title-link" href="${esc(c.eventLink)}" ${ext}>${esc(c.event)}</a>` : esc(c.event)) : ''}</h3>
       ${c.club ? clubTag(c.club) : ''}${d || c.venue ? `<p class="meta">${[d, c.venue].filter(Boolean).map(esc).join(' &middot; ')}</p>` : ''}
       ${winners.length ? `<dl class="facts" style="margin:.8rem 0 0">${winners.map(x => `<dt>${esc(x.cls)}</dt><dd>${x.w.mid ? `<a href="#person-${esc(x.w.mid)}">${esc(x.w.name)}</a>` : esc(x.w.name)}</dd>`).join('')}</dl>` : ''}
