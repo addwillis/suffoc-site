@@ -86,7 +86,7 @@
   },
   "championships": {
     "sub": "Annual championship results and rules",
-    "text": "<p>SUFFOC&nbsp;holds the Club Championships annually at an event&nbsp;staged by&nbsp;one of our neighbouring <a href=\"https://addwillis.github.io/suffoc-site/clubs\">EAOA</a> clubs, thus giving all SUFFOC members an opportunity to compete. The results are adjusted to take into account the age of each competitor and the technical difficulty of the course, and the winner is presented with the SUFFOC Punch Bowl. Full rules for the Club Championships are detailed here.</p>",
+    "text": "<p>SUFFOC&nbsp;holds the Club Championships annually at an event&nbsp;staged by&nbsp;one of our neighbouring <a href=\"https://addwillis.github.io/suffoc-site/clubs\">EAOA</a> clubs, thus giving all SUFFOC members an opportunity to compete. The results are adjusted to take into account the age of each competitor and the technical difficulty of the course. The winner is presented with the SUFFOC Punch Bowl. </p>",
     "image": "/images/news/Punchbowl.jpg"
   }
 }
