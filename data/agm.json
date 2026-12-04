@@ -40,14 +40,15 @@
       "date": "2021-09-05",
       "title": "AGM 2021",
       "chair": "Will Harrison",
+      "event": "nowton-and-hardwick-2021",
       "file": "/documents/AGM/AGM Minutes 050921.pdf"
     },
     {
       "date": "2020-09-10",
       "title": "AGM 2020",
       "chair": "Will Harrison",
-      "file": "/documents/AGM/AGM Minutes 100920.pdf",
-      "note": "Online"
+      "venue": "Online",
+      "file": "/documents/AGM/AGM Minutes 100920.pdf"
     },
     {
       "date": "2019-09-10",
@@ -59,24 +60,28 @@
       "date": "2018-09-18",
       "title": "AGM 2018",
       "chair": "Louise Walker",
+      "event": "ickworth-park-2018",
       "file": "/documents/AGM/AGM Minutes 230918.pdf"
     },
     {
       "date": "2017-09-23",
       "title": "AGM 2017",
       "chair": "Louise Walker",
+      "event": "haughley-park-2017",
       "file": "/documents/AGM/AGM Minutes 230917.pdf"
     },
     {
       "date": "2016-09-17",
       "title": "AGM 2016",
       "chair": "Louise Walker",
+      "event": "nowton-park-2016",
       "file": "/documents/AGM/AGM Minutes 170916.pdf"
     },
     {
       "date": "2015-09-05",
       "title": "AGM 2015",
       "chair": "Louise Walker",
+      "event": "haughley-park-2015",
       "file": "/documents/AGM/AGM Minutes 050915.pdf"
     }
   ]
