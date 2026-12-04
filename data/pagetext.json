@@ -86,7 +86,7 @@
   },
   "championships": {
     "sub": "Annual championship rules and results",
-    "text": "<p>SUFFOC&nbsp;holds the Club Championships annually at an event&nbsp;staged by&nbsp;one of our neighbouring <a href=\"https://addwillis.github.io/suffoc-site/clubs\">EAOA</a> clubs, thus giving all SUFFOC members an opportunity to compete. The results are adjusted to take into account the age of each competitor and the technical difficulty of the course. The winner is presented with the SUFFOC Punch Bowl. </p>",
+    "text": "<p>Once a year, SUFFOC members go head-to-head at the Club Championships, staged at an event run by one of our neighbouring <a href=\"https://addwillis.github.io/suffoc-site/clubs\">EAOA</a> clubs, so every member gets the chance to compete. Positions in the championship table are based on running pace, adjusted by an age-class fiddle factor. The champion takes home the SUFFOC Punch Bowl.</p>",
     "image": "/images/news/Punchbowl.jpg"
   }
 }
