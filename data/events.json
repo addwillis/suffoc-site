@@ -853,6 +853,10 @@
       "title": "Christchurch Park",
       "date": "2026-10-03",
       "level": "Local",
+      "eventType": [
+        "AGM",
+        "MapRun"
+      ],
       "league": false,
       "area": "Christchurch Park",
       "about": "<p></p>",
@@ -877,9 +881,7 @@
           }
         ]
       },
-      "eventType": [
-        "AGM"
-      ],
+      "series": [],
       "id": "christchurch-park"
     },
     {
