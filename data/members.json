@@ -77,6 +77,12 @@
       "id": "bob-hill"
     },
     {
+      "name": "Brendan Anglim",
+      "junior": false,
+      "gender": "M",
+      "id": "brendan-anglim"
+    },
+    {
       "name": "Bruce Marshall",
       "id": "bruce-marshall"
     },
