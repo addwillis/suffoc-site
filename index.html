@@ -220,6 +220,7 @@ dl.facts dd a:hover{color:var(--sky)}
 .prose table{display:block;max-width:100%;overflow-x:auto;border-collapse:collapse;margin:0 0 1.2em;font-size:.95rem}
 .prose th,.prose td{border:1px solid #d3d9e3;padding:.4rem .7rem;text-align:left;white-space:nowrap}
 .prose th{background:#eef2f8;color:var(--navy)}
+.champgrid{display:grid;gap:14px;margin-top:1.2rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.champgrid .card{margin:0;display:flex;flex-direction:column}.champgrid .card .links{margin-top:auto!important;padding-top:.9rem}.champwin>span.many{display:flex;flex-direction:column;gap:.15rem}
 .tcols{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;align-items:start}.tcol{min-width:0}@media(max-width:800px){.tcols{grid-template-columns:1fr}}
 @media(max-width:640px){.prose th,.prose td{white-space:normal;padding:.4rem .45rem;font-size:.9rem}}
 .prose img{max-width:100%;height:auto;border-radius:10px;margin:.4em 0 1em;display:block}
@@ -405,7 +406,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 272';
+const BUILD = 'build 274';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1643,9 +1644,9 @@ function championshipsPage(){
     const d = c.date && /^\d{4}-\d{2}-\d{2}$/.test(String(c.date).trim()) ? fmtShort.format(parseDate(String(c.date).trim())) : '';
     const res = c.resultsFile ? url(c.resultsFile) : String(c.resultsLink || '').trim();
     const winners = champWinnersOf(c).map(w => ({ cls:String(w.class || '').trim(), w:champWinner(w) })).filter(x => x.w.name);
-    const winLine = winners.length ? `<p class="champwin">${ct('champ', winners.length > 1 ? 'Joint winners' : 'Winner')}<span>${winners.map(x => x.w.mid ? `<a href="#person-${esc(x.w.mid)}">${esc(x.w.name)}</a>` : esc(x.w.name)).join(' &amp; ')}</span></p>` : '';
+    const winLine = winners.length ? `<p class="champwin">${ct('champ', winners.length > 1 ? 'Joint winners' : 'Winner')}<span class="${winners.length > 1 ? 'many' : ''}">${winners.map(x => x.w.mid ? `<a href="#person-${esc(x.w.mid)}">${esc(x.w.name)}</a>` : esc(x.w.name)).join(winners.length > 1 ? '' : '')}</span></p>` : '';
     const sub = [c.venue ? esc(c.venue) : '', d ? esc(d) : ''].filter(Boolean).join(' &middot; ');
-    return `<article class="card" style="margin-top:1rem"><h3>${esc(c.year)}${c.event ? ' ' + (c.eventLink ? `<a class="title-link" href="${esc(c.eventLink)}" ${ext}>${esc(c.event)}</a>` : esc(c.event)) : ''}</h3>
+    return `<article class="card"><h3>${esc(c.year)}${c.event ? ' ' + (c.eventLink ? `<a class="title-link" href="${esc(c.eventLink)}" ${ext}>${esc(c.event)}</a>` : esc(c.event)) : ''}</h3>
       ${c.club || sub ? `<p class="meta champsub">${c.club ? clubTag(c.club) : ''}${sub}</p>` : ''}
       ${winLine}
       ${res ? `<div class="links" style="margin-top:.9rem"><a class="btn small line" href="${esc(res)}" ${ext}>${ct('results', 'Results')}</a></div>` : ''}
@@ -1657,7 +1658,7 @@ function championshipsPage(){
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
     ${rules ? `<div class="tiles" style="margin-top:1.2rem"><a class="tile" href="#club-championships-rules"><h3>${ct('champ', 'Championship rules')}</h3><p>${esc(CHAMPRULESSUB || 'How the results are worked out, with the age class and course tables.')}</p></a></div>` : ''}
-    ${cards || (PAGETEXT.championships || PAGETEXT.championships_image ? '' : '<div class="empty">Championship results will be added here.</div>')}
+    ${cards ? `<div class="champgrid">${cards}</div>` : (PAGETEXT.championships || PAGETEXT.championships_image ? '' : '<div class="empty">Championship results will be added here.</div>')}
   </section></div>`;
 }
 function agmPage(){
