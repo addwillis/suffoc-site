@@ -2796,6 +2796,51 @@ content:
           options:
             path: images/pages
           description: Optional picture shown in the top right next to the text. On a phone it goes above the text.
+        - name: feesTitle
+          label: Fees heading
+          type: string
+          description: For example Fees 2026.
+        - name: feesIntro
+          label: Fees introduction
+          type: string
+          description: One or two sentences above the fee boxes.
+        - name: fees
+          label: Fee boxes
+          type: object
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{name}'
+          fields:
+          - name: name
+            label: Name
+            type: string
+            description: For example Senior, Young Adult, Junior or Family.
+          - name: ages
+            label: Age or who it is for
+            type: string
+            description: For example Age 21 to 25.
+          - name: total
+            label: Total price
+            type: string
+            description: The big price, for example £26.
+          - name: per
+            label: Per person or per family
+            type: string
+          - name: ba
+            label: British Orienteering part
+            type: string
+            description: For example £17.
+          - name: club
+            label: SUFFOC part
+            type: string
+            description: For example £9.
+        - name: after
+          label: How to join (below the fee boxes)
+          type: rich-text
+          options:
+            format: html
+          description: Text shown under the fee boxes, for example how to join and who to contact.
       - name: newcomers
         label: NEWCOMERS PAGE
         type: object
