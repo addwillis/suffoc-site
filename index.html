@@ -407,7 +407,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 294';
+const BUILD = 'build 296';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -568,7 +568,8 @@ const CLUB = [
   { id:'kit',           title:'Club Kit',          desc:'Club clothing and how to get it.', icon:'kit' },
   { id:'agm',           title:'AGM Minutes',       desc:'Minutes from past AGMs.', icon:'agm' },
   { id:'safeguarding',  title:'Safeguarding and Welfare', desc:'Who to talk to if you have a concern.', icon:'safeguard' },
-  { id:'membership',    title:'Membership',        desc:'How to join and what membership includes.', icon:'membership' }
+  { id:'membership',    title:'Membership',        desc:'How to join and what membership includes.', icon:'membership' },
+  { id:'membership-fees', title:'Membership Fees',  desc:'Yearly and part-year fees, and how to join.', icon:'membership' }
 ];
 
 /* Rough outline of Suffolk as [lon, lat]. Schematic only. */
@@ -1746,7 +1747,8 @@ function clubPage(id){
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
     ${id === 'safeguarding' ? safeguardingBoxes() : ''}
-    ${id === 'membership' ? membershipFees() : ''}
+    ${id === 'membership-fees' ? membershipFees() : ''}
+    ${id === 'membership' ? `<div class="tiles" style="margin-top:1.4rem"><a class="tile" href="#club-membership-fees"><h3>${ct('membership', 'Membership Fees')}</h3><p>${esc(subOf('membership-fees', 'Yearly and part-year fees, and how to join.'))}</p></a></div>` : ''}
     ${PAGETEXT[id] || PAGETEXT[id + '_image'] ? '' : `<div class="empty">This page is a placeholder. The content from the current site moves here.${extra}</div>`}
   </section></div>`;
 }
@@ -1846,15 +1848,15 @@ function membershipFees(){
   const dstr = v => String(v || '').trim().slice(0, 10);
   const longDate = v => { const d = new Date(dstr(v) + 'T00:00:00'); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { day:'numeric', month:'long', year:'numeric' }); };
   const cards = (list, ages) => `<div class="feegrid">${asList(list).filter(f => f && f.name).map(f => `<article class="card feecard"><h3>${esc(f.name)}</h3>${ages && f.ages ? `<p class="feeages">${esc(f.ages)}</p>` : ''}<p class="feetotal">${esc(f.total || '')}${f.per ? `<span>${esc(f.per)}</span>` : ''}</p><dl class="feesplit">${f.ba ? `<dt>British Orienteering</dt><dd>${esc(f.ba)}</dd>` : ''}${f.club ? `<dt>SUFFOC</dt><dd>${esc(f.club)}</dd>` : ''}</dl></article>`).join('')}</div>`;
-  const periods = asList(PAGETEXT.membership_feePeriods).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
+  const periods = asList(PAGETEXT['membership-fees_feePeriods']).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
   let cur = null, next = null;
   periods.forEach(p => { if (dstr(p.from) <= ymd) cur = p; else if (!next) next = p; });
   if (!cur && periods.length) { cur = periods[0]; next = periods[1] || null; }
-  const part = asList(PAGETEXT.membership_partYear).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
+  const part = asList(PAGETEXT['membership-fees_partYear']).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
   const pcur = part.find(p => dstr(p.from) <= ymd && (!dstr(p.until) || ymd <= dstr(p.until)));
   const pnext = part.find(p => dstr(p.from) > ymd);
-  const after = PAGETEXT.membership_after, afterPlain = String(after || '').replace(/<[^>]*>/g, '').trim();
-  const pIntro = String(PAGETEXT.membership_partYearIntro || '').trim();
+  const after = PAGETEXT['membership-fees_after'], afterPlain = String(after || '').replace(/<[^>]*>/g, '').trim();
+  const pIntro = String(PAGETEXT['membership-fees_partYearIntro'] || '').trim();
   let h = '';
   if (cur) h += `<div class="section-head"><h2>${esc(cur.title || 'Fees')}</h2></div>${cur.intro ? `<p class="meta" style="margin:.2rem 0 1rem">${esc(cur.intro)}</p>` : ''}${cards(cur.fees, true)}${next ? `<p class="meta" style="margin-top:.8rem">${esc(next.title || 'New fees')} apply from ${esc(longDate(next.from))}.</p>` : ''}`;
   if (part.length) {
