@@ -25,7 +25,7 @@
   --navy-deep:#00213F;
   --sky:#60CDF6;
   --tint:#E8F3FB;
-  --gold:#FFF200;--goldline:#E3B400;--course:#A3238E;
+  --gold:#FFF200;--goldline:#E3B400;--goldhover:#F2B705;--course:#A3238E;
   --paper:#F5F5F5;
   --card:#FFFFFF;
   --ink:#222222;
@@ -67,7 +67,7 @@ p{margin:0 0 1rem;max-width:65ch}
 .nav a{transition:color .15s,background-color .15s}
 .nav .ni{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;margin-right:.5rem;flex:none}
 .nav a:not(.join):hover,.nav a:not(.join):focus-visible{background:rgba(255,255,255,.08)}
-.nav .join:hover,.nav .join:focus-visible{background:#ffc933}
+.nav .join:hover,.nav .join:focus-visible{background:var(--goldhover)}
 .nav .join{display:inline-block;margin-top:.8rem;background:var(--gold);color:var(--navy);border:0;border-radius:8px;padding:.6rem 1.1rem;font-weight:700}
 @media (min-width:1180px){
   .site-header .wrap{display:flex;align-items:stretch;justify-content:space-between;gap:16px}
@@ -99,6 +99,7 @@ p{margin:0 0 1rem;max-width:65ch}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-block;font:700 1.02rem var(--body);text-decoration:none;padding:.75rem 1.25rem;border-radius:8px;border:2px solid transparent}
 .btn.gold{background:var(--gold);color:var(--navy)}
+.btn.gold:hover{background:var(--goldhover);filter:none}
 .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
 .btn.line{color:var(--navy);border-color:var(--navy)}
 .btn:hover{filter:brightness(1.08)}
@@ -407,7 +408,7 @@ dl.facts dd a:hover{color:var(--navy);text-decoration-color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 303';
+const BUILD = 'build 304';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
