@@ -221,7 +221,7 @@ dl.facts dd a:hover{color:var(--sky)}
 .prose th,.prose td{border:1px solid #d3d9e3;padding:.4rem .7rem;text-align:left;white-space:nowrap}
 .prose th{background:#eef2f8;color:var(--navy)}
 .champgrid{display:grid;gap:14px;margin-top:.8rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.champgrid .card{margin:0;display:flex;flex-direction:column}.champgrid .card .links{margin-top:auto!important;padding-top:.9rem}.champwin>span.many{display:flex;flex-direction:column;gap:.15rem}
-.feegrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}.feecard{margin:0;display:flex;flex-direction:column}.feecard h3{margin:0}.feeages{margin:.15rem 0 0;color:var(--muted,#5b6475);font-size:.92rem}@media(min-width:900px){.feeages{min-height:3.2em}}.feetotal{margin:.7rem 0 .8rem;font-size:2.3rem;font-weight:800;line-height:1;color:var(--navy)}.feetotal span{display:block;margin-top:.35rem;font-size:.85rem;font-weight:600;color:var(--muted,#5b6475)}.feesplit{margin:auto 0 0;padding-top:.7rem;border-top:1px solid #e1e6ef;display:grid;grid-template-columns:1fr auto;gap:.25rem .8rem;font-size:.95rem}.feesplit dt{color:var(--muted,#5b6475)}.feesplit dd{margin:0;font-weight:700;text-align:right}
+.feegrid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}.feecard{margin:0;display:flex;flex-direction:column}.feecard h3{margin:0}.feeages{margin:.15rem 0 0;color:var(--muted,#5b6475);font-size:.92rem}.feetotal{margin:auto 0 .8rem;padding-top:.7rem;font-size:2.3rem;font-weight:800;line-height:1;color:var(--navy)}.feetotal span{display:block;margin-top:.35rem;font-size:.85rem;font-weight:600;color:var(--muted,#5b6475)}.feesplit{margin:0;padding-top:.7rem;border-top:1px solid #e1e6ef;display:grid;grid-template-columns:1fr auto;gap:.25rem .8rem;font-size:.95rem}.feesplit dt{color:var(--muted,#5b6475)}.feesplit dd{margin:0;font-weight:700;text-align:right}
 .tcols{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;align-items:start}.tcol{min-width:0}@media(max-width:800px){.tcols{grid-template-columns:1fr}}
 @media(max-width:640px){.prose th,.prose td{white-space:normal;padding:.4rem .45rem;font-size:.9rem}}
 .prose img{max-width:100%;height:auto;border-radius:10px;margin:.4em 0 1em;display:block}
@@ -407,7 +407,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 291';
+const BUILD = 'build 294';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1842,11 +1842,28 @@ function updatedLine(name){
   return '<p class="updated">Last updated: ' + esc(u) + '</p>';
 }
 function membershipFees(){
-  const fees = asList(PAGETEXT.membership_fees).filter(f => f && f.name);
-  const title = String(PAGETEXT.membership_feesTitle || '').trim(), intro = String(PAGETEXT.membership_feesIntro || '').trim(), after = PAGETEXT.membership_after;
-  const afterPlain = String(after || '').replace(/<[^>]*>/g, '').trim();
-  if (!fees.length && !afterPlain) return '';
-  return `${fees.length ? `<div class="section-head"><h2>${esc(title || 'Fees')}</h2></div>${intro ? `<p class="meta" style="margin:.2rem 0 1rem">${esc(intro)}</p>` : ''}<div class="feegrid">${fees.map(f => `<article class="card feecard"><h3>${esc(f.name)}</h3>${f.ages ? `<p class="feeages">${esc(f.ages)}</p>` : ''}<p class="feetotal">${esc(f.total || '')}${f.per ? `<span>${esc(f.per)}</span>` : ''}</p><dl class="feesplit">${f.ba ? `<dt>British Orienteering</dt><dd>${esc(f.ba)}</dd>` : ''}${f.club ? `<dt>SUFFOC</dt><dd>${esc(f.club)}</dd>` : ''}</dl></article>`).join('')}</div>` : ''}${afterPlain ? `<div class="prose" style="margin-top:1.6rem">${richHTML(after)}</div>` : ''}`;
+  const today = new Date(); const ymd = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+  const dstr = v => String(v || '').trim().slice(0, 10);
+  const longDate = v => { const d = new Date(dstr(v) + 'T00:00:00'); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { day:'numeric', month:'long', year:'numeric' }); };
+  const cards = (list, ages) => `<div class="feegrid">${asList(list).filter(f => f && f.name).map(f => `<article class="card feecard"><h3>${esc(f.name)}</h3>${ages && f.ages ? `<p class="feeages">${esc(f.ages)}</p>` : ''}<p class="feetotal">${esc(f.total || '')}${f.per ? `<span>${esc(f.per)}</span>` : ''}</p><dl class="feesplit">${f.ba ? `<dt>British Orienteering</dt><dd>${esc(f.ba)}</dd>` : ''}${f.club ? `<dt>SUFFOC</dt><dd>${esc(f.club)}</dd>` : ''}</dl></article>`).join('')}</div>`;
+  const periods = asList(PAGETEXT.membership_feePeriods).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
+  let cur = null, next = null;
+  periods.forEach(p => { if (dstr(p.from) <= ymd) cur = p; else if (!next) next = p; });
+  if (!cur && periods.length) { cur = periods[0]; next = periods[1] || null; }
+  const part = asList(PAGETEXT.membership_partYear).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
+  const pcur = part.find(p => dstr(p.from) <= ymd && (!dstr(p.until) || ymd <= dstr(p.until)));
+  const pnext = part.find(p => dstr(p.from) > ymd);
+  const after = PAGETEXT.membership_after, afterPlain = String(after || '').replace(/<[^>]*>/g, '').trim();
+  const pIntro = String(PAGETEXT.membership_partYearIntro || '').trim();
+  let h = '';
+  if (cur) h += `<div class="section-head"><h2>${esc(cur.title || 'Fees')}</h2></div>${cur.intro ? `<p class="meta" style="margin:.2rem 0 1rem">${esc(cur.intro)}</p>` : ''}${cards(cur.fees, true)}${next ? `<p class="meta" style="margin-top:.8rem">${esc(next.title || 'New fees')} apply from ${esc(longDate(next.from))}.</p>` : ''}`;
+  if (part.length) {
+    h += `<div class="section-head" style="margin-top:2rem"><h2>Joining part way through the year?</h2></div>${pIntro ? `<p class="meta" style="margin:.2rem 0 1rem">${esc(pIntro)}</p>` : ''}`;
+    if (pcur) h += `<h3 style="margin:0 0 .8rem">${esc(pcur.title || '')}</h3>${cards(pcur.fees, false)}`;
+    else if (pnext) h += `<p class="meta">Part-year rates for new members start on ${esc(longDate(pnext.from))}.</p>`;
+  }
+  if (afterPlain) h += `<div class="prose" style="margin-top:1.6rem">${richHTML(after)}</div>`;
+  return h;
 }
 function introText(name, html){
   const t = PAGETEXT[name], plain = String(t == null ? '' : t).replace(/<[^>]*>/g, '').replace(/&nbsp;/g, ' ').trim();

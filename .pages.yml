@@ -2796,45 +2796,114 @@ content:
           options:
             path: images/pages
           description: Optional picture shown in the top right next to the text. On a phone it goes above the text.
-        - name: feesTitle
-          label: Fees heading
-          type: string
-          description: For example Fees 2026.
-        - name: feesIntro
-          label: Fees introduction
-          type: string
-          description: One or two sentences above the fee boxes.
-        - name: fees
-          label: Fee boxes
+        - name: feePeriods
+          label: Yearly fees
           type: object
+          description: One entry for each year. The page shows the entry whose start date has passed, and switches by itself on that date. Add next year's as soon as it is agreed.
           list:
             collapsible:
               collapsed: true
-              summary: '{name}'
+              summary: '{title}'
           fields:
-          - name: name
-            label: Name
+          - name: from
+            label: Starts on
             type: string
-            description: For example Senior, Young Adult, Junior or Family.
-          - name: ages
-            label: Age or who it is for
+            description: The date these fees start, as YYYY-MM-DD, for example 2027-01-01.
+          - name: title
+            label: Heading
             type: string
-            description: For example Age 21 to 25.
-          - name: total
-            label: Total price
+            description: For example Fees 2027.
+          - name: intro
+            label: Introduction
             type: string
-            description: The big price, for example £26.
-          - name: per
-            label: Per person or per family
+            description: One or two sentences above the fee boxes.
+          - name: fees
+            label: Fee boxes
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{name}'
+            fields:
+              - name: name
+                label: Name
+                type: string
+                description: For example Senior, Young Adult, Junior or Family.
+              - name: ages
+                label: Age or who it is for
+                type: string
+                description: For example Age 21 to 25.
+              - name: total
+                label: Total price
+                type: string
+                description: The big price, for example £26.
+              - name: per
+                label: Per person or per family
+                type: string
+              - name: ba
+                label: British Orienteering part
+                type: string
+                description: For example £17.
+              - name: club
+                label: SUFFOC part
+                type: string
+                description: For example £9.
+        - name: partYearIntro
+          label: Part-year introduction
+          type: string
+          description: Shown above the part-year fees. Who they are for.
+        - name: partYear
+          label: Part-year fees (new members)
+          type: object
+          description: One entry for each period, for example 1 May to 31 August. The page shows the one that is current today. Before the first period starts, it says when part-year rates begin.
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{title}'
+          fields:
+          - name: from
+            label: Starts on
             type: string
-          - name: ba
-            label: British Orienteering part
+            description: First day of this period, as YYYY-MM-DD.
+          - name: until
+            label: Ends on
             type: string
-            description: For example £17.
-          - name: club
-            label: SUFFOC part
+            description: Last day of this period, as YYYY-MM-DD.
+          - name: title
+            label: Heading
             type: string
-            description: For example £9.
+            description: For example New members joining from 1 May to 31 August 2027.
+          - name: fees
+            label: Fee boxes
+            type: object
+            list:
+              collapsible:
+                collapsed: true
+                summary: '{name}'
+            fields:
+              - name: name
+                label: Name
+                type: string
+                description: For example Senior, Young Adult, Junior or Family.
+              - name: ages
+                label: Age or who it is for
+                type: string
+                description: For example Age 21 to 25.
+              - name: total
+                label: Total price
+                type: string
+                description: The big price, for example £26.
+              - name: per
+                label: Per person or per family
+                type: string
+              - name: ba
+                label: British Orienteering part
+                type: string
+                description: For example £17.
+              - name: club
+                label: SUFFOC part
+                type: string
+                description: For example £9.
         - name: after
           label: How to join (below the fee boxes)
           type: rich-text
