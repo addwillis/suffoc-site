@@ -23,7 +23,7 @@
      Contour-line hero, control-circle map pins. Single light theme by choice. */
   --navy:#003563;
   --navy-deep:#00213F;
-  --sky:#4DA3E0;
+  --sky:#60CDF6;
   --tint:#E8F3FB;
   --gold:#FFF200;--goldline:#E3B400;--course:#A3238E;
   --paper:#F5F5F5;
@@ -134,7 +134,7 @@ p{margin:0 0 1rem;max-width:65ch}
 .datebox .wd{display:block;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;color:#BFD3EA}
 .datebox .day{display:block;font-size:2.2rem;font-weight:700;line-height:1}
 .datebox .mon{display:block;font-size:1rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
-.pill{text-decoration:none;display:inline-block;font:600 .75rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;background:var(--tint);color:var(--navy);padding:.3rem .55rem;border-radius:999px;margin-bottom:.45rem}
+.pill{text-decoration:none;display:inline-block;font:600 .75rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;background:rgba(96,205,246,.4);color:var(--navy);padding:.3rem .55rem;border-radius:999px;margin-bottom:.45rem}
 a.pill:hover{background:var(--navy);color:#fff}
 .meta{color:var(--muted);margin:.3rem 0 .7rem;font-weight:500}
 .links{display:flex;flex-wrap:wrap;gap:8px}
@@ -151,7 +151,7 @@ dl.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;marg
 dl.facts dt{color:var(--muted);font-weight:500}
 dl.facts dd{margin:0;font-weight:600;overflow-wrap:anywhere}
 dl.facts dd a{color:var(--navy);text-decoration:underline;text-underline-offset:3px}
-dl.facts dd a:hover{color:var(--sky)}
+dl.facts dd a:hover{color:var(--navy);text-decoration-color:var(--sky)}
 .detail-grid > *{min-width:0}
 .code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-weight:600;font-size:.98rem}
 .ctable{width:100%;border-collapse:collapse;margin-top:.8rem}
@@ -407,7 +407,7 @@ dl.facts dd a:hover{color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 298';
+const BUILD = 'build 303';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
@@ -1063,7 +1063,7 @@ const VIEWS = {
   home(){
     return `<section class="hero">
       <svg class="contours" viewBox="0 0 800 400" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
-        <g fill="none" stroke="#4DA3E0" stroke-width="1.2" opacity=".4" vector-effect="non-scaling-stroke">
+        <g fill="none" stroke="#60CDF6" stroke-width="1.2" opacity=".4" vector-effect="non-scaling-stroke">
           ${[0.35,0.55,0.75,1,1.25,1.5,1.8].map(s => `<path vector-effect="non-scaling-stroke" transform="translate(600 210) scale(${s}) translate(-300 -260)" d="M120,260 C100,180 170,110 260,120 C350,130 400,60 480,110 C560,160 540,260 470,300 C400,340 380,420 280,410 C190,400 140,340 120,260Z"/>`).join('')}
         </g>
       </svg>
