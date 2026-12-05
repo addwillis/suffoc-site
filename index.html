@@ -63,7 +63,8 @@ p{margin:0 0 1rem;max-width:65ch}
 .nav.open{display:block}
 .nav ul{list-style:none;margin:0;padding:0}
 .nav a{display:block;color:#fff;text-decoration:none;font:600 1.05rem var(--body);padding:.7rem .25rem;border-bottom:1px solid rgba(255,255,255,.14)}
-.nav a[aria-current="page"]{color:var(--gold)}
+.nav a[aria-current="page"]{color:var(--goldhover)}
+.nav a:not(.join):not([aria-current="page"]):hover,.nav a:not(.join):not([aria-current="page"]):focus-visible{color:var(--gold)}
 .nav a{transition:color .15s,background-color .15s}
 .nav .ni{width:1.15em;height:1.15em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.2em;margin-right:.5rem;flex:none}
 .nav a:not(.join):hover,.nav a:not(.join):focus-visible{background:rgba(255,255,255,.08)}
@@ -85,8 +86,10 @@ p{margin:0 0 1rem;max-width:65ch}
   .nav,.nav.open{display:block;padding:0}
   .nav ul{display:flex;align-items:center;gap:2px}
   .nav a{border-bottom:3px solid transparent;padding:1.2rem .7rem 1rem;font-size:1rem}
-  .nav a[aria-current="page"]{border-bottom-color:var(--gold)}
+  .nav a[aria-current="page"]{border-bottom-color:var(--goldhover)}
   .nav a:not(.join):hover,.nav a:not(.join):focus-visible{background:none;border-bottom-color:rgba(255,255,255,.75)}
+  .nav a:not(.join):not([aria-current="page"]):hover,.nav a:not(.join):not([aria-current="page"]):focus-visible{border-bottom-color:var(--gold)}
+  .nav a[aria-current="page"]:hover,.nav a[aria-current="page"]:focus-visible{border-bottom-color:var(--goldhover)}
   .nav .join{margin:0 0 0 10px;padding:.5rem 1rem;border-bottom:0}
 }
 
@@ -101,7 +104,8 @@ p{margin:0 0 1rem;max-width:65ch}
 .btn.gold{background:var(--goldhover);color:var(--navy)}
 .btn.gold:hover{background:var(--gold);filter:none}
 .btn.ghost{color:#fff;border-color:rgba(255,255,255,.7)}
-.btn.line{color:var(--navy);border-color:var(--navy)}
+.btn.line{color:var(--navy);border-color:var(--navy);background:#fff;transition:background-color .15s,color .15s}
+.btn.line:hover{background:var(--navy);color:#fff;filter:none}
 .btn:hover{filter:brightness(1.08)}
 .btn.big{font-size:1.3rem;padding:1rem 2.2rem;border-radius:10px;box-shadow:0 2px 0 rgba(0,0,0,.15)}
 .champsub{display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}.champsub .pill{margin:0}.champwin{margin:.2rem 0 0;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}.champwin .ci{width:1.15em;height:1.15em;fill:none;stroke:var(--gold,#c9a227);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-.15em;margin-right:.1em}.champwin>span{font-weight:600}.tile .champwin{margin-top:.6rem}.champwin{font-weight:600}
@@ -172,6 +176,8 @@ dl.facts dd a:hover{color:var(--navy);text-decoration-color:var(--sky)}
 .yearhead .count{font:500 1rem var(--body);color:var(--muted);text-transform:none;letter-spacing:0}
 .rolefilter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1.2rem}
 .rolefilter button{font:600 .85rem var(--body);padding:.45rem .8rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--navy);cursor:pointer}
+.rolefilter button:not(.on):hover{background:var(--navy);border-color:var(--navy);color:#fff}
+.rolefilter button:not(.on):hover span{color:#BFD3EA}
 .rolefilter button span{font-weight:500;color:var(--muted);margin-left:.2rem}
 .rolefilter button.on{background:var(--navy);border-color:var(--navy);color:#fff}
 .rolefilter button.on span{color:#BFD3EA}
@@ -408,7 +414,7 @@ dl.facts dd a:hover{color:var(--navy);text-decoration-color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 305';
+const BUILD = 'build 307';
 function status(msg){ let el = document.getElementById('status'); if(!el){ el = document.createElement('p'); el.id='status'; el.style.cssText='position:fixed;left:0;right:0;bottom:0;margin:0;padding:.4rem .8rem;background:#fff3cd;color:#222;font:13px sans-serif;z-index:99'; document.body.appendChild(el);} el.textContent = BUILD + ': ' + msg; }
 /* If a newer index.html has been published, reload once to pick it up (GitHub Pages can serve a cached copy for a few minutes). */
 function checkNewer(){
