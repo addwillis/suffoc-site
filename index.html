@@ -414,7 +414,7 @@ dl.facts dd a:hover{color:var(--navy);text-decoration-color:var(--sky)}
    Events and areas are in data/events.json and data/areas.json (edit them in Pages CMS). The lists below are news and club pages.
    Coordinates are approximate sample values.
    ===================================================================== */
-const BUILD = 'build 313';
+const BUILD = 'build 315';
 function status(msg){ let adm = false; try { adm = localStorage.getItem('suffocAdmin') === '1'; } catch (e) {}
   /* The build bar (build number, counts) only shows in admin mode; errors always show. */
   if (!adm && !/error|failed/i.test(msg)) { const o = document.getElementById('status'); if (o) o.remove(); return; }
@@ -578,8 +578,7 @@ const CLUB = [
   { id:'kit',           title:'Club Kit',          desc:'Club clothing and how to get it.', icon:'kit' },
   { id:'agm',           title:'AGM Minutes',       desc:'Minutes from past AGMs.', icon:'agm' },
   { id:'safeguarding',  title:'Safeguarding and Welfare', desc:'Who to talk to if you have a concern.', icon:'safeguard' },
-  { id:'membership',    title:'Membership',        desc:'How to join and what membership includes.', icon:'membership' },
-  { id:'membership-fees', title:'Membership Fees',  desc:'Yearly and part-year fees, and how to join.', icon:'membership' }
+  { id:'membership',    title:'Membership',        desc:'How to join and what membership includes.', icon:'membership' }
 ];
 
 /* Rough outline of Suffolk as [lon, lat]. Schematic only. */
@@ -1732,6 +1731,7 @@ function safeguardingBoxes(){
   </div>`;
 }
 function clubPage(id){
+  if (id === 'membership-fees') id = 'membership'; /* the fees now sit on the Membership page; old links still work */
   if (id === 'committee') return committeePage();
   if (id === 'agm') return agmPage();
   if (id === 'league') return leaguePage();
@@ -1756,8 +1756,7 @@ function clubPage(id){
   <div class="wrap"><section class="section">
     <a class="back" href="#club">&larr; Back to Club</a>
     ${id === 'safeguarding' ? safeguardingBoxes() : ''}
-    ${id === 'membership-fees' ? membershipFees() : ''}
-    ${id === 'membership' ? `<div class="tiles" style="margin-top:1.4rem"><a class="tile" href="#club-membership-fees"><h3>${ct('membership', 'Membership Fees')}</h3><p>${esc(subOf('membership-fees', 'Yearly and part-year fees, and how to join.'))}</p></a></div>` : ''}
+    ${id === 'membership' ? membershipFees() : ''}
     ${PAGETEXT[id] || PAGETEXT[id + '_image'] ? '' : `<div class="empty">This page is a placeholder. The content from the current site moves here.${extra}</div>`}
   </section></div>`;
 }
@@ -1857,15 +1856,15 @@ function membershipFees(){
   const dstr = v => String(v || '').trim().slice(0, 10);
   const longDate = v => { const d = new Date(dstr(v) + 'T00:00:00'); return isNaN(d) ? '' : d.toLocaleDateString('en-GB', { day:'numeric', month:'long', year:'numeric' }); };
   const cards = (list, ages) => `<div class="feegrid">${asList(list).filter(f => f && f.name).map(f => `<article class="card feecard"><h3>${esc(f.name)}</h3>${ages && f.ages ? `<p class="feeages">${esc(f.ages)}</p>` : ''}<p class="feetotal">${esc(f.total || '')}${f.per ? `<span>${esc(f.per)}</span>` : ''}</p><dl class="feesplit">${f.ba ? `<dt>British Orienteering</dt><dd>${esc(f.ba)}</dd>` : ''}${f.club ? `<dt>SUFFOC</dt><dd>${esc(f.club)}</dd>` : ''}</dl></article>`).join('')}</div>`;
-  const periods = asList(PAGETEXT['membership-fees_feePeriods']).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
+  const periods = asList(PAGETEXT['membership_feePeriods']).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
   let cur = null, next = null;
   periods.forEach(p => { if (dstr(p.from) <= ymd) cur = p; else if (!next) next = p; });
   if (!cur && periods.length) { cur = periods[0]; next = periods[1] || null; }
-  const part = asList(PAGETEXT['membership-fees_partYear']).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
+  const part = asList(PAGETEXT['membership_partYear']).filter(p => p && dstr(p.from)).sort((p, q) => dstr(p.from).localeCompare(dstr(q.from)));
   const pcur = part.find(p => dstr(p.from) <= ymd && (!dstr(p.until) || ymd <= dstr(p.until)));
   const pnext = part.find(p => dstr(p.from) > ymd);
-  const after = PAGETEXT['membership-fees_after'], afterPlain = String(after || '').replace(/<[^>]*>/g, '').trim();
-  const pIntro = String(PAGETEXT['membership-fees_partYearIntro'] || '').trim();
+  const after = PAGETEXT['membership_after'], afterPlain = String(after || '').replace(/<[^>]*>/g, '').trim();
+  const pIntro = String(PAGETEXT['membership_partYearIntro'] || '').trim();
   let h = '';
   if (cur) h += `<div class="section-head"><h2>${esc(cur.title || 'Fees')}</h2></div>${cur.intro ? `<p class="meta" style="margin:.2rem 0 1rem">${esc(cur.intro)}</p>` : ''}${cards(cur.fees, true)}${next ? `<p class="meta" style="margin-top:.8rem">${esc(next.title || 'New fees')} apply from ${esc(longDate(next.from))}.</p>` : ''}`;
   if (part.length) {
@@ -1999,12 +1998,13 @@ Promise.all([
   fetch('data/clubs.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/maprun.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/privacy.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  fetch('data/membership.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/roles.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/series.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/redirects.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/maprun-courses.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
   fetch('data/maprun-types.json', { cache:'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({}))
-]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, ro, sr, rd, mc, mt]) => { REDIRECTS = (rd && rd.redirects) || {}; MRTYPES = asList(mt).filter(x => x && x.name).sort((x, y) => (parseFloat(x.order) || 99) - (parseFloat(y.order) || 99) || String(x.name).localeCompare(String(y.name))); loadMaprunCourses(asList(mc)); ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPRULESSUB = String((ch && ch.rulesSub) || '').trim(); CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
+]).then(([a, e, n, m, pm, pt, ag, lg, ch, cl, mr, pv, mb, ro, sr, rd, mc, mt]) => { REDIRECTS = (rd && rd.redirects) || {}; MRTYPES = asList(mt).filter(x => x && x.name).sort((x, y) => (parseFloat(x.order) || 99) - (parseFloat(y.order) || 99) || String(x.name).localeCompare(String(y.name))); loadMaprunCourses(asList(mc)); ROLES = asList(ro).filter(x => x && x.name); SERIES = asList(sr).filter(x => x && x.name); pt = Object.assign({}, pt, mr, pv, mb); COMMITTEE = (pt && pt.committee && typeof pt.committee === 'object') ? pt.committee : {}; CLUBS = asList(cl).filter(x => x && x.name); CHAMPRULES = (ch && ch.rules) || ''; CHAMPRULESSUB = String((ch && ch.rulesSub) || '').trim(); CHAMPS = asList(ch).filter(x => x && x.year).sort((p, q) => String(q.year).localeCompare(String(p.year))); LEAGUE = (lg && typeof lg === 'object' && !Array.isArray(lg)) ? lg : {}; AGM = asList(ag).filter(x => x && x.file).sort((p, q) => String(q.date || '').localeCompare(String(p.date || ''))); PAGETEXT = flattenPageText(pt); loadPermanent(asList(pm)); loadMembers(asList(m)); loadData(asList(a), asList(e)); loadNews(asList(n)); route(); checkNewer(); status('loaded ' + EVENTS.length + ' events, ' + NEWS.length + ' news, ' + Object.keys(AREAS).length + ' areas' + (SKIPPED.length ? '. SKIPPED (needs a Date as YYYY-MM-DD): ' + SKIPPED.join('; ') : '')); })
   .catch(err => { status('FAILED: ' + err.message); view.innerHTML = '<div class="wrap"><div class="empty">Could not load the event data: ' + esc(err.message) + '</div></div>'; });
 </script>
 </body>
